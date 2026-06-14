@@ -1,37 +1,41 @@
 # 4.1 Setup Section
 
-CASH MANAGEMENT MODULE
+### Department List
 
-![](<../.gitbook/assets/0 (20).png>)
+**Applicable operation:** When you need to declare and organize the organizational chart structure (departments, workshops, divisions) within the company — for employee classification, access control, and departmental reporting.
 
-From Main Menu, Cash Module includes five categories:
+![](../.gitbook/assets/image79.png)
 
-* **Setup section:** Department, position, employee maintenance.
-* **Input section:** Cash payment, cash receipt, bank payment, bank receipt.
-* **Processes**
-* **CA Inquiry**
-* **Reports section**
+To declare the department list, the user proceeds as follows:
 
-### **4. Setup Section**&#x20;
+1. Enter the department code and name.
+2. Click **Save** to complete.
 
-#### a) List of Department
+---
 
-![](<../.gitbook/assets/0 (145).png>)
+### Position List
 
-Department maintenance is used to separate each department in the company based on the management chart. Click “new” button to enter new department code, department name in Vietnamese and in English, then click Save button.
+**Applicable operation:** When you need to declare the list of titles and positions (Director, Department Head, Staff, etc.) applicable within the company — for personnel management, system access control, and voucher approval authorization.
 
-#### b) List of Position
+![](../.gitbook/assets/image80.png)
 
-![](<../.gitbook/assets/1 (82).png>)
+To declare the position list, the user proceeds as follows:
 
-Position maintenance is used to arrange hierarchy, position in the company.
+1. Enter the position code and name.
+2. Click **Save** to complete.
 
-Click “new” button to enter new position code, position name in Vietnamese and English, then click Save button.
+---
 
-#### c) List of Employee
+### Employee List
 
-![](<../.gitbook/assets/2 (63).png>)
+**Applicable operation:** When you need to declare and store detailed information for each officer and employee — for personnel tracking, assigning recipients on payment/receipt vouchers, and managing employee advances (Account 141).
 
-Employee maintenance is used to follow up employees who usually are given cash amount or bank amount for cash or bank transactions.
+> **Example:** Declare employee Nguyen Van A — Accounting Department, Position: Accountant, so the system can link when creating an advance voucher (Debit 141 / Credit 111).
 
-Select New to enter employee list, including employee code, employee name. Department and position are selected by hitting F3 key and choose (as codes are already in the system). Enter telephone no. , address (if any) then click Save.
+![](../.gitbook/assets/image81.png)
+
+To declare employee information, the user proceeds as follows:
+
+1. Enter the **Employee Code**, **Employee Name**, select **Department / Position** from the available list.
+2. Enter **Phone Number** and **Address** contact information.
+3. Click **Save** to complete.

@@ -22,7 +22,7 @@
 ## 3. 외상매출금 <a href="#account-receivable-module" id="account-receivable-module"></a>
 
 * [3.1 설정](account-receivable-module/set-up-section.md)
-* [3.2 서비스 매출 입력](account-receivable-module/input-section.md)
+* [3.2 입력](account-receivable-module/input-section.md)
 * [3.3 데이터처리: 외상매출금 전표 마감](account-receivable-module/processing-section.md)
 * [3.4 외상매출금 조회](account-receivable-module/ar-inquiry-section.md)
 * [3.5 보고서](account-receivable-module/reports-section.md)
@@ -49,8 +49,9 @@
 * [6.2 입력](inventory-management-module/voucher-input.md)
 * [6.3 제품제조원가 및 매출원가 계산 (Process)](inventory-management-module/production-cost-calculation-and-cost-of-sales-calculation-process.md)
 * [6.4 보고서](inventory-management-module/report.md)
+* [제조원가 계산](inventory-management-module/production-cost-calculation.md)
 
-## &#x20;7.	원가계산 <a href="#inventory-management-module" id="inventory-management-module"></a>
+## &#x20;7.	원가계산 <a href="#costing-method" id="costing-method"></a>
 
 * [7.1 BOM](inventory-management-module-1/7.1-bom.md)
 * [7.2	단순 제조원가 계산법](inventory-management-module-1/7.2.md)
@@ -65,7 +66,7 @@
 * [8.2 입력](self-invoice-module/input-section.md)
 * [8.3 보고서](self-invoice-module/report-section.md)
 
-## 9.	전자세금계산서  <a href="#self-invoice-module" id="self-invoice-module"></a>
+## 9.	전자세금계산서  <a href="#e-invoice-module" id="e-invoice-module"></a>
 
 * [9.1	전자세금계산서 공급업체 등록](self-invoice-module-1/setup-section.md)
 * [9.2	계정연동](self-invoice-module-1/9.2.md)
@@ -80,12 +81,12 @@
 * [10.1 입력](budget-module/input-section.md)
 * [10.2 보고서](budget-module/report-section.md)
 
-## 11.	시스템 설정 모듈 <a href="#budget-module" id="budget-module"></a>
+## 11.	시스템 설정 모듈 <a href="#system-management-module" id="system-management-module"></a>
 
 * [11.1 설정](budget-module-1/input-section.md)
 * [11.2 보안](budget-module-1/11.2.md)
 
-## 12. 전표검토 모듈 <a href="#utilities-module" id="utilities-module"></a>
+## 12. 유틸리티 모듈 <a href="#utilities-module" id="utilities-module"></a>
 
 * [12.1	전표 정렬](utilities-module/overview.md)
 * [12.2	전표 대차금액 확인](utilities-module/12.2.md)
@@ -96,14 +97,14 @@
 * [12.7	팀별 이익 및 비용 구성](utilities-module/12.7.md)
 * [12.8	팀별 이익 및 비용 보고](utilities-module/12.8.md)
 
-## 13. 결재 시스템 <a href="#utilities-module" id="utilities-module"></a>
+## 13. 결재 시스템 <a href="#approval-system" id="approval-system"></a>
 
 * [13.1 승인 시스템:](utilities-module-1/overview.md)
 * [13.2 현금장부 시작기간](utilities-module-1/13.2.md)
 * [13.3 캐셔 현금회수](utilities-module-1/13.3.md)
 * [13.4 현금장부 보고](utilities-module-1/13.4.md)
 
-## 14. 고객 포털 <a href="#utilities-module" id="utilities-module"></a>
+## 14. 고객 포털 <a href="#customer-portal" id="customer-portal"></a>
 
 * [14.1 소개](utilities-module-2/overview.md)
 * [14.2 스마트북 웹사이트 로그인](utilities-module-2/input.md)

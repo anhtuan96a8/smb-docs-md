@@ -1,25 +1,26 @@
-# 8.2 Input section
+# 8.2 Input Section
 
-#### a) Internal Stock Movement
+### Print Invoice
 
-![](<../.gitbook/assets/0 (118).png>)
+**Applicable operation:** When you need to print sales invoices for vouchers that have already been entered in the Accounts Receivable (AR) module or the Inventory Management module (sales slips). After processing vouchers in those modules, the list of invoices to be printed will be displayed here.
 
-With Internal Stock movement need issues invoice and not using the Inventory Module. The User can use this function to create invoice
+![](../.gitbook/assets/0 (14).png)
 
-#### b) List Invoice
+To print invoices, the user proceeds as follows:
 
-![](<../.gitbook/assets/1 (94).png>)
+1. View the list of invoices to be printed on the grid.
+2. Select the invoices to print by clicking the **Print** column checkbox.
+3. Click **Detail** to view and print the invoice.
 
-User input invoice information in the AR module or sales section in the inventory management module, once the user chooses release batches in these modules, a list of the invoice for printing appears.
+---
 
-Select invoices to print by ticking in print column and click detail to print invoice.
+### Invoice Verification
 
-![](<../.gitbook/assets/2 (67).png>)
+**Applicable operation:** When you need to verify the status of a specific invoice: whether it has been printed, what information is on the invoice, print date, and quantity.
 
-With invoices which printed, Print invoice button will be disabled.
+![](../.gitbook/assets/1 (1).png)
 
-#### c) Check invoice
+To verify an invoice, the user proceeds as follows:
 
-![](<../.gitbook/assets/3 (58).png>)
-
-Check invoice by entering invoice number to inspect invoice printing status, information of printed invoice.
+1. Enter the **Invoice Number** to be verified.
+2. The system displays the invoice status (printed / not printed) and detailed information.

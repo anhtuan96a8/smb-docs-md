@@ -1,75 +1,84 @@
-# 6.3 Production cost calculation & Cost of sales calculation (Process)
+# 6.3 Production Cost Calculation and Cost of Goods Sold Process
 
-## This section comprises of 5 steps
+### Period-End Inventory Processing Workflow
 
-* **Step 1: Release batches**
-* **Step 2: Setup raw material cost issued for production**
-* **Step 3: Setup finished goods stock in cost/ Calculate finish goods stock in cost**
-* **Step 4: Setup cost of goods sold**
-* **Step 5: Posting into the general ledger**
+**When to use:** At the end of each accounting period (usually month-end), the inventory accountant must execute a 5-step sequential process to: post inventory vouchers, calculate raw material issue prices, apply finished product receipt prices, calculate cost of goods sold, and transfer data to the general ledger. This is a mandatory process before preparing financial statements.
 
-#### a) Release batches
+> **Example:** Process inventory for Jun/2026 — Post all receipt/issue slips, apply weighted average pricing for raw material issues, calculate finished product cost from account 154, apply COGS to account 632, transfer to GL.
 
-This function is used to release all entries entered in the period in the Input section. Notice: all entries must be released for accurate calculation of production cost and cost of goods sold.
+![](../.gitbook/assets/image127.png)
 
-#### b) Setup raw material cost issued for production
+To execute the inventory processing workflow, the user proceeds as follows:
 
-Raw material issued cost is calculated by two methods:
+1. Enter the date range in the **From Date / To Date** fields.
+2. Click **Process** to start the 5-step workflow.
 
-\+ Periodic average method,
+![](../.gitbook/assets/image128.png)
 
-\+ Raw material movement average method
+![](../.gitbook/assets/image129.png)
 
-#### c) Setup finished goods stock in cost/ Calculate finished goods stock in cost
+The workflow consists of 5 sequential steps:
 
-* _Installation finished goods stock in cost_: This form is used when the company does not wish to use the software for finished goods cost calculation, yet it wishes to track finish goods movement and calculate cost of goods sold by the software.
-* _Calculate finished goods stock in cost_: this function is used to calculate inventory production cost in the period. Smartbook integrates 5 methods for inventory production cost, including:
-* Inventory production cost calculated by raw material, labour, and overhead expense norm (BOM).
+---
 
-Applied in the event: The Company is capable of establishing norms for the usage of direct raw material, labour and overhead expense.
+**Step 1 — Batch Post Vouchers**
 
-Operation steps:
+Batch-post inventory vouchers (receipt/issue/transfer/adjustment) from Hold to Released status.
 
-#### **c-1/ Declaration for BOM**
+1. Select display scope: **All** for all vouchers, or filter by **module**.
+2. Check individual vouchers or check the column header to select all.
+3. Click **Execute** to batch-post.
+4. Click **Close** to exit.
 
-\- Setup production procedures,
+![](../.gitbook/assets/image130.png)
 
-\- Setup usage norms for account 621, 622, 627 comparable to each process,
+---
 
-\- Enter expense account 622, 627 incurred in the period, expense account 621 calculated in the step of setup raw material cost issued for production.
+**Step 2 — Calculate Raw Material Issue Price**
 
-<figure><img src="../.gitbook/assets/image (67).png" alt=""><figcaption></figcaption></figure>
+Calculate issue unit price for all raw materials in the period using the selected method.
 
-#### **c-2/ Inventory production cost:**
+1. Select **Pricing Method**:
+   - Period weighted average: Calculate issue price based on the full-period average (most common, per Circular 200).
+   - Moving average: Calculate based on each receipt/issue transaction.
+2. Click **Load** to load items requiring pricing for the selected period.
+3. Click **Calculate** to compute and apply issue unit prices.
+4. Review results on the grid — click **Save** to confirm.
 
-\- Following established BOM and quantities of finished goods produced in the period as well as WIP at the end of the period, the software automatically calculates expense account 621,622,627 as required.
+![](../.gitbook/assets/image131.png)
 
-\- Comparing actual cost with cost calculated under BOM method.
+---
 
-&#x20;\+ In the event cost calculated under BOM method > actual cost (621, 622, 627), the software will allocate actual cost following optional criteria.
+**Step 3 — Calculate Finished Product Receipt Price**
 
-&#x20;\+ In the event cost calculated under BOM method < actual cost (621, 622, 627), inventory production cost must be under BOM method, the different Amount is optional (record in account 154 or transfer in cost of goods sold in the period).
+Calculate finished product receipt unit price from production costs in the period (Account 154 → Account 155).
 
-![](<../.gitbook/assets/1 (89).png>)
+1. Click **Load** to load finished products received in the period.
+2. Click **Calculate** to compute receipt unit prices from production costs.
+3. Review results — click **Save** to confirm.
 
-#### &#x20;**c-3/ Inventory unit cost**
+![](../.gitbook/assets/image132.png)
 
-&#x20;This form is used to transfer the mentioned different Amount into cost of goods sold Account.
+---
 
-![](<../.gitbook/assets/2 (50).png>)
+**Step 4 — Calculate Cost of Goods Sold**
 
-&#x20;Note: Remember to click the update button when finished
+Update cost of goods sold (Account 632) for sales issue vouchers in the period based on issue prices calculated in Step 2.
 
-#### d) The setup cost of goods sold
+![](../.gitbook/assets/image133.png)
 
-Cost of goods sold calculation is determined by 2 methods: Periodic average method and inventory movement average method.
+---
 
-![](<../.gitbook/assets/3 (44).png>)
+**Step 5 — Transfer to Ledger**
 
-#### e) Posting into the general ledger
+Transfer all inventory data (receipts, issues, COGS) to the General Ledger (GL). After this step, inventory data is reflected in GL accounts 152, 155, 156, 632.
 
-![](<../.gitbook/assets/4 (36).png>)
+![](../.gitbook/assets/image134.png)
 
-Final processing: click Post to General Ledger
+- **Operational Notes:**
+  - Steps must be executed in the correct order — do not skip or reorder steps.
+  - If errors are found in a prior step, delete the results and re-execute from that step.
+  - Ensure all inventory vouchers for the period are fully entered before running the process.
+  - Backup data before running the processing workflow.
 
-All transactions in inventory module with the selected period which calculated value would be posted to GL
+> **Note:** This 5-step process must be completed before running period-end closing in the GL module and before preparing financial statements.

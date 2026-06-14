@@ -1,26 +1,33 @@
 # 1.4 All journal entries detail (Inquiry)
 
-Inquiry section lets user check, review transactions, entries which are released in modules. Data may be exported to excel file of view directly.
+### All journal entries detail
 
-![](<../.gitbook/assets/0 (113).png>)
+**When to use:** When you need to extract and review all detailed debit/credit journal lines in a date range — for checking and reconciling figures before reporting or period lock.
 
-In direct view, the user may filter entries by:
+> **Business example:** At month end, the chief accountant reviews all journal lines in January 2026 to check whether any Dr 642 / Cr 142 entries have incorrect amounts.
 
-Using mark “\*” to filter relatively
+![](../.gitbook/assets/image41.png)
 
-* Accounting module (GL, CA, FA, AP, AR, FA…)
-* Batch no.: Batch no. of the entry
-* Accounting month: recording month (for example 012019 is January 2019)
-* Reference no.: voucher number
-* Voucher date: recording date
-* Status: voucher status (P: Post, H: Hold)
-* Currency Type: currency unit
-* Currency rate: foreign exchange rate
-* Account: Debit account
-* AcctRef: Credit account (counter Account)
-* Amount: Total Amount in Foreign Currency
-* Converted Amount: total Amount in VND
-* Description VN: Description in Vietnam
-* Description EN: Description in English
-* Description KR: Description in Korean or other languages (Chinese, Japanese, Cambodian …)
-* It is the same with: Supplier codes, customer codes, expense types.
+To view the report, proceed as follows:
+
+1. Enter the date range in **From date / To date**.
+2. Add filters if needed, such as module, account, currency, or related object.
+3. Click **View grid** to display the report.
+4. Review each journal line and use print/Export Excel to save a reconciliation file if needed.
+
+![](../.gitbook/assets/image42.png)
+
+- **Function buttons:**
+  - View grid: Load journal detail by selected conditions.
+  - Export Excel: Export detailed journal list for filtering, reconciliation, or audit.
+  - Print: Print the report by template.
+  - Close: Exit the screen.
+
+- **Operational notes:**
+  - If vouchers are missing, recheck date range, posting status, and source module.
+  - The report may show data from multiple modules; reconcile voucher numbers and source module before concluding discrepancies.
+  - When filtering by receivable/payable accounts, also reconcile with corresponding AP/AR detail reports.
+
+> **System validations on View grid:** The date range must be valid; if filters are too broad, the report may load slowly due to large line volume.
+
+> **Note:** The report shows all posted journal lines from every module (GL, AP, AR, Cash, etc.) in the selected date range.

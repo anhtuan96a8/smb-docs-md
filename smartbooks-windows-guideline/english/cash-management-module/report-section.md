@@ -1,153 +1,138 @@
-# 4.5 Report section
+# 4.5 Report Section
 
-#### a) Daily cash
+### Common Buttons and Options on Cash Reports
 
-![](<../.gitbook/assets/0 (122).png>)
+**Applicable operation:** Cash reports are used to reconcile the cash fund, bank deposits, employee advances, and receipt/payment journals. Users must select the correct period, currency, cash account, and report type before printing/exporting.
 
-This Report indicates item by item for the receipt, payment and cash balance in the selected date
+- **Common filter conditions:**
+  - From Date / To Date: Time range for data retrieval.
+  - Currency: Select VND or foreign currency.
+  - Account: Select the cash, deposit, or advance account to track.
+  - All / Detail / By Specific Account: Select the level of consolidation or specific filter.
 
-* Choose date
-* Click Print
+- **Function Buttons:**
+  - View Grid: Load report data based on filter conditions.
+  - Print: Print cash books, bank books, or receipt/payment vouchers.
+  - Export Excel: Export data for reconciliation with the cashier/bank.
+  - Close: Exit the report screen.
 
-#### b) Cash books
+- **Operational Notes:**
+  - The cash book must be reconciled with the actual cash balance and signed receipt/payment vouchers.
+  - The bank deposit book must be reconciled with bank statements for each account.
+  - If figures do not match, check for receipt/payment vouchers still in Hold status or vouchers entered in the wrong period.
 
-: This Report indicates item by item for the receipt, payment and cash balance in the selected period
+> **System validations when viewing reports:** The date range and account filter must be valid. Reports only reflect accurately when receipt/payment vouchers have been posted.
 
-* Choose from date … to date …
-* Click print
+---
 
-![](<../.gitbook/assets/1 (99).png>)
+### Account 141 Detail Ledger
 
-* Export function:
+**Applicable operation:** When you need to track detailed employee advances (Account 141) — to see who has outstanding advances, whether they have been settled, and the remaining advance balance.
 
-![](<../.gitbook/assets/2 (53).png>)
+> **Example:** Check employee Nguyen Van A's advance for January 2026: advanced 10,000,000 VND, settled 7,000,000 VND → remaining advance 3,000,000 VND.
 
-With cash: currency default is VND, however, have some case use other currency. Therefor can choose Report based on currency and other options
+To view the report, the user proceeds as follows:
 
-* &#x20;Other Currency: USD, JP ….
-* VND- USD: Excel report with VND and foreign currency together
-* By Main Account:
-  * Check into checkbox: Export to excel with main account 111 –not by Detail
-  * Uncheck into checkbox: Export to excel with detail account
+1. Enter the date range in the **From Date / To Date** fields, select **Currency**.
+2. Select the **Account** to view, choose **All** for a consolidated view or **Detail** to see each individual transaction.
+3. Click **View Grid** to display the report.
 
-Example: 1111, 1112 . with each Account will show in each sheet.
+![](../.gitbook/assets/image91.png)
 
-<figure><img src="../.gitbook/assets/image (54).png" alt=""><figcaption></figcaption></figure>
+---
 
-<figure><img src="../.gitbook/assets/image (55).png" alt=""><figcaption></figcaption></figure>
+### Cash Book
 
-#### c) Detail cash book
+**Applicable operation:** When you need to view daily total cash receipts/payments and the closing cash balance — this is a mandatory ledger for reconciliation with the cash count report.
 
-**:** This Report indicates item by item for the receipt, payment and cash balance together with counter-account of each transaction
+To view the report, the user proceeds as follows:
 
-Choose from date … to date…
+1. Enter the date range in the **From Date / To Date** fields.
+2. Click **View Grid** to display the report.
 
-Click Print preview
+![](../.gitbook/assets/image92.png)
 
-![](<../.gitbook/assets/3 (51).png>)
+---
 
-Export Excel: Same with Cash book
+### Detailed Cash Book
 
-<figure><img src="../.gitbook/assets/image (56).png" alt=""><figcaption></figcaption></figure>
+**Applicable operation:** When you need to view details of each cash receipt/payment voucher during the period — for verification, reconciliation, and tracing the origin of each cash transaction.
 
-Same with Cashbook: Export Excel functions have the option by Currency and Account
+To view the report, the user proceeds as follows:
 
-With cash: currency default is VND, however, have some case use other currency. Therefor can choose Report based on currency and other options
+1. Enter the date range in the **From Date / To Date** fields.
+2. Click **View Grid** to display the report.
 
-* &#x20;Other Currency: USD, JP ….
-* VND- USD: Excel report with VND and foreign currency together
-* By Main Account:
-  * Check into checkbox: Export to excel with main account 111 –not by Detail
-  * Uncheck into checkbox: Export to excel with detail account
+![](../.gitbook/assets/image93.png)
 
-Example: 1111, 1112 . with each Account will show in each sheet.
+---
 
-#### d) Detail cash transaction
+### Bank Deposit Book
 
-Choose from date … to date ….
+**Applicable operation:** When you need to view the balance and movements of bank deposits at each bank account — for monthly bank statement reconciliation.
 
-Click Print preview
+> **Example:** Reconcile the VND deposit account balance at Vietcombank at the end of January 2026 with the bank statement.
 
-![](<../.gitbook/assets/4 (30).png>)
+To view the report, the user proceeds as follows:
 
-#### e) Detail account 141
+1. Enter the date range in the **From Date / To Date** fields and select **Currency** (default VND).
+2. Choose to view **All** accounts or filter **By Specific Account**.
+3. Click **View Grid** to display the report.
 
-This Report let user view in detail the advance status of individuals in the company . For each client account number maybe have more account as : 244 , 341 ,342 .. not only 141
+![](../.gitbook/assets/image94.png)
 
-Choose from date … to date ….
+---
 
-Click Print preview
+### Cash Receipt/Payment Journal
 
-![](<../.gitbook/assets/5 (37).png>)
+**Applicable operation:** When you need to view a consolidated summary of all cash receipt or cash payment transactions during the period — for cash flow management and financial planning.
 
-#### f) Bank Books
+To view the report, the user proceeds as follows:
 
-This Report indicates in Detail about bank account based on each subordinate Account.
+1. Enter the date range in the **From Date / To Date** fields.
+2. Select the report type: **Cash Receipt** or **Cash Payment**.
+3. Click **View Grid** to display the report.
 
-Choose from date … to date ….
+![](../.gitbook/assets/image95.png)
 
-Click Print preview
+---
 
-![](<../.gitbook/assets/6 (30).png>)
+### Foreign Currency Bank Deposit Book
 
-Same with Cashbook: Export Excel functions have the option by Currency and Account
+**Applicable operation:** When the company has foreign currency bank accounts (USD, EUR, etc.) and needs to track balance movements in the original currency — for foreign currency bank statement reconciliation.
 
-Can choose Report based on currency and other options
+To view the report, the user proceeds as follows:
 
-* &#x20;Other Currency: USD, JP ….
-* VND- USD: Excel report with VND and foreign currency together
-* By Main Account:
-  * Check into checkbox: Export to excel with main account 112 –not by Detail
-  * Uncheck into checkbox: Export to excel with detail account
+1. Enter the date range in the **From Date / To Date** fields.
+2. Filter **By Specific Account**.
+3. Click **View Grid** to display the report.
 
-Example: 1121, 1122 . with each Account will show in each sheet.
+![](../.gitbook/assets/image96.png)
 
-#### g) Bank books detail
+---
 
-This Report shows all bank receipts, bank payments in the selected period.
+### Print Payment Voucher
 
-Choose from date … to date ….
+**Applicable operation:** When you need to print cash or bank payment vouchers for a specific time period — for archiving accounting records, approval signatures, and attaching original supporting documents.
 
-Click preview
+To print payment vouchers, the user proceeds as follows:
 
-![](<../.gitbook/assets/7 (25).png>)
+1. Enter the date range in the **From Date / To Date** fields.
+2. Select **All** to export both cash and bank payment vouchers, or select a specific type.
+3. Click **View Grid** to display the report.
 
-Same with Cashbook: Export Excel functions have an option by Currency and Account
+![](../.gitbook/assets/image97.png)
 
-Can choose Report based on currency and other options
+---
 
-* &#x20;Other Currency: USD, JP ….
-* VND- USD: Excel report with VND and foreign currency together
-* By Main Account:
-  * Check into checkbox: Export to excel with main account 112 –not by Detail
-  * Uncheck into checkbox: Export to excel with detail account
+### Print Receipt Voucher
 
-Example: 1121, 1122 . with each Account will show in each sheet.
+**Applicable operation:** When you need to print cash or bank receipt vouchers for a specific time period — for archiving accounting records, approval signatures, and attaching original supporting documents.
 
-#### h) Bank books detail in foreign currency:
+To print receipt vouchers, the user proceeds as follows:
 
-Choose the required accounting period to view bank books detail in foreign currency
+1. Enter the date range in the **From Date / To Date** fields.
+2. Select **All** to export both cash and bank receipt vouchers, or select a specific type.
+3. Click **View Grid** to display the report.
 
-Choose the required Account
-
-Click preview
-
-![](<../.gitbook/assets/8 (23).png>)
-
-#### i) Print Payment Voucher
-
-Choose period for printing payment voucher
-
-![](<../.gitbook/assets/9 (19).png>)
-
-#### j) Print Receipt voucher
-
-Choose period for printing Receipt voucher
-
-![](<../.gitbook/assets/10 (12).png>)
-
-#### k) Cash in/ Out Journal Entries
-
-This Report show cash flow in as well as cash flow out in a specific period
-
-<figure><img src="../.gitbook/assets/image (57).png" alt=""><figcaption></figcaption></figure>
+![](../.gitbook/assets/image98.png)

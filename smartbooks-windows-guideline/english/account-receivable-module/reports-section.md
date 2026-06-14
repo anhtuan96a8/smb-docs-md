@@ -1,55 +1,106 @@
-# 3.5 Reports section
+# 3.5 Reports Section
 
-**Reports used in the AR module include:**
+### Common Buttons and Options on Receivable Reports
 
-#### a) Detail Customer Journal
+**When to use:** Receivable reports are used for customer receivable monitoring, collection progress tracking, sales invoice review, and output VAT verification. The user must select the correct period, account, and customer before reconciliation.
 
-![](<../.gitbook/assets/0 (106).png>)
+- **Common Filter Conditions:**
+  - From Date / To Date: Date range for data retrieval.
+  - Currency: Select VND or foreign currency; check **VND-ALL** to convert all amounts to VND.
+  - Account: Select the receivable account to view, e.g., 131, 136, 138.
+  - All / By Customer: View all customers or filter by a specific customer.
 
-![](<../.gitbook/assets/1 (62).png>)
+- **Function Buttons:**
+  - View Grid: Load report data based on filter conditions.
+  - Print: Print the report using template.
+  - Export Excel: Export data for reconciliation or archiving.
+  - Close: Exit the report screen.
 
-* Choose from date … to date…
-* Click in VND-USD if user wishes to view the journal in the two currency units.
-* Select currency Id.
-* Click 131 or 138.
-* Select option Summary or Detail.
-* Click print preview, print, and export report.
-* Same with Account Payable
-* Choose export excel file with options
+- **Operational Notes:**
+  - Reconcile the receivable report against AR invoices and receipts before finalizing balances.
+  - If due dates are incorrect, verify the invoice date, payment terms, and allocated receipts.
 
-![](<../.gitbook/assets/2 (49).png>)
+> **System validations on report viewing:** Date range and filter conditions must be valid. Reports only reflect accurate data when invoices and receipts have been fully posted.
 
-With excel file :
+---
 
-*
-  * DOCSMAP sheet: Summary Account Receivable Debts and link to detail sheet by Customer Code
-  * Detail Sheet: Click DOCSMAP (Cell B10) to back to DOCSMAP Sheet.
+### General Journal 131-138
 
-#### b) Balance for account 131 – 138
+**When to use:** To view summary balances and transactions of receivable accounts (131 — Customer Receivable, 136 — Internal Receivable, 138 — Other Receivables...) within a period.
 
-![](<../.gitbook/assets/3 (47).png>)
+> **Example:** View total Debit balance of account 131 at end of Jan/2026 to determine the current total customer receivable.
 
-* Choose from date … to date…
-* Select currency Id.
-* Choose the account type.
-* Click print preview, print, and export report.
+To view the report, the user proceeds as follows:
 
-#### c) Customer list
+1. Enter the date range in the **From Date / To Date** fields.
+2. Select **Currency** (default VND); check **VND-ALL** to convert all foreign currency transactions to VND.
+3. Select the **Account** to view within the receivable account group.
+4. Click **View Grid** to display the report.
 
-![](<../.gitbook/assets/4 (34).png>)
+![](../.gitbook/assets/image72.png)
 
-#### d) Output VAT list
+---
 
-![](<../.gitbook/assets/5 (31).png>)
+### Detail Customer Payment Journal
 
-#### e) Print bank transaction slip
+**When to use:** To view detailed transactions for each customer — for receivable reconciliation, balance confirmation with customers, and collection progress monitoring.
 
-![](<../.gitbook/assets/6 (31).png>)
+To view the report, the user proceeds as follows:
 
-#### f) Receivable Amount Overdue report
+1. Enter the date range in the **From Date / To Date** fields, select **Currency**, and check **VND-ALL** to convert to VND.
+2. Select the **Account** to view, then choose **All** customers or filter **By Customer**.
+3. Click **View Grid** to display the report.
 
-![](<../.gitbook/assets/7 (19).png>)
+![](../.gitbook/assets/image73.png)
 
-#### g) Receivable ageing report
+---
 
-![](<../.gitbook/assets/8 (17).png>)
+### Receivable Aging Report
+
+**When to use:** To monitor customer receivables approaching or past due — for collection follow-up, cash flow management, and bad debt risk assessment.
+
+> **Example:** View customer invoices due/overdue as of 31/01/2026, classified by number of days overdue for collection prioritization.
+
+To view the report, the user proceeds as follows:
+
+1. Enter the **tracking date** for due/overdue receivables, select **Currency**.
+2. Choose **All** customers or filter **By Customer**.
+3. Click **View Grid** to display the report.
+
+![](../.gitbook/assets/image74.png)
+
+![](../.gitbook/assets/image75.png)
+
+---
+
+### Output VAT Declaration Schedule
+
+**When to use:** To generate the output VAT declaration schedule as required by tax regulations — summarizing all sales invoices with VAT within the period for tax filing.
+
+To view the report, the user proceeds as follows:
+
+1. Enter the date range in the **From Date / To Date** fields.
+2. Click **View Grid** to display the report.
+
+![](../.gitbook/assets/image76.png)
+
+---
+
+### Customer List
+
+**When to use:** To print or export the complete list of customers managed in the system — for audit purposes or record keeping.
+
+![](../.gitbook/assets/image77.png)
+
+---
+
+### Print Accounting Vouchers
+
+**When to use:** To print accounting vouchers (posting documents) of the Account Receivable module by date range — for accounting record keeping or attachment to source documents.
+
+To print accounting vouchers, the user proceeds as follows:
+
+1. Enter the date range in the **From Date / To Date** fields.
+2. Click **View Grid** to display the report.
+
+![](../.gitbook/assets/image78.png)

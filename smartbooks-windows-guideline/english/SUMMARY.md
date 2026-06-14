@@ -11,7 +11,7 @@
 * [1.4 All journal entries detail (Inquiry)](general-ledger-module/all-journal-entries-detail-inquiry.md)
 * [1.5 Reports section](general-ledger-module/reports-section.md)
 
-## 2. ACCOUNT PAYABLE MODULE <a href="#account-payable-module" id="account-payable-module"></a>
+## 2. ACCOUNTS PAYABLE MODULE <a href="#account-payable-module" id="account-payable-module"></a>
 
 * [2.1 Setup section](account-payable-module/setup-section.md)
 * [2.2 Input section](account-payable-module/input-section.md)
@@ -19,7 +19,7 @@
 * [2.4 AP Inquiry section](account-payable-module/ap-inquiry-section.md)
 * [2.5 Reports section](account-payable-module/reports-section.md)
 
-## 3. ACCOUNT RECEIVABLE MODULE <a href="#account-receivable-module" id="account-receivable-module"></a>
+## 3. ACCOUNTS RECEIVABLE MODULE <a href="#account-receivable-module" id="account-receivable-module"></a>
 
 * [3.1 Set up section](account-receivable-module/set-up-section.md)
 * [3.2 Input section](account-receivable-module/input-section.md)
@@ -49,8 +49,9 @@
 * [6.2 Voucher Input](inventory-management-module/voucher-input.md)
 * [6.3 Production cost calculation & Cost of sales calculation (Process)](inventory-management-module/production-cost-calculation-and-cost-of-sales-calculation-process.md)
 * [6.4 Report](inventory-management-module/report.md)
+* [Production Cost Calculation](inventory-management-module/production-cost-calculation.md)
 
-## 7. COSTING METHOD <a href="#inventory-management-module" id="inventory-management-module"></a>
+## 7. COSTING METHOD <a href="#costing-method" id="costing-method"></a>
 
 * [7.1 BOM](inventory-management-module-1/setup.md)
 * [7.2 Simple Method](inventory-management-module-1/voucher-input.md)
@@ -59,7 +60,7 @@
 * [7.5 Phased](inventory-management-module-1/7.5-phased.md)
 * [7.6 Costing](inventory-management-module-1/7.6-costing.md)
 
-## 8. SELF INVOICE MODULE <a href="#self-invoice-module" id="self-invoice-module"></a>
+## 8. SALES INVOICE MODULE <a href="#self-invoice-module" id="self-invoice-module"></a>
 
 * [8.1 Setup section](self-invoice-module/setup-section.md)
 * [8.2 Input section](self-invoice-module/input-section.md)
@@ -80,7 +81,7 @@
 * [10.1 Input section](budget-module/input-section.md)
 * [10.2 Report section](budget-module/report-section.md)
 
-## 11. SYSTEM MANAGEMENT MODULE <a href="#purchase-order-module" id="purchase-order-module"></a>
+## 11. SYSTEM MANAGEMENT MODULE <a href="#system-management-module" id="system-management-module"></a>
 
 * [11.1 Setup section](purchase-order-module/input-section.md)
 * [11.2 Security section](purchase-order-module/progress-section.md)
@@ -96,14 +97,14 @@
 * [12.7 Config Profit and Cost by Team](utilities-module/12.7-config-profit-and-cost-by-team.md)
 * [12.8 Report Profit and Cost by Team](utilities-module/input.md)
 
-## 13. APPROVAL SYSTEM <a href="#utilities-module" id="utilities-module"></a>
+## 13. APPROVAL SYSTEM <a href="#approval-system" id="approval-system"></a>
 
 * [13.1 Approval System](utilities-module-1/overview.md)
 * [13.2 Cashier' book begining period](utilities-module-1/13.2-cashier-book-begining-period.md)
 * [13.3 Cashier collects money](utilities-module-1/input.md)
 * [13.4 Report on Cashier money](utilities-module-1/13.4-report-on-cashier-money.md)
 
-## 14. CUSTOMER PORTAL <a href="#utilities-module" id="utilities-module"></a>
+## 14. CUSTOMER PORTAL <a href="#customer-portal" id="customer-portal"></a>
 
 * [14.1 Introduction](utilities-module-2/overview.md)
 * [14.2 Log in Smartbooks Website](utilities-module-2/input.md)

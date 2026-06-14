@@ -1,42 +1,28 @@
-# 3.1 Set up section
+# 3.1 Setup Section
 
-ACCOUNT RECEIVABLE MODULE
+### Customer Maintenance
 
-![](<../.gitbook/assets/0 (29).png>)
+**When to use:** To register and manage information for entities (customers, vendors) transacting with the company. This is a core master data used for detailed receivable/payable tracking (Receivable account 131, Payable account 331), invoice issuance management, and automatic data linking during journal entry posting.
 
-From Main Menu, Account receivable module consists of 5 categories:
+> **Example:** Register customer "XYZ Trading JSC" — Tax code 0301234567, default receivable account 131, output VAT rate 10%, currency VND.
 
-* **Set up section:** Customer Maintenance
-* **Input section:** Invoice
-* **Process section:** Release batches
-* **AR Inquiry section:** View invoice information
-* **Reports section:** Detail customer trial balance, Balance account 131-138, Statement of VAT output, …
+![](../.gitbook/assets/image68.png)
 
-### 3.1 Set up Section
+To register customer / vendor information, the user proceeds as follows:
 
-![](<../.gitbook/assets/0 (112).png>)
+- **Basic Information:**
+  - Code / Entity Name (Customer/Vendor): Enter the identification code and full name per business registration certificate.
+  - Is Vendor / Is Customer: Check the entity role; both can be selected simultaneously if the entity is both a buyer and a seller.
+  - Tax Code / Address / Phone / Email: Enter contact information and tax code for VAT declaration cross-checking.
 
-Creating a customer list, including customer ID, customer name. There are 3 main contents:
+- **Default Information:**
+  - Payment Terms: Select payment terms (00 - Cash, 01 - 30 days...) to automatically calculate due dates.
+  - Tax Rate: Select the default VAT rate — the system will automatically assign this tax code to the entity during posting.
+  - Receivable / Payable / Revenue Account: Assign default receivable/payable and revenue accounts for the entity.
+  - Currency / Exchange Rate: Select the transaction currency (default VND).
 
-*
-  * Customer information: Key in address, tax code.
-  * Default: Choose currency, the exchange rate (if any), AR account, sales account, Prepayment account, payment term, tax rate.
-  * Other information: Key in Card No , Card Handler Name , Card Type
+- **Function Buttons:**
+  - Export Excel / Import Data: Export data to Excel file or import data from external file.
+  - Save / Copy / Add New / Delete / Close: Standard operations.
 
-Other options:
-
-Export Excel: Export Customer list to excel file.
-
-Import: Register Customer List from excel file
-
-1st Step: Click checkbox >> Smartbooks will show path box and button for import
-
-![](<../.gitbook/assets/1 (70).png>)
-
-User can get Excel template: click Template Button
-
-2nd Step: Click “…” ![](<../.gitbook/assets/2 (69).png>) button for choose excel file which fills Customer information
-
-3rd Step: Click Import Button ![](<../.gitbook/assets/3 (53).png>) for input data into Smartbooks
-
-Noted: Do not change sheet name in import excel file (From Template File)
+> **Note:** The Customer/Vendor master data is shared between the Account Receivable (AR) and Account Payable (AP) modules. When both "Is Customer" and "Is Vendor" are checked, the entity will appear in both modules.

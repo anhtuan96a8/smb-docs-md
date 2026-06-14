@@ -63,7 +63,7 @@
 
 - **Các nút chức năng:**
   - OK: Xác nhận đổi mật khẩu.
-  - Cancel/Đóng: Hủy thao tác và giữ nguyên mật khẩu cũ.
+  - Đóng: Hủy thao tác và giữ nguyên mật khẩu cũ.
 
 > **Hệ thống tự kiểm tra khi đổi mật khẩu:** Mật khẩu hiện tại phải đúng; mật khẩu mới và xác nhận mật khẩu phải trùng nhau.
 
@@ -172,12 +172,12 @@ Phân quyền chi tiết theo chức năng trong từng phân hệ đã được
 Để xem danh sách bút toán đã xóa, người dùng thực hiện như sau:
 
 1. Nhập khoảng thời gian vào ô **Từ ngày / Đến ngày**.
-2. Nhấn **View / Xem lưới** để truy xuất danh sách chứng từ đã xóa.
+2. Nhấn **Xem lưới** để truy xuất danh sách chứng từ đã xóa.
 
 ![](../.gitbook/assets/image16.png)
 
 - **Các nút chức năng:**
-  - View/Xem lưới: Tải danh sách chứng từ đã xóa theo khoảng ngày.
+  - Xem lưới: Tải danh sách chứng từ đã xóa theo khoảng ngày.
   - Xuất Excel: Xuất danh sách phục vụ kiểm tra hoặc kiểm toán nội bộ nếu màn hình hỗ trợ.
   - Đóng: Thoát khỏi màn hình.
 
@@ -335,7 +335,7 @@ Phân quyền chi tiết theo chức năng trong từng phân hệ đã được
 
 ### Ngôn ngữ
 
-**Nghiệp vụ áp dụng:** Chuyển đổi giao diện làm việc sang ngôn ngữ phù hợp với nhu cầu sử dụng — hệ thống hỗ trợ đa ngôn ngữ: Tiếng Việt, Tiếng Anh, Hàn Quốc, Trung Quốc, Nhật Bản, Campuchia.
+**Nghiệp vụ áp dụng:** Chuyển đổi giao diện làm việc sang ngôn ngữ phù hợp với nhu cầu sử dụng — hệ thống hỗ trợ đa ngôn ngữ: Tiếng Việt, Tiếng Anh, Hàn Quốc, Trung Quốc, Nhật Bản, Tiếng Khmer.
 
 ![](../.gitbook/assets/image25.png)
 
@@ -347,7 +347,7 @@ Phân quyền chi tiết theo chức năng trong từng phân hệ đã được
 
 - **Các nút chức năng:**
   - Chọn ngôn ngữ: Chọn tiếng Việt, tiếng Anh, tiếng Hàn hoặc ngôn ngữ khác đang được triển khai.
-  - OK/Apply: Áp dụng ngôn ngữ đã chọn.
+  - OK: Áp dụng ngôn ngữ đã chọn.
   - Đóng: Thoát khỏi màn hình.
 
 > **Hệ thống tự kiểm tra khi đổi ngôn ngữ:** Người dùng cần có quyền truy cập hệ thống bình thường; thay đổi ngôn ngữ không sửa dữ liệu kế toán, chỉ thay đổi nhãn giao diện.

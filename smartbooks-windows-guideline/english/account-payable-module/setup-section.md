@@ -1,48 +1,28 @@
-# 2.1 Setup section
+# 2.1 Setup Section
 
-### **ACCOUNT PAYABLE MODULE**
+### Vendor / Customer Maintenance
 
-![](<../.gitbook/assets/0 (44).png>)
+**When to use:** To register and manage information for entities (vendors, customers) transacting with the company. This is a core master data used for detailed payable/receivable tracking (Payable account 331, Receivable account 131), invoice issuance management, and automatic data linking during journal entry posting.
 
-From Main Menu, the AP module includes five categories:
+> **Example:** Register vendor "ABC Materials Co., Ltd." — Tax code 0312345678, default payable account 331, VAT rate 10%, currency VND.
 
-* **Setup section:** Vendor maintenance
-* **Input section:** Vendor voucher
-* **Process section:** Release batches
-* **Inquiry section:** View details of payable vouchers
-* **Reports section:** Summary vendor trial balance, Detail vendor trial balance, Statement of VAT input,…
+![](../.gitbook/assets/image56.png)
 
-### 2.1 Setup section&#x20;
+To register vendor / customer information, the user proceeds as follows:
 
-![](<../.gitbook/assets/0 (123).png>)
+- **Basic Information:**
+  - Code / Vendor Name: Enter the identification code and full name per business registration certificate.
+  - Is Vendor / Is Customer: Check the entity role; both can be selected simultaneously if the entity is both a buyer and a seller.
+  - Tax Code / Address / Phone / Email: Enter contact information and tax code for VAT declaration cross-checking.
 
-At setup section, the user creates a vendors list including vendor ID, vendor name There are 3 sections required to fill in :
+- **Default Information:**
+  - Payment Terms: Select payment terms (00 - Cash, 01 - 30 days...) to automatically calculate due dates.
+  - Tax Rate: Select the default VAT rate — the system will suggest this tax code when posting transactions for this entity.
+  - Receivable / Payable / Revenue Account: Assign default payable/receivable and revenue accounts for the entity.
+  - Currency / Exchange Rate: Select the transaction currency (default VND).
 
-*
-  * Vendor: Input contact person (In-charge people), fax no., telephone no., address, tax code of the supplier
-  * Default: Select payment term, tax, payable Account, advance account, currency used, foreign exchange rate for foreign currency.
-  * Other information: Input bank account, bank name, phone no., fax no..
+- **Function Buttons:**
+  - Export Excel / Import Data: Export data to Excel file or import data from external file.
+  - Save / Copy / Add New / Delete / Close: Standard operations.
 
-Click Save to record supplier.
-
-Adding other suppliers, click “new” button.
-
-Click Close to finish creating vendors list.
-
-Other Options
-
-Export Excel: Export Vendor list to excel file
-
-Import: input Vendor list from excel file
-
-1st Step: Click checkbox >> Smartbooks will show path box and button for import
-
-![](<../.gitbook/assets/1 (68).png>)
-
-User can get Excel template: click Template Button
-
-2nd Step: Click “…” ![](<../.gitbook/assets/2 (62).png>) button for choose excel file which fill Vendor information
-
-3rd Step: Click Import Button ![](<../.gitbook/assets/3 (41).png>) for input data into Smartbooks
-
-Noted: Do not change sheet name in import excel file (From Template File)
+> **Note:** The Vendor/Customer master data is shared between the Account Payable (AP) and Account Receivable (AR) modules. When both "Is Vendor" and "Is Customer" are checked, the entity will appear in both modules.

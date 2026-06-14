@@ -1,57 +1,148 @@
 # 2.2 Input section
 
-**Vendor’s Voucher**
+### Vendor invoice
 
-**-** Vouchers that require tracking stocks movement are entered in Inventory management when these vouchers are processed they will be linked to account payable module.
+**When to use:** When receiving purchase invoices for goods or services from vendors — record the purchase to track accounts payable (Account 331) and post expense/inventory accounts accordingly.
 
-\- Payable vouchers obtained from using material, supplies and other services expenses (such as electricity, water, telephone, office rental,): These vouchers are entered in Account payable module.
+> **Business example:** Voucher AP26/050012 dated 10/05/2026 — invoice 00003240, serial 1C25TAJ from AJ RENTAL Co., Ltd. Photocopy rental for two Apeos 5570 machines in May 2026; AP account 33111; detail Dr 6427 total 5,800,000 VND, VAT 8% 464,000 VND, total payable 6,264,000 VND.
 
-![](<../.gitbook/assets/0 (159).png>)
+![](../.gitbook/assets/image57.png)
 
-Details in the voucher process procedure from vendors
+To enter a purchase invoice, proceed as follows:
 
-Data input form contains two parts:
+1. Click **Add new** to create a new voucher; **Reference no.** shows `<NEW>` or a temporary number per configuration.
+2. Enter **Voucher date**, verify **Accounting month** and **Voucher no.** for the invoice recognition period.
+3. Select **Processing method**. Keep Hold when you need to review invoice, tax, or cost allocation before posting.
+4. Select **Vendor code**; the system displays vendor name and suggests AP account, currency, and payment terms.
+5. Enter **Invoice no.**, **Invoice date**, and **Invoice serial** exactly as on the VAT invoice received.
+6. Verify **AP account**, **Payment term**, **Payment date**, **Currency**, and **Exchange rate**.
+7. Enter **Description (VN / EN / KR)** summarizing the invoice content.
+8. Enter each detail line: expense/inventory account, item if any, quantity, unit price, amount, tax rate, and tax amount.
+9. Verify **Total tax**, **Total before tax**, and **Grand total**, then click **Save**.
 
-**General area**: General information of vouchers and normally positioned in upper part.
+- **Header information:**
+  - Reference no.: Defaults to `<NEW>` for new entries; press **F3** to find existing vouchers.
+  - Voucher date / Accounting month / Voucher no.: Auto-filled per current date and configuration rules.
+  - Vendor code: Select vendor — system auto-fills AP account, currency, and default information.
+  - Invoice no. / Invoice date / Invoice serial: Enter per input VAT invoice for VAT tracking and duplicate checks.
+  - Payment term / Payment date: Enter terms and expected payment date for cash flow management.
+  - Description (VN / EN / KR): Enter a brief transaction summary.
 
-*
-  * Batch no.: Leave blank, the software will automatically run the sequential order number.
-  * Accounting period:(for example Voucher in July 2015 is presented as: 07-2015) Voucher arises in Month
-  * Voucher no.: Key in voucher number.
-  * Voucher date: must be within the accounting period.
-  * Voucher type: select Voucher.
-  * Vendor: Press F3 to select the Vendor.
-  * Description (VN - EN): Key in description
-  * Purchase order number: (input any PO number)
-  * Payment date: Auto fill based on payment term .
-  * Payment term: Press F3 to select.
-  * AP account: Press F3 to select.
+- **Detail grid:**
+  - Account: Enter expense or inventory account on the debit side.
+  - Item code / Qty / UOM / Unit price: Select goods, enter quantity and price — system calculates Amount.
+  - Tax rate / Tax amount: Select input VAT % — system calculates tax per line.
+  - Invoice no. / Serial / Form / Invoice date: Enter VAT invoice details for tax listing.
+  - Vendor code (grid): Enter if the voucher combines multiple vendors.
 
-**Detail area:** refers to the detail information of vouchers, each particular is a line within the grid
+- **Function buttons:**
+  - Prev invoice / Next invoice: Navigate adjacent vouchers.
+  - Add new vendor: Quickly add a new vendor on screen.
+  - Export grid / Import: Export to Excel or import from external file.
+  - Print voucher: Print or export PDF by template.
+  - Save / Copy / Add new / Delete / Close: Standard operations.
 
-*
-  * Account: Press F3 and select expense account
-  * Advance payment: If any advance payment was made for this purchase order in foreign currency, user must select the advance note to get the foreign exchange rate at the advance date as well as the advanced Amount. The remaining Amount is recorded following selling rate prevailed on the payable date
-  * Currency Type: Select currency type used for payment
-  * Conversion rate: Key in the exchange rate of the Currency against VND
-* For example: For USD, the exchange rate on voucher date is 21500: key in 21500
-* For VND: exchange rate is 1
-  * Amount: Input amount before tax or foreign Amount
-  * Converted Amount: Is the Amount after multiplied by exchange rate
-  * Tax rate: Hit F3 key to select a comparable tax rate.
-  * Tax amount should be actually incurred tax amount. The converted tax amount is the Amount after multiplied by the exchange rate (if any).
-  * Description (VN - EN): will be automatically retrieved from description inputted in the general area.
-  * Input voucher number
-  * Input voucher date
+- **Operational notes:**
+  - For VAT invoices, enter invoice no., serial, invoice date, and tax code on detail lines so tax listing is correct.
+  - When detail accounts require cost code, job code, or profit code, enter them before saving.
+  - For fixed asset or prepaid expense accounts, the system may prompt additional asset/allocation setup.
+  - Posted vouchers requiring changes must be unposted or adjusted per internal control procedures.
 
-**Other buttons : if have permission**
+> **System validations on Save:**
+> - Voucher no. is required; last 4 characters must be numeric and unique in the period.
+> - Voucher date must fall in the accounting month and an open period.
+> - Vendor code, currency, exchange rate > 0, payment terms, and valid AP account are required.
+> - At least one description (VN/EN/KR) and one detail line are required.
+> - Quantity, unit price, amount, and tax amount cannot be negative.
+> - If VAT exists and tax tracking is enabled, detail lines must have a tax code.
+> - System checks duplicate invoice no. by vendor/serial and duplicate invoices in the same period.
+> - One AP invoice may use only one currency across detail lines.
 
-![](<../.gitbook/assets/1 (91).png>)
+> **Note:** You may save the invoice in Hold status for review, then post on this screen or use **Post multiple AP vouchers** for bulk posting.
 
-*
-  * Previous: Previous Voucher
-  * Next: Next Voucher
-  * Un-release: Change voucher status from Posted to Hold (this function only apply with users have access right)
-  * Vendor: In case have no Vendor code. User can register directly (no need back to Vendor List form)
+---
 
-![](<../.gitbook/assets/2 (61).png>)
+### Vendor payment
+
+**When to use:** When recording payment to vendors — allocate payment amounts to open AP invoices and reduce accounts payable balance.
+
+> **Business example:** Pay vendor "ABC" 50,000,000 VND, allocated to two open invoices: INV001 30,000,000 VND and INV002 20,000,000 VND — Dr 331 / Cr 112 to reduce payables.
+
+To enter a payment voucher, proceed as follows:
+
+1. Click **Add new** or press **F3** to select an existing payment.
+2. Enter **Voucher date**, verify **Accounting month** and **Voucher no.**
+3. Select **Vendor code** — the system loads open AP invoices for that vendor.
+4. Select **Payment account**: use 111 for cash, 112 for bank transfer.
+5. Select **Currency** and enter **Exchange rate** for foreign currency payments.
+6. Enter allocated amount for each invoice on the detail grid.
+7. Click **Save** to save in Hold status, or post when reconciliation is complete.
+
+- **Header information:**
+  - Reference no. / Voucher no.: Press **F3** to find existing payments; voucher no. tracks payments in the period.
+  - Vendor code: Payee; select only when open invoices are confirmed.
+  - Payment account: Cash or bank account used for payment.
+  - Currency / Exchange rate: Used for conversion and FX difference if any.
+
+- **Payment detail grid:**
+  - Invoice/AP voucher no.: Select open invoice to pay.
+  - Payment amount: Amount allocated to each invoice.
+  - Remaining balance: Check balance after allocation.
+
+- **Operational notes:**
+  - Total allocated amount cannot exceed remaining balance per invoice.
+  - For foreign currency payments, verify exchange rate because posting may record FX differences.
+  - For advance offset, offset amount cannot exceed remaining advance balance.
+
+> **System validations on Save:**
+> - Accounting period, voucher no., processing method, vendor code, currency, and payment account are required.
+> - Last 3 characters of voucher no. must be numeric.
+> - Voucher date must fall in the accounting month.
+> - At least one AP invoice/voucher is required on the detail grid.
+> - Payment amount cannot be negative or exceed remaining balance at save time.
+> - For advance offset, offset amount cannot exceed remaining advance balance.
+
+> **Note:** Total allocated amount cannot exceed total open invoice balance.
+
+---
+
+### Vendor advance payment
+
+**When to use:** When the company pays vendors in advance before receiving goods/services — record the advance to offset when paying invoices later.
+
+> **Business example:** Advance 30,000,000 VND to vendor "XYZ" as deposit for raw materials — record vendor prepayment to offset when the invoice is received.
+
+To enter an advance voucher, proceed as follows:
+
+1. Click **Add new** to create a new advance voucher.
+2. Enter **Voucher date**, verify **Accounting month** and **Voucher no.**
+3. Select **Vendor code** receiving the advance.
+4. Select **Currency**, enter **Exchange rate**, and choose appropriate AP/advance account.
+5. Enter description and advance amount on detail lines.
+6. Click **Save** in Hold status; post when approved.
+
+- **Header information:**
+  - Reference no. / Voucher no.: Manage advance vouchers in the period; press **F3** to find existing vouchers.
+  - Vendor code: Vendor receiving the advance.
+  - Currency / Exchange rate: Record original currency and converted amount.
+  - Account: Vendor AP/advance account per company accounting policy.
+
+- **Detail grid:**
+  - Account: Offset or detail account tracking the advance.
+  - Amount: Advance amount.
+  - Description: Deposit/advance content for reconciliation when invoice arrives.
+
+- **Operational notes:**
+  - Track advances by vendor so invoice payment can offset the correct party.
+  - Do not edit advance vouchers already used for offset; check offset amounts before adjusting.
+  - For foreign currency, verify exchange rate on advance date to avoid AP balance discrepancies.
+
+> **System validations on Save:**
+> - Accounting period, voucher no., voucher type, processing method, vendor code, currency, and account are required.
+> - Last 3 characters of voucher no. must be numeric.
+> - Voucher date must fall in the accounting month.
+> - Exchange rate must be greater than 0.
+> - At least one detail line is required; line amount cannot be negative.
+> - Voucher no. must be unique in the accounting period.
+
+> **Note:** Advances are automatically offset when paying AP invoices for the same vendor.

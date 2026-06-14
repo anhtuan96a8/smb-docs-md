@@ -1,70 +1,106 @@
-# 2.5 Reports section
+# 2.5 Reports Section
 
-#### a) Detail Vendor Journal
+### Common Buttons and Options on Payable Reports
 
-![](<../.gitbook/assets/0 (144).png>)
+**When to use:** Payable reports are used for vendor payable reconciliation, input VAT verification, and posted AP voucher review. Before printing/exporting, the user must select the correct period, account, and vendor to monitor.
 
-* Choose from date … to date…
-* Choose VND-USD if user wish to view in the two currency units
-* Choose the currency unit
-* Choose 331 or 338
-* Select All vendors or Each Vendor
-* Click “print” Button to view the Report. Click Export to view Report an excel file.
+- **Common Filter Conditions:**
+  - From Date / To Date: Date range for data retrieval.
+  - Currency: Select VND or foreign currency; check **VND-ALL** to convert all amounts to VND.
+  - Account: Select the payable/tax account to view, e.g., 331, 333, 338.
+  - All / By Vendor: View all vendors or filter by a specific vendor.
 
-![](<../.gitbook/assets/1 (77).png>)
+- **Function Buttons:**
+  - View Grid: Load report data based on filter conditions.
+  - Print: Print the report using template.
+  - Export Excel: Export data for reconciliation, vendor communication, or archiving.
+  - Close: Exit the report screen.
 
-* Detail with Export Excel function:
-  * DOCSMAP sheet: Summary Payable debts with link to detail sheet by Vendor code.
-  * Detail Sheet: Click DOCSMAP (Cell B10) to back to DOCSMAP sheet.
+- **Operational Notes:**
+  - Reconcile the payable report against AP vouchers and payments before finalizing balances.
+  - If figures do not match, check the Hold/Released status and accounting period of invoices and payments.
 
-#### b) Summary Vendor Journal
+> **System validations on report viewing:** Date range and filter conditions must be valid. Reports only reflect accurate data when vouchers have been fully posted.
 
-![](<../.gitbook/assets/2 (65).png>)
+---
 
-It is the same as Detail Vendor Journal
+### General Journal 331-338
 
-#### c) General journal 331-338
+**When to use:** To view summary balances and transactions of payable accounts (331 — Vendor Payable, 333 — Tax Payable, 334 — Employee Payable, 338 — Other Payables...) within a period.
 
-![](<../.gitbook/assets/3 (55).png>)
+> **Example:** View total Debit/Credit balance of account 331 at end of Jan/2026 to determine the current total vendor payable.
 
-It is the same as Detail Vendor Journal
+To view the report, the user proceeds as follows:
 
-#### d) Vendor List
+1. Enter the date range in the **From Date / To Date** fields.
+2. Select **Currency** (default VND); check **VND-ALL** to convert all foreign currency transactions to VND.
+3. Select the **Account** to view within the payable account group.
+4. Click **View Grid** to display the report.
 
-![](<../.gitbook/assets/4 (39).png>)
+![](../.gitbook/assets/image61.png)
 
-Select Print or Export.
+---
 
-#### Input VAT List
+### Detail Vendor Payment Journal
 
-![](<../.gitbook/assets/5 (33).png>)
+**When to use:** To view detailed transactions for each vendor — for payable reconciliation and balance confirmation with vendors.
 
-Choose from date … to date…
+To view the report, the user proceeds as follows:
 
-Click Export if the user wants to view in excel file.
+1. Enter the date range in the **From Date / To Date** fields, select **Currency**, and check **VND-ALL** to convert to VND.
+2. Select the **Account** to view, then choose **All** vendors or filter **By Vendor**.
+3. Click **View Grid** to display the report.
 
-Click “Print” button if the user wants to print and view Report.
+![](../.gitbook/assets/image62.png)
 
-#### e) Print all Payment Voucher
+---
 
-Choose from date … to date…
+### Overdue Account Payable Report
 
-![](<../.gitbook/assets/6 (35).png>)
+**When to use:** To monitor vendor payables that are past due — for cash flow management, payment prioritization, and avoiding late payment penalties.
 
-#### f) Print Voucher Accounting
+> **Example:** View vendor invoices overdue as of 31/01/2026, classified by number of days overdue (0-30, 31-60, 61-90, over 90 days).
 
-![](<../.gitbook/assets/7 (24).png>)
+To view the report, the user proceeds as follows:
 
-![](<../.gitbook/assets/8 (25).png>)
+1. Enter the **tracking date** for overdue payables, select **Currency**.
+2. Choose **All** vendors or filter **By Vendor**.
+3. Click **View Grid** to display the report.
 
-#### g) AP Voucher Payment by Vendor
+![](../.gitbook/assets/image63.png)
 
-![](<../.gitbook/assets/9 (13).png>)
+---
 
-#### h) Overdue Account Payable Report
+### Input VAT Declaration Schedule
 
-![](<../.gitbook/assets/10 (10).png>)
+**When to use:** To generate the input VAT declaration schedule as required by tax regulations — summarizing all purchase invoices with VAT within the period for tax filing.
 
-#### i) Account Payable Aging Report
+To view the report, the user proceeds as follows:
 
-![](<../.gitbook/assets/11 (8).png>)
+1. Enter the date range in the **From Date / To Date** fields.
+2. Click **View Grid** to display the report.
+
+![](../.gitbook/assets/image64.png)
+
+![](../.gitbook/assets/image65.png)
+
+---
+
+### Vendor List
+
+**When to use:** To print or export the complete list of vendors managed in the system — for audit purposes or record keeping.
+
+![](../.gitbook/assets/image66.png)
+
+---
+
+### Print Accounting Vouchers
+
+**When to use:** To print accounting vouchers (posting documents) of the Account Payable module by date range — for accounting record keeping or attachment to source documents.
+
+To print accounting vouchers, the user proceeds as follows:
+
+1. Enter the date range in the **From Date / To Date** fields.
+2. Click **View Grid** to display the report.
+
+![](../.gitbook/assets/image67.png)

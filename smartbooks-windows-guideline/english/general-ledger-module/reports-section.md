@@ -1,295 +1,201 @@
 # 1.5 Reports section
 
-Once accounting data is processed in accounting modules, the user may be able to export the following reports:
+> **Note:** Before viewing Financial Statements, configure line items at **Setup → Statement of Financial Position Setup** to map accounts to the balance sheet.
 
-#### a) Trial Balance
+### Common buttons and options on GL reports
 
-* Choose the required accounting period (From date…To date…)
-* Select the currency unit (Currency ID).
-* Click Export to excel file if the user wishes to have a complete excel file.
-* Click preview if user wishes to see the sample before printing.
-* Select “print” button for printing directly
-* Select “Close” button to exit.
-* Details of Print Preview
+**When to use:** Most reports in the General Ledger module share a common set of buttons and filter conditions. Users need to understand these to view the correct period and currency and export data for audit/reconciliation.
 
-View Trialbalance data on the data grid.
+- **Common filter conditions:**
+  - From date / To date: Date range for data retrieval.
+  - Current period / Comparison period: Used for reports comparing the same period or prior period.
+  - Currency: Select VND or foreign currency if the report supports it.
+  - All / By account: View all accounts or filter a specific account.
+  - Job / project / cost center code: Used for management reports by project, job, or cost item.
 
-![](<../.gitbook/assets/0 (108).png>)
+- **Function buttons:**
+  - View grid: Load data by filter conditions.
+  - Print: Print report by template.
+  - Export Excel: Export data to Excel for audit or further processing.
+  - Refresh: Reload data after changing filter conditions.
+  - Close: Exit the report screen.
 
-* With data grid detail:
-* With accounts not in Account payable or account receiveable (131,331.) when double click will be show report
+- **Operational notes:**
+  - Before viewing financial statements, ensure all vouchers in the period are posted and closing entries are complete.
+  - If report figures do not match, reconcile in order: Trial balance → General ledger summary → Sub-ledger detail → source vouchers.
+  - For foreign currency reports, verify currency and exchange rate on source vouchers before concluding discrepancies.
 
-![](<../.gitbook/assets/1 (96).png>)
+> **System validations on View grid:** Report date/period range must be valid. Financial statements depend on line item configuration and closing entries; missing configuration may result in incomplete line items.
 
-* With Account payable and Account, receiveable (131,331.) will show summary receivable/ payable debts
+---
 
-![](<../.gitbook/assets/2 (54).png>)
+### Financial statements
 
-* Button
+**When to use:** When preparing the full set of financial statements per regulations (Balance sheet, Income statement, Cash flow statement) for tax authority submission or internal management.
 
-Print: Print trail balance
+To view the report, proceed as follows:
 
-Export Excel: Export with the data grid format
+1. Enter the date range in **From date / To date**.
+2. Click **View grid** to display the report.
 
-* Example: Export to excel with summary 331 ,131 - summary payable debts
+![](../.gitbook/assets/image43.png)
 
-1st Step: Double click on 131 Account >> Data grid will show summary payable debts
+---
 
-2nd Step: Click Export Excel button
+### Trial balance
 
-![](<../.gitbook/assets/3 (42).png>)
+**When to use:** When checking total debit/credit movements and ending balances for all accounts — a mandatory check before preparing financial statements to ensure total Debit = total Credit.
 
-#### b) Ledger Account Listing Summary Report
+> **Business example:** Review the January 2026 trial balance to confirm total debit movements equal total credit movements before submitting reports.
 
-* Choose the required accounting period (From date…To date…)
-* Select the currency unit (Currency ID).
-* Select accounts required to export (Option)
+To view the report, proceed as follows:
 
-&#x20;\+ All
+1. Enter the date range in **From date / To date** and select **Currency** (default VND).
+2. Click **View grid** to display the report.
 
-&#x20;**+** Account (hit F3 key to select account)
+![](../.gitbook/assets/image44.png)
 
-* Click preview to check reports before printing.
-* Choose close to the exit.
-* Click export Excel button to export to excel file
+---
 
-![](<../.gitbook/assets/4 (41).png>)
+### Statement of financial position
 
-* Export to excel with option all Account
-* DOCSMAP sheet: List of all account detail reports
-* Can click into Account to links to sheets
-* With each detail sheet: click DOCSMAP ( Cell B10 ) to back to DOCSMAP Sheet
+**When to use:** When preparing the Balance Sheet (Statement of Financial Position) per Circular 99/TT-BTC template — showing assets, liabilities, and owner's equity at the reporting date.
 
-#### c) Ledger Account Listing Detail Report
+To view the report, proceed as follows:
 
-* Choose the required accounting period (From date…To date…)
-* Select the currency unit (Currency ID).
-* Select accounts required to export (Option)
+1. Enter the date range in **From date / To date**.
+2. Click **View grid** to display the report.
 
-&#x20;\+ All
+![](../.gitbook/assets/image45.png)
 
-&#x20;**+** Account (hit F3 key to select account)
+---
 
-* Click preview to check reports before printing.
-* Choose close to exit.
-* Option: VND – USD: print and Export with currency VND and USD together
-* Click Export Excel button with the option
+### Income statement
 
-\+ Full Report: Include Accounts detail, Trailbalace, Income statement
+**When to use:** When viewing business results (revenue, expenses, profit) for the current period and comparing with the prior period — for performance evaluation and tax submission.
 
-&#x20;Balance sheet
+> **Business example:** Compare net revenue in January 2026 with January 2025 to evaluate growth.
 
-&#x20;Index sheet: List of Account and link to sheet detail
+To view the report, proceed as follows:
 
-![](<../.gitbook/assets/5 (24).png>)
+1. Enter the date range in **From date / To date** (current period and comparison period).
+2. Click **View grid** to display the report.
 
-\+ Main Account: Export to excel with main Account (Level 1: 111, 112…)
+![](../.gitbook/assets/image46.png)
 
-\_ Trail Balance
+---
 
-&#x20;           \_ Balance sheet
+### Cash flow statement
 
-&#x20;           \_ Income Statement
+**When to use:** When viewing cash inflows/outflows in the period across three activities: operating, investing, and financing — for cash flow management and reporting.
 
-&#x20;           \_ General account detail
+To view the report, proceed as follows:
 
-\_ Index DOCSMAP sheet: List of accounts same with General account detail name of sheets
+1. Enter the date range in **From date / To date**.
+2. Click **View grid** to display the report.
 
-\+ VND-USD: Export reports with VNĐ and USD currency together.
+![](../.gitbook/assets/image47.png)
 
-\+ Main Account: Export to excel with main Account (Level 1: 111, 112…)
+---
 
-#### d) Balance sheet:
+### Profit/loss by job report
 
-* Choose the required accounting period (From date…To date…)
-* Click export excel button if user wishes to export to excel file.
-* Click “preview” to check reports before printing.
-* Click “print” to print the Report.
-* Preview:
+**When to use:** When the company tracks revenue/expenses by job, project, or task — view profit/loss per job to evaluate investment effectiveness.
 
-![](<../.gitbook/assets/6 (27).png>)
+> **Business example:** View profit/loss for job "ABC Factory" — total revenue 500M, total expenses 420M → profit 80M.
 
-* Options:
+To view the report, proceed as follows:
 
-View Detail: Click “View Detail” button data grid will be changed to Detail with code amount from which account (debit or credit amount)
+1. Enter the date range in **From date / To date**.
+2. Click **View grid** to display the report.
 
-![](<../.gitbook/assets/7 (29).png>)
+![](../.gitbook/assets/image48.png)
 
-* Export excel: Export to excel with option
+---
 
-Detail: check to checkbox >> export with detail data
+### General ledger summary
 
-Summary: uncheck to checkbox >> Export with normal data
+**When to use:** When viewing opening balance, debit/credit movements, and ending balance for all accounts — mandatory accounting book for audit and records.
 
-* Print: With data in data grid will have two Report
+To view the report, proceed as follows:
 
-Detail
+1. Enter the date range in **From date / To date**.
+2. Click **View grid** to display the report.
 
-Summary
+![](../.gitbook/assets/image49.png)
 
-#### e) Income Statement:
+---
 
-* Choose the required accounting period (From date…To date…)
-* Click export excel button if the user wishes to export to excel file.
-* Click preview to check reports before printing.
-* Click print to print and view the Report.
-* Preview:
+### Sub-ledger detail
 
-![](<../.gitbook/assets/8 (18).png>)
+**When to use:** When viewing detailed journal lines for one or all accounts in the period — for reconciliation, review, and tracing transaction sources.
 
-Options:
+> **Business example:** View sub-ledger detail for Account 642 in January 2026 to check each general and administrative expense item.
 
-* View detail: same with the Balance sheet
+To view the report, proceed as follows:
 
-Click View detail button: data grid will show detail code amount from which accounts Amount.
+1. Enter the date range in **From date / To date** and select **Currency** (default VND).
+2. Select **All** accounts or filter **By account** for a specific account.
+3. Click **View grid** to display the report.
 
-![](<../.gitbook/assets/9 (15).png>)
+![](../.gitbook/assets/image50.png)
 
-* Export excel: Export to excel with option
+---
 
-Detail: check to checkbox >> export with detail data
+### Production cost listing
 
-Summary: uncheck to checkbox >> Export with normal data
+**When to use:** When summarizing production costs (Accounts 621, 622, 627, 154, etc.) in the period — for product costing and production cost control.
 
-* Print: With data in data grid will have two Report
+To view the report, proceed as follows:
 
-Detail
+1. Enter the date range in **From date / To date**.
+2. Click **View grid** to display the report.
 
-Summary
+![](../.gitbook/assets/image51.png)
 
-#### f) Cash Flow:
+---
 
-![](<../.gitbook/assets/10 (14).png>)
+### Non-production expense listing
 
-* Choose the required accounting period (From date…To date…)
-* Click “print” button to print and view the Report.
+**When to use:** When summarizing selling expenses (Account 641) and general and administrative expenses (Account 642) for the current period, compared with the prior period — for operating cost control.
 
-#### g) Chart of Account:
+To view the report, proceed as follows:
 
-* Click “Print” button to print the established chart of Account
-* Click Export to export chart of Account to excel file.
+1. Enter the date range in **From date / To date** (current period and comparison period).
+2. Click **View grid** to display the report.
 
-#### h) Daily Trial Balance:
+![](../.gitbook/assets/image52.png)
 
-* Choose required period (From date…To date…)
-* Click “print” to print and view the Report.
+---
 
-#### i) Particulars of Manufacturing Cost Statement:
+### General journal
 
-* Choose the required accounting period (From date…To date…)
-* Click “print” to print and view the Report.
+**When to use:** When viewing all economic transactions in chronological order — the general journal is a mandatory accounting book recording all transactions before transfer to the ledger.
 
-#### j) Non-Manufacturing Cost Statement:
+To view the report, proceed as follows:
 
-* Choose the required accounting period (From date…To date…)
-* Choose another period for comparison (From date…To date...)
-* Click “print” button to print and view the Report.
+1. Enter the date range in **From date / To date**.
+2. Click **View grid** to display the report.
 
-#### k) General Journal
+![](../.gitbook/assets/image53.png)
 
-* Choose the required accounting period (From date…To date…)
-* Click “print” to print and view the Report.
+---
 
-#### l) Print Voucher Accounting
+### Chart of accounts listing
 
-* Choose the required accounting period (From date…To date…)
-* Click print” button to print and view Report.
+**When to use:** When printing or exporting the full list of accounts in use — for audit or record keeping.
 
-#### m) Daily Cash Balance
+![](../.gitbook/assets/image54.png)
 
-* Choose the required accounting period (From date…To date…)
-* Choose the options
-* Click print” button to print and view Report.
+---
 
-![](<../.gitbook/assets/11 (6).png>)
+### Print journal vouchers
 
-#### n) Automatic Closing Entry
+**When to use:** When printing posted journal vouchers (accounting vouchers) by date range for accounting records or attaching to source documents.
 
-* Choose the required accounting period to view automatic closing entries (From date…To date…)
-* Click print” button to print and view Report.
+To print journal vouchers, proceed as follows:
 
-#### o) Cost of Goods Sold
+1. Enter the date range in **From date / To date**.
+2. Click **View grid** to display the report.
 
-* Choose the required accounting period (From date…To date…)
-* Choose another period for comparison (From date…To date...)
-* Click print” button to print and view Report.
-
-#### p) Business operation results from detail list
-
-* Choose the required accounting period (From date…To date...)
-* Choose another period for comparison (From date…To date...)
-* Click print” button to print and view Report.
-
-#### q) Printing payment voucher
-
-* Choose from date … to date…
-* Click print” button to print and view Report.
-
-#### r) Printing receipt voucher
-
-* Choose from date … to date…
-* Click print” button to print and view Report.
-
-#### **s) Trial Balance by period:**
-
-<div align="center"><figure><img src="../.gitbook/assets/image (68).png" alt=""><figcaption></figcaption></figure></div>
-
-\-        Choose the required accounting period (From date…To date…)
-
-\-        Click Export to excel file if the user wishes to have a complete excel file.
-
-\-        Click preview if user wishes to see the sample before printing.
-
-\-        Select “Close” button to exit.
-
-<figure><img src="../.gitbook/assets/image (69).png" alt=""><figcaption></figcaption></figure>
-
-<figure><img src="../.gitbook/assets/image (70).png" alt=""><figcaption></figcaption></figure>
-
-#### t) Balance sheet by period
-
-\-        Choose the required accounting period (From date…To date…)
-
-\-        Click export excel button if user wishes to export to excel file.
-
-\-        Click “preview” to check reports before printing.
-
-\-        Preview:
-
-<figure><img src="../.gitbook/assets/image (71).png" alt=""><figcaption></figcaption></figure>
-
-Options:
-
-\-        View detail: same with the Balance sheet
-
-Click View detail button: data grid will show detail code amount from which accounts Amount
-
-<figure><img src="../.gitbook/assets/image (72).png" alt=""><figcaption></figcaption></figure>
-
-* Export excel: Export to excel with option
-
-<figure><img src="../.gitbook/assets/image (73).png" alt=""><figcaption></figcaption></figure>
-
-#### u) Income Statement by period:
-
-\-        Choose the required accounting period (From date…To date…)
-
-\-        Click export excel button if the user wishes to export to excel file.
-
-\-        Click preview to check reports before printing.
-
-\-        Preview:
-
-<figure><img src="../.gitbook/assets/image (74).png" alt=""><figcaption></figcaption></figure>
-
-Options:
-
-\-        View detail: same with the Balance sheet
-
-Click View detail button: data grid will show detail code amount from which accounts Amount&#x20;
-
-<figure><img src="../.gitbook/assets/image (76).png" alt=""><figcaption></figcaption></figure>
-
-* Export excel: Export to excel with option.
-
-<figure><img src="../.gitbook/assets/image (77).png" alt=""><figcaption></figcaption></figure>
+![](../.gitbook/assets/image55.png)

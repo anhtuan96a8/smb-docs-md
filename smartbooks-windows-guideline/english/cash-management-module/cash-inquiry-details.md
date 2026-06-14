@@ -1,9 +1,15 @@
-# 4.4 Cash inquiry details
+# 4.4 Cash Inquiry Details
 
-This Report shows all receipt, payment transactions in cash or by bank transfer in the selected period.
+### Cash Accounting Details
 
-Choose from date…. To date ….
+**Applicable operation:** When you need to consolidate or review detailed journal entries related to cash and bank deposits during the period — for reconciling cash books and verifying cash balances.
 
-Click View
+> **Example:** Review the detailed transactions of Account 111 (Cash) for January 2026 to reconcile with the month-end cash count report.
 
-![](<../.gitbook/assets/0 (104).png>)
+To view the report, the user proceeds as follows:
+
+1. Enter the date range in the **From Date / To Date** fields.
+2. Select **Summary** to view balances and total transactions, or **Detail** to view each individual voucher transaction.
+3. Click **View Grid** to display the report.
+
+![](../.gitbook/assets/image90.png)

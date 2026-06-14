@@ -1,55 +1,47 @@
-# 8.1 Setup section
+# 8.1 Setup Section
 
-## SELF INVOICE MODULE
+### Invoice Issuance
 
-![](<../.gitbook/assets/0 (1).png>)
+**Applicable operation:** When you need to register paper invoice template information before issuance: invoice template, serial number, quantity, invoice number range (from number — to number). This is a mandatory step before printing sales invoices.
 
-From Main Menu, Sales Invoice module comprises three sections:
+To register invoice information, the user proceeds as follows:
 
-* **Setup section:** Void invoice; missing, burned, teared invoice.
-* **Input section:** List of the invoice, check invoice.
-* **Report section:** Report on the invoice issued. Report on the void invoice, Report on missing, burned, teared invoice, Report on invoice usage status.
+1. Click **Add New** to create an invoice registration.
+2. Enter invoice information:
+   - Invoice Template: Select the template according to regulations.
+   - Serial Number: Enter the invoice serial code.
+   - Quantity: Total number of invoices to be issued.
+   - Invoice From Number / To Number: Invoice number range.
+3. Enter the invoice supplier company information.
+4. Enter contract information: Contract Number, Contract Date.
+5. Click **Save** to complete.
 
-8.1 Setup section
+---
 
-#### a) Issue invoice
+### Invoice Cancellation
 
-![](<../.gitbook/assets/0 (132).png>)
+**Applicable operation:** When you need to cancel issued invoices that are no longer in use (incorrectly written, returned by customers, or as required by tax authorities).
 
-This function is used to register invoice information will using for issue
+To cancel an invoice, the user proceeds as follows:
 
-*
-  * Invoice information:
-  * Invoice Form
-  * Invoice Serial
-  * Quantity
-  * From number
-  * To Number
-  * Print Company: company have a license for print invoice
-  * Print Contract :
-  * No: number of contracts
-  * Date: contract date
+1. Enter the **Invoice Cancellation Date**.
+2. Enter company information: Company Name, Address, Tax Code.
+3. Select the **Invoice Cancellation Method** according to regulations.
+4. Click **Save** to complete.
 
-#### b) Cancel invoice
+> **Note:** Invoice cancellation must comply with the General Department of Taxation regulations. Cancelled invoices must be archived and reported in the invoice usage status report.
 
-![](<../.gitbook/assets/1 (69).png>)
+---
 
-This function is used to cancel issued invoices that are no longer in use.
+### Lost, Burned, or Damaged Invoices
 
-User needs to enter information in full such as invoice cancellation date.
+**Applicable operation:** When an incident of lost, burned, or damaged invoices occurs, the company must prepare a report to submit to the tax authorities as required by regulations.
 
-The company name, address, tax code.
+To prepare the report, the user proceeds as follows:
 
-Invoice cancellation method.
+1. Enter the **Report Number** and **Report Date**.
+2. Enter company information: Company Name, Address, Tax Code.
+3. Enter the **Reason** for the lost, burned, or damaged invoices.
+4. Click **Save** to complete.
 
-#### c) Lost Bad Invoices
-
-![](<../.gitbook/assets/2 (74).png>)
-
-This Report is used in case the invoice is missing, burned or torn.
-
-Enter report number, report date.
-
-The company name, address, tax code.
-
-Explain the Reason for invoice missing, burned, torn.
+> **Note:** The report on lost, burned, or damaged invoices must be submitted to the tax authorities within 5 days from the date of discovery, in accordance with current regulations.
