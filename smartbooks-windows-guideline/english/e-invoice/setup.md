@@ -1,27 +1,42 @@
 ﻿# 9.7 E-invoice Management
 
+When you need to check status, download the archive file, or email issued invoices to customers. Also used to cancel issued invoices and to look up the list of e-invoices.
 
+### E-invoice management
 
-#### a) E-invoice management
+![](../.gitbook/assets/einvoice-setup-01.png)
 
-![](<../.gitbook/assets/einvoice-setup-01.png>)
+E-invoices appear on this screen after they are issued. This function lets you:
 
-E-invoices after issues will be shown on this screen.
+1. Follow registered/issued e-invoices, filtering by date range and invoice form/serial.
+2. Download the invoice file (PDF/XML/JSON) for archiving.
+3. Email invoices to customers if email is configured.
+4. Check the number of issued invoices per form.
 
-This function will have an option :
+### Cancel e-invoice
 
-* Follow e-invoice had registered, is issued
-* Cancel e-invoice
-* Download e-invoice ( PDF file)
+**When to use:** When you need to cancel one or more issued e-invoices (errors, by agreement with the buyer, etc.). The action sends a cancellation request to the service provider and updates the invoice status to *cancelled*.
 
-For invoice form: click choose invoices and choose from the combo box, an Invoice form will be applied by combo box value
+![](../.gitbook/assets/einvoice-track-02.png)
 
-![](<../.gitbook/assets/einvoice-setup-02.png>)
+To cancel an e-invoice, proceed as follows:
 
-![](<../.gitbook/assets/einvoice-setup-03.png>)
+1. Enter the **From date – To date** and choose the **Invoice form**, then click **Filter** to list the invoices.
+2. Tick the invoices to cancel on the grid (the grid shows invoice no., date, goods amount, VAT, total payment, customer code/name for checking).
+3. Click **Execute** to send the cancellation request to the provider.
 
-#### b) Cancel E-invoice
+- **Operational notes:**
+  - You must choose an **Invoice form** and at least one invoice before executing.
+  - A valid connection to the e-invoice service provider and a digital certificate are required.
+  - **Cancelling an invoice cannot be undone.** Cancellation must comply with Decree 123/2020/ND-CP. See details on [9.1 Register the issuer](overview.md).
 
-![](<../.gitbook/assets/einvoice-setup-04.png>)
+### E-invoice list
 
-Choose E-invoices which cancel >> Input Cancel date >> Name and click OK button for apply
+**When to use:** When you need to quickly look up all issued e-invoices, or filter by period to reconcile count and value.
+
+![](../.gitbook/assets/einvoice-track-03.png)
+
+To view the e-invoice list, proceed as follows:
+
+1. Choose **All** to see everything, or choose **By period** and enter the period as `mm-yyyy` (e.g. `06-2026`).
+2. View the invoice list with a total row; you can filter/sort on each column.

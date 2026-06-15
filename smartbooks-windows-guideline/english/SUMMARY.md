@@ -77,6 +77,7 @@
 * [9.5 Invoice Issuance](e-invoice/9.5-issues-invoice.md)
 * [9.6 Issues E-invoice](e-invoice/9.6-issues-e-invoice.md)
 * [9.7 E-invoice Management](e-invoice/setup.md)
+* [9.8 Import input invoices from the tax authority](e-invoice/9.8-import-input-invoices.md)
 
 ## 10. BUDGET MODULE <a href="#budget-module" id="budget-module"></a>
 

@@ -75,6 +75,7 @@
 * [9.5 Phát hành hóa đơn](hoa-don-dien-t/9.5-phat-hanh-hoa-don.md)
 * [9.6 Phát hành hóa đơn điện tử](hoa-don-dien-t/9.6-phat-hanh-hoa-don-dien-tu.md)
 * [9.7	Theo dõi hóa đơn điện tử](hoa-don-dien-t/9.7-theo-doi-hoa-don-dien-tu.md)
+* [9.8 Nhập hóa đơn đầu vào từ Tổng cục Thuế](hoa-don-dien-t/9.8-nhap-hoa-don-dau-vao.md)
 
 ## 10. NGÂN SÁCH <a href="#phan-he-dat-mua" id="phan-he-dat-mua"></a>
 

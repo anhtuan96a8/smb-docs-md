@@ -135,3 +135,41 @@
 > **Lưu ý:** Sau khi khóa sổ, mọi chứng từ phát sinh trong kỳ đã khóa sẽ không thể chỉnh sửa hay xóa. Muốn sửa phải mở khóa (Xóa lệnh khóa) trước.
 
 ![](../.gitbook/assets/gl-process-06.png)
+
+---
+
+### Kết nối phần mềm nhân sự
+
+**Nghiệp vụ áp dụng:** Khi doanh nghiệp dùng phần mềm nhân sự (HR) riêng và muốn **lấy dữ liệu lương** từ HR để tự sinh bút toán hạch toán lương trong SmartBooks, thay vì nhập tay.
+
+![](../.gitbook/assets/gl-process-07.png)
+
+Để kết nối và chuyển dữ liệu lương, người dùng thực hiện:
+
+1. Khai báo kết nối: **Tên máy chủ**, **Tài khoản**, **Mật khẩu** và chọn **Cơ sở dữ liệu** của phần mềm nhân sự.
+2. Nhập **Kỳ lương**, **Diễn giải** bút toán và các tài khoản: **Nợ 6xx** (chi phí lương), **Có 334** (phải trả người lao động), **Có 338** (các khoản trích theo lương).
+3. Nhấn **Lấy dữ liệu** để nạp dữ liệu lương theo nhóm vào lưới (có thể dùng **Gán TK 6xx / Gán TK 334** để áp tài khoản cho mọi dòng).
+4. Nhấn **Lưu cấu hình** để lưu thông tin kết nối, rồi **Chuyển dữ liệu** để tạo bút toán Tổng hợp (GL).
+
+- **Lưu ý khi thao tác:**
+  - Đủ thông tin kết nối (máy chủ / tài khoản / mật khẩu / CSDL) mới lấy được dữ liệu.
+  - Bút toán sinh ra mang loại GM (lương tháng); số chứng từ chạy tự động theo kỳ. Nếu có lỗi khi chuyển, hệ thống sẽ hoàn tác toàn bộ.
+
+---
+
+### Xóa nhiều chứng từ
+
+**Nghiệp vụ áp dụng:** Khi cần **xóa hàng loạt** chứng từ đã nhập theo kỳ hoặc theo năm (VD: dọn dữ liệu nhập sai, dữ liệu thử nghiệm) trên các phân hệ Tổng hợp, Phải trả, Phải thu, Tiền mặt, Kho.
+
+![](../.gitbook/assets/gl-process-08.png)
+
+Để xóa nhiều chứng từ, người dùng thực hiện:
+
+1. Chọn **Phân hệ** cần xóa và phạm vi lọc: **Theo kỳ** (`mm-yyyy`) hoặc **Theo năm** (`yyyy`).
+2. Trên lưới danh sách chứng từ, tích chọn các chứng từ cần xóa.
+3. Nhấn **Thực hiện** rồi xác nhận để xóa.
+
+- **Lưu ý khi thao tác:**
+  - Chức năng yêu cầu **quyền Ghi sổ / Bỏ ghi sổ**. Mỗi lần xóa được ghi log để kiểm tra.
+  - Hệ thống tự bỏ qua (SKIP) các chứng từ không xóa được, ví dụ: hóa đơn AP đã phân bổ thanh toán, hóa đơn điện tử đã in. Kết quả hiển thị số xóa thành công / bỏ qua / lỗi.
+  - Đây là thao tác **xóa vĩnh viễn** dữ liệu chứng từ — cần cân nhắc kỹ và sao lưu trước khi thực hiện.

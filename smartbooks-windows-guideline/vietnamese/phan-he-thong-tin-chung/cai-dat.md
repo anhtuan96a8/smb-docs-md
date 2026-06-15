@@ -110,3 +110,43 @@ Khi bắt đầu sử dụng phần mềm hoặc chuyển đổi từ hệ thố
 ![](../.gitbook/assets/sysinfo-setup-07.png)
 
 > **Lưu ý:** Có thể nhập liệu trực tiếp trên hệ thống hoặc nhập dữ liệu từ file Excel. Số dư đầu kỳ phải khớp với bảng cân đối kế toán cuối năm trước.
+
+---
+
+### Loại tỷ giá
+
+**Nghiệp vụ áp dụng:** Khi doanh nghiệp có giao dịch giữa nhiều cặp ngoại tệ, cần khai báo các **cặp quy đổi tỷ giá** (VD: USD–VND, EUR–VND) làm cơ sở cho [Bảng thiết lập tỷ giá](#bang-thiet-lap-ty-gia) và các nghiệp vụ ngoại tệ.
+
+> **Ví dụ:** Khai báo cặp **USD – VND**, diễn giải "Tỷ giá đô la Mỹ"; cặp **JPY – VND**, diễn giải "Tỷ giá Yên Nhật".
+
+![](../.gitbook/assets/sysinfo-setup-08.png)
+
+Để khai báo loại tỷ giá, người dùng thực hiện:
+
+1. Nhấn **Thêm mới**, nhập **Loại tiền tệ 1** và **Loại tiền tệ 2** (mã 3 ký tự, có thể nhấn **F3** để chọn).
+2. Nhập **Diễn giải** cho cặp tỷ giá.
+3. Nhấn **Lưu** để hoàn tất.
+
+> **Lưu ý:** Khi sửa, hai mã tiền tệ bị khóa (chỉ sửa được phần diễn giải) để tránh lệch dữ liệu tỷ giá đã khai báo.
+
+---
+
+### Cấu hình nhập liệu
+
+**Nghiệp vụ áp dụng:** Khi cần thiết lập **quy tắc tự sinh số chứng từ**, định dạng ngày và độ chính xác làm tròn cho từng màn hình nhập liệu — giúp số chứng từ chạy tự động theo tiền tố và định dạng mong muốn.
+
+> **Ví dụ:** Màn hình *Phiếu thu* dùng tiền tố "PT", phần số "00000" (5 chữ số), định dạng ngày "dd/MM/yy" → hệ thống tự sinh "PT06/2026-00001".
+
+![](../.gitbook/assets/sysinfo-setup-09.png)
+
+Để cấu hình nhập liệu, người dùng thực hiện:
+
+1. Chọn **Màn hình** cần cấu hình từ danh sách.
+2. Khai báo phần số tham chiếu: **Nhãn tham chiếu** (tiền tố), **Số tham chiếu** (định dạng số, VD "00000"), tích **Dùng số**.
+3. Khai báo **Định dạng ngày** và tích **Dùng ngày** nếu muốn ghép ngày vào số chứng từ.
+4. Khai báo **Số chữ số làm tròn** cho số lượng và đơn giá nếu cần.
+5. Nhấn **Lưu** để hoàn tất.
+
+- **Lưu ý khi thao tác:**
+  - Khi chưa chọn màn hình, các ô cấu hình sẽ bị khóa.
+  - Định dạng ngày mặc định là `dd/MM/yy`; phần số mặc định là `00000` (5 chữ số).

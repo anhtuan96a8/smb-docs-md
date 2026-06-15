@@ -31,3 +31,19 @@
 > **Hệ thống tự kiểm tra khi xem lưới:** Khoảng ngày phải hợp lệ; nếu điều kiện lọc quá rộng, báo cáo có thể tải chậm do số dòng bút toán lớn.
 
 > **Lưu ý:** Báo cáo hiển thị tất cả bút toán từ mọi phân hệ (GL, AP, AR, CA…) đã ghi sổ trong khoảng thời gian được chọn.
+
+---
+
+### Xem bút toán chênh lệch tỷ giá
+
+**Nghiệp vụ áp dụng:** Khi cần xem chi tiết các **bút toán chênh lệch tỷ giá** do hệ thống sinh ra khi đánh giá lại số dư ngoại tệ (tỷ giá thực tế khác tỷ giá gốc), kèm đầy đủ thông tin định khoản Nợ/Có và diễn giải.
+
+![](../.gitbook/assets/gl-inquiry-03.png)
+
+Để xem bút toán chênh lệch tỷ giá, người dùng thực hiện:
+
+1. Nhập **Số tham chiếu** (hoặc **F3** để tìm) — hệ thống hiển thị bút toán cùng các dòng định khoản Nợ/Có.
+2. Xem chi tiết: tài khoản, số tiền nguyên tệ và quy đổi, tỷ giá, diễn giải (VN/EN/KR), đối tượng (nhân viên / nhà cung cấp / khách hàng), mã chi phí - vụ việc - lợi nhuận.
+3. Dùng **Trước / Sau** để duyệt các bút toán; nhấn **In phiếu** để in.
+
+> **Lưu ý:** Đây là màn hình tra cứu; tổng Nợ và tổng Có của bút toán luôn cân bằng. Bút toán chênh lệch tỷ giá được tạo từ chức năng đánh giá chênh lệch tỷ giá ở phân hệ Tiền mặt.

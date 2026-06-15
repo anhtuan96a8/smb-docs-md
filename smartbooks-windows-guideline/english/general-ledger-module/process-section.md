@@ -135,3 +135,41 @@ To lock the accounting books, proceed as follows:
 > **Note:** After locking, vouchers in the locked period cannot be edited or deleted. To edit, unlock first (Delete lock command).
 
 ![](../.gitbook/assets/gl-process-06.png)
+
+---
+
+### Connect to HR software
+
+**When to use:** When the business uses separate HR (payroll) software and wants to **pull payroll data** from HR to auto-generate the salary accounting entry in SmartBooks, instead of typing it manually.
+
+![](../.gitbook/assets/gl-process-07.png)
+
+To connect and transfer payroll data, proceed as follows:
+
+1. Declare the connection: **Server name**, **User ID**, **Password**, and choose the HR **Database**.
+2. Enter the **Salary period**, the entry **Description**, and the accounts: **Dr 6xx** (salary expense), **Cr 334** (payables to employees), **Cr 338** (deductions on salary).
+3. Click **Load data** to load payroll data by team into the grid (use **Apply 6xx / Apply 334** to set the account on all rows).
+4. Click **Save settings** to save the connection, then **Transfer data** to create the General Ledger entry.
+
+- **Operational notes:**
+  - You need complete connection details (server / user / password / database) to load data.
+  - The generated entry is of type GM (monthly salary); the voucher number runs automatically by period. If an error occurs during transfer, the whole operation is rolled back.
+
+---
+
+### Delete multiple vouchers
+
+**When to use:** When you need to **bulk-delete** entered vouchers by period or by year (e.g. cleaning up wrongly entered or test data) across the General Ledger, Payables, Receivables, Cash, and Inventory modules.
+
+![](../.gitbook/assets/gl-process-08.png)
+
+To delete multiple vouchers, proceed as follows:
+
+1. Choose the **Module** to delete from and the filter scope: **By period** (`mm-yyyy`) or **By year** (`yyyy`).
+2. On the voucher list grid, tick the vouchers to delete.
+3. Click **Execute**, then confirm to delete.
+
+- **Operational notes:**
+  - The function requires **Post / Unpost** rights. Each deletion is logged for audit.
+  - The system automatically skips vouchers that cannot be deleted, e.g. AP invoices already allocated to payments, or e-invoices already printed. The result shows the count of deleted / skipped / failed.
+  - This is a **permanent deletion** of voucher data — consider carefully and back up before running.

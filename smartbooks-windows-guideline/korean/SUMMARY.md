@@ -77,6 +77,7 @@
 * [9.5	세금계산서 발행](self-invoice-module-1/9.5.md)
 * [9.6	전자세금계산서 발행](self-invoice-module-1/9.6.md)
 * [9.7	전자세금계산서 관리](self-invoice-module-1/9.7.md)
+* [9.8 국세청에서 매입 세금계산서 가져오기](self-invoice-module-1/9.8.md)
 
 ## 10. 예산 모듈 <a href="#budget-module" id="budget-module"></a>
 
