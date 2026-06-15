@@ -1,4 +1,4 @@
-# 7.1 BOM
+﻿# 7.1 BOM
 
 Phương pháp BOM (Bill of Materials — Định mức nguyên vật liệu) áp dụng cho doanh nghiệp sản xuất có xây dựng bảng định mức NVL chi tiết cho từng sản phẩm. Đây là phương pháp tính giá thành chính xác nhất, cho phép so sánh chênh lệch giữa NVL thực tế và định mức.
 
@@ -6,7 +6,7 @@ Phương pháp BOM (Bill of Materials — Định mức nguyên vật liệu) á
 
 Quy trình gồm 11 bước:
 
-**Bước 1 — Xây dựng bảng định mức cho mỗi sản phẩm**
+**Bước 1 — Xây dựng bảng định mức nguyên vật liệu (BOM) cho mỗi sản phẩm**
 
 Khai báo danh sách NVL và khối lượng cần thiết để sản xuất 1 đơn vị sản phẩm.
 

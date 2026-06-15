@@ -12,13 +12,13 @@ Select method from Company Information
 
 <figure><img src="https://lh7-us.googleusercontent.com/BTS-L92GXGtMLtJVobx6Uy_CxLHqgLzAVGZrQbcqICS-BZSQlfNG1ofKDF7XwXWwVmrYUUjyEPs7SVwgCF56UL2cXxCliLomZdUAtZmkubnBEOcM8ZL6qtnS-D8-ssOIiWHrLMofDQ-hLtfwoKrC57fkALicDug4" alt=""><figcaption></figcaption></figure>
 
-### Step 1: Setting up the norms table for each product
+### Step 1: Setting up the Bill of Materials (BOM) for each product
 
-What are the marterials making the A product?, How much quantity of each material do a product needed to make?).
+What materials are required to manufacture Product A?, What quantity of each material is needed for one finished product?
 
 Each product can use from 1 -> 100 materials (Can be customized if the number of materials is more than 100). Materials can set up according to kg, pcs , metre, bottles ( depending on each type of product )
 
-In this step, when setting up on smart book will create the registration section for norm of each product and create Excel file to import in cases where the company has a lot of the product code .
+In this step, when setting up on smart book will create the registration section for the Bill of Materials (BOM) of each product and create Excel file to import in cases where the company has a lot of the product code .
 
 Check the figure below for details
 
