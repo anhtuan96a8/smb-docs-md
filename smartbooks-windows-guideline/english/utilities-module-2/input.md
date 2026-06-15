@@ -4,4 +4,4 @@ Enter your registered username or registered email address to login the system. 
 
 <figure><img src="../.gitbook/assets/portal-input-02.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="https://lh7-us.googleusercontent.com/FqBxf49cmVEkqCK_ixzdV5CFSV2wpTWjJAAe4E0HacalxjFrW3vkz5DthFX7XQIKy0pMchUFL__e38n10DMv4_HOFAH4I1JeM_j9mr0ySl2gKAtWXG-VJJ_dkRS2Flc8UHppCFmwRigOhxZSFnZ6t_D9NeJzrHKY" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/portal-input-01.png" alt=""><figcaption></figcaption></figure>
