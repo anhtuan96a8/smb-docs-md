@@ -42,7 +42,7 @@ To create a fixed asset addition voucher, the user proceeds as follows:
 
 **When to use:** When adjusting the historical cost or residual value of a fixed asset / prepaid expense per a revaluation decision (due to market price changes, upgrades, or government agency requirements).
 
-> **Example:** Revalue machinery due to upgrade — increase historical cost by 10,000,000 VND, Debit Account 211 / Credit Account 412 (Asset Revaluation Reserve).
+> **Example:** Revalue machinery due to upgrade — increase historical cost by 10,000,000 VND, Debit Account 211 / Credit Account 412 (Asset Revaluation Surplus/Deficit).
 
 To create an FA revaluation voucher, the user proceeds as follows:
 
@@ -60,7 +60,7 @@ To create an FA revaluation voucher, the user proceeds as follows:
   - When posting, the system simultaneously updates the FA value in the master data and records the revaluation difference journal entry.
   - FA revaluation must have an authorized decision or an inventory and revaluation report.
 
-> **Note:** FA revaluation differences are recorded in Account 412 (Asset Revaluation Reserve).
+> **Note:** FA revaluation differences are recorded in Account 412 (Asset Revaluation Surplus/Deficit).
 
 ---
 
@@ -82,7 +82,7 @@ To create a fixed asset disposal voucher, the user proceeds as follows:
 6. Click **Save** to complete.
 
 - **General Information:**
-  - Voucher No. / Voucher Date / Accounting Period / Voucher No.: Automatically generated per configuration rules.
+  - Voucher No. / Voucher Date / Accounting Period / Document No.: Automatically generated per configuration rules.
   - Processing Status: Select Hold or Released.
   - Asset Type: Select Fixed Asset or Tools.
   - Currency / Exchange Rate: Default VND, rate 1.00.

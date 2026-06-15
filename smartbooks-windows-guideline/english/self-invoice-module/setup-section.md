@@ -1,4 +1,4 @@
-# 8.1 Setup Section
+﻿# 8.1 Setup Section
 
 ### Invoice Issuance
 
@@ -25,7 +25,7 @@ To register invoice information, the user proceeds as follows:
 To cancel an invoice, the user proceeds as follows:
 
 1. Enter the **Invoice Cancellation Date**.
-2. Enter company information: Company Name, Address, Tax Code.
+2. Enter company information: Company Name, Address, Tax Identification Number (TIN).
 3. Select the **Invoice Cancellation Method** according to regulations.
 4. Click **Save** to complete.
 
@@ -40,7 +40,7 @@ To cancel an invoice, the user proceeds as follows:
 To prepare the report, the user proceeds as follows:
 
 1. Enter the **Report Number** and **Report Date**.
-2. Enter company information: Company Name, Address, Tax Code.
+2. Enter company information: Company Name, Address, Tax Identification Number (TIN).
 3. Enter the **Reason** for the lost, burned, or damaged invoices.
 4. Click **Save** to complete.
 
