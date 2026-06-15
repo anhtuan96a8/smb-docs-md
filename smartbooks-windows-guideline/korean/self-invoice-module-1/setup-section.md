@@ -1,10 +1,10 @@
 ﻿# 9.1	전자세금계산서 공급업체 등록
 
-<figure><img src="../.gitbook/assets/costing-method-phased-02.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/einvoice-provider-01.png" alt=""><figcaption></figcaption></figure>
 
 ### 9.1  전자세금계산서 공급업체 등록
 
-<figure><img src="../.gitbook/assets/costing-method-price-09.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/einvoice-provider-02.png" alt=""><figcaption></figcaption></figure>
 
 -공급업체 선택
 

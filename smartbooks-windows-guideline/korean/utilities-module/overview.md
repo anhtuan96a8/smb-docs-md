@@ -2,11 +2,11 @@
 
 #### 12.전표검토 모듈
 
-<figure><img src="../.gitbook/assets/portal-screens-09.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/util-overview-02.png" alt=""><figcaption></figcaption></figure>
 
 #### 12.1  전표 정렬 <a href="#toc201565742" id="toc201565742"></a>
 
-<figure><img src="../.gitbook/assets/portal-screens-10.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/util-sort-01.png" alt=""><figcaption></figcaption></figure>
 
 데이터 입력과정에서 순서대로 정렬되지 않은 전표를 정렬하는 기능을 수행합니다.
 

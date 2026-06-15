@@ -2,7 +2,7 @@
 
 승인 시스템은 승인 시스템과 보고서의 두 부분으로 구성됩니다.
 
-<figure><img src="../.gitbook/assets/einvoice-form-01.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/approval-overview-01.png" alt=""><figcaption></figcaption></figure>
 
 ### 13.1 승인 시스템
 
@@ -40,11 +40,11 @@
 
 아무 것도 입력하지 않으면 모든 사람에게 기본값이 적용됩니다.
 
-<figure><img src="../.gitbook/assets/einvoice-issue-01.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/approval-overview-02.png" alt=""><figcaption></figcaption></figure>
 
 #### 13.1.2 결제요청
 
-<figure><img src="../.gitbook/assets/einvoice-issue-02.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/approval-overview-03.png" alt=""><figcaption></figcaption></figure>
 
 이 화면을 통해 요청자는 다음을 포함하여 각 양식의 상태로 요청서를 관리할 수 있습니다.
 
@@ -66,7 +66,7 @@
 
 새로 추가를 클릭하여 승인 요청 정보를 입력하세요.
 
-<figure><img src="../.gitbook/assets/einvoice-issue-03.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/approval-input-01.png" alt=""><figcaption></figcaption></figure>
 
 화면이 나타나면 필수 내용을 작성합니다.
 
@@ -96,7 +96,7 @@
 
 **13.1.3 결제 승인**
 
-<figure><img src="../.gitbook/assets/einvoice-issue-04.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/approval-overview-04.png" alt=""><figcaption></figcaption></figure>
 
 결제 승인 담당자는 이 영역을 보고 다음을 포함한 3가지 상태의 요청 양식 목록을 검색할 때 사용자(승인자) 지원을 받을 수 있습니다.
 
@@ -110,7 +110,7 @@
 
 승인자는 해당 항목을 더블클릭하면 세부 화면에 승인 내용이 표시됩니다.
 
-<figure><img src="../.gitbook/assets/einvoice-issue-05.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/approval-overview-05.png" alt=""><figcaption></figcaption></figure>
 
 이 창을 통해 승인자는 결제 승인에 대한 결정을 내릴 수 있으며 다음을 포함한 3가지 상태가 있습니다.
 
@@ -146,7 +146,7 @@
 
 결제 세부정보를 보려면 두 번 클릭하세요
 
-<figure><img src="../.gitbook/assets/einvoice-issue-06.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/approval-overview-06.png" alt=""><figcaption></figcaption></figure>
 
 이 화면에서 캐셔는 실제 지불 금액을 입력합니다.
 
@@ -158,7 +158,7 @@
 
 결제 처리를 클릭하면 결제 바우처가 생성됩니다
 
-<figure><img src="../.gitbook/assets/einvoice-e-issue-01.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/approval-overview-07.png" alt=""><figcaption></figcaption></figure>
 
 인쇄를 클릭하여 인쇄본을 발행하고 종이에 인쇄하여 서명하세요.
 
@@ -170,7 +170,7 @@
 
 결제 금액
 
-<figure><img src="../.gitbook/assets/po-input-01.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/approval-overview-08.png" alt=""><figcaption></figcaption></figure>
 
 이 지불 바우처에는 수취인 서명, 서명 날짜도 표시됩니다.
 

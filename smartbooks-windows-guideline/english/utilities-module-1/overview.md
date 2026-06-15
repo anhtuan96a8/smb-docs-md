@@ -43,11 +43,11 @@ If you do not enter anything, the default is applied for everyone
 
 This screen allows requester to manage his/her requisition with the status of each form, including:&#x20;
 
-* Wait request – the form recently created and sent (not yet obtain any settlement from Approver)
-* Wait Approve – there is at least one person approve this form
-* Payable – complete approval process and proceed payment
-* Finished – receipt money and finish the process
-* Reject – for case Approver reject a request
+* Pending – the form recently created and sent (not yet approved by any approver)
+* In Approval – there is at least one person currently approving this form
+* Approved for Payment – approval process is complete and payment can be processed
+* Completed – payment received and process finished
+* Rejected – the approver rejected the request
 
 And requester is able to manage his/her requisition by period from date to date.
 
@@ -118,7 +118,7 @@ And it support to search by period including 2 date types:
 
 Steps:&#x20;
 
-* Click into finished-payment-standby status (finished)
+* Select the status: Awaiting Payment or Payment Completed
 * Select from date … to date …
 * Click View or export into excel file
 
