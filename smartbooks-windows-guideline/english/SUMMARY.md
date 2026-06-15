@@ -1,7 +1,9 @@
-# Table of contents
+﻿# Table of contents
 
 * [SMARTBOOKS OVERVIEW](README.md)
+* [Login Process](login-process.md)
 * [Hotkeys and icons are used on the Smartbooks System](hotkeys.md)
+* [System Settings](system-settings.md)
 
 ## 1. GENERAL LEDGER MODULE <a href="#general-ledger-module" id="general-ledger-module"></a>
 
@@ -54,8 +56,8 @@
 ## 7. COSTING METHOD <a href="#costing-method" id="costing-method"></a>
 
 * [7.1 BOM](inventory-management-module-1/setup.md)
-* [7.2 Simple Method](inventory-management-module-1/voucher-input.md)
-* [7.3 Coefficient](inventory-management-module-1/production-cost-calculation-and-cost-of-sales-calculation-process.md)
+* [7.2 Simple Method](inventory-management-module-1/7.2-simple-method.md)
+* [7.3 Coefficient Method](inventory-management-module-1/7.3-coefficient-method.md)
 * [7.4 Selling Price](inventory-management-module-1/7.4-selling-price.md)
 * [7.5 Phased](inventory-management-module-1/7.5-phased.md)
 * [7.6 Costing](inventory-management-module-1/7.6-costing.md)
