@@ -34,7 +34,7 @@ To batch-process vouchers, the user proceeds as follows:
 
 ---
 
-### Exchange Rate Variance Evaluation
+### Foreign Currency Revaluation
 
 **Applicable operation:** When the company has foreign currency transactions (USD, EUR, KRW, etc.) and needs to process exchange rate variances at different points in time — for proper accounting in accordance with Vietnamese Accounting Standards.
 

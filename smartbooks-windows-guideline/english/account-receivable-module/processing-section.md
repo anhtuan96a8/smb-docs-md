@@ -1,6 +1,6 @@
 ﻿# 3.3 Processing Section
 
-### Release Multiple Vouchers
+### Post Multiple Vouchers
 
 **When to use:** To post or unpost multiple receivable vouchers in bulk within a period — instead of opening each sales invoice/receipt individually.
 
@@ -32,4 +32,4 @@ To batch-process vouchers, the user proceeds as follows:
 
 > **System validations on processing:** Vouchers must be valid, the accounting period must be open, and the user must have posting/unposting permissions.
 
-> **Note:** Only vouchers in Hold status are displayed for posting. After posting, vouchers change to Released status and are reflected in the General Ledger.
+> **Note:** Only vouchers in Hold status are displayed for posting. After posting, vouchers change to Posted status and are reflected in the General Ledger.

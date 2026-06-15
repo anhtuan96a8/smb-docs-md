@@ -72,7 +72,7 @@
 * [9.2 Register Account Connection](e-invoice/9.2-register-account-connection.md)
 * [9.3 User Register](e-invoice/9.3-user-register.md)
 * [9.4 E-invoice form register](e-invoice/9.4-e-invoice-form-register.md)
-* [9.5 Issues invoice](e-invoice/9.5-issues-invoice.md)
+* [9.5 Invoice Issuance](e-invoice/9.5-issues-invoice.md)
 * [9.6 Issues E-invoice](e-invoice/9.6-issues-e-invoice.md)
 * [9.7 E-invoice Management](e-invoice/setup.md)
 
@@ -100,8 +100,8 @@
 ## 13. APPROVAL SYSTEM <a href="#approval-system" id="approval-system"></a>
 
 * [13.1 Approval System](utilities-module-1/overview.md)
-* [13.2 Cashier' book begining period](utilities-module-1/13.2-cashier-book-begining-period.md)
-* [13.3 Cashier collects money](utilities-module-1/input.md)
+* [13.2 Cashier's Book — Beginning Period](utilities-module-1/13.2-cashier-book-begining-period.md)
+* [13.3 Cashier Cash Disbursement](utilities-module-1/input.md)
 * [13.4 Report on Cashier money](utilities-module-1/13.4-report-on-cashier-money.md)
 
 ## 14. CUSTOMER PORTAL <a href="#customer-portal" id="customer-portal"></a>

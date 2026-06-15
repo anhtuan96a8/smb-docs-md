@@ -4,4 +4,4 @@
 
 ![](<../.gitbook/assets/util-input-01.png>)
 
-### From funciton config (7) , system can calculate and export data.
+### From function config (7), the system can calculate and export data by group/project and date range.

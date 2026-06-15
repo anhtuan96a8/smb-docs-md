@@ -1,6 +1,6 @@
 ﻿# 2.4 AP Inquiry Section
 
-### Account Payable Journal Detail
+### Accounts Payable Transaction Detail
 
 **When to use:** To summarize or review detailed journal entries related to payables (vendors, other payables) within a period — for payable reconciliation and verification before generating reports.
 

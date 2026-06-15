@@ -1,6 +1,6 @@
 ﻿# 3.4 AR Inquiry Section
 
-### Account Receivable Journal Detail
+### Accounts Receivable Transaction Detail
 
 **When to use:** To summarize or review detailed journal entries related to receivables (customers, other receivables) within a period — for receivable reconciliation and verification before generating reports.
 

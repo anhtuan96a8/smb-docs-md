@@ -2,30 +2,32 @@
 
 Smartbooks accounting software comprises of 14 modules: **General Ledger (GL)**, **Accounts Payable (AP), Accounts Receivable (AR)**, **Cash Management (CA), Fixed Asset Management (FA)**, **Inventory Management (IN), Invoice, Purchase Order (PO), Sales Order (SO)**, **E-invoice, Approval System, Budget, System management and Utilities.**
 
-**General Ledger**: User may set up, enter account information, record closing journal entries and prepare financial reports.
+**General Ledger**: Users can set up the chart of accounts, enter accounting data, post period-end closing entries, and prepare financial statements.
 
-**Accounts Payable**: This module allows the user to record accounts payable and track payable amount settlement to the supplier.
+**Accounts Payable**: This module allows the user to post accounts payable transactions and track outstanding payment obligations with suppliers.
 
-**Accounts Receivable**: This module allows user to record accounts receivable and track receivable amount settlement by customer.
+**Accounts Receivable**: This module allows the user to post accounts receivable transactions and track outstanding payment obligations from customers.
 
-**Cash Management**: This module allows user to record receipts and payments, and track cash and bank balances.
+**Cash Management**: This module allows the user to record receipts and payments, and track cash and bank balances.
 
-**Fixed Asset Management**: This module allows user to follow up fixed assets, calculate depreciation and allocate prepaid expenses.
+**Fixed Asset Management**: This module allows the user to manage fixed assets, calculate depreciation, and allocate prepaid expenses.
 
-**Inventory Management**: This module allows user to follow up inventory movement and cost of goods sold.
+**Inventory Management**: This module allows the user to track inventory movement and cost of goods sold.
 
-**Invoice**: This module allow the user to self-print VAT invoice in case the company is permitted to the self-print invoice.
+**Costing Method**: This module supports four product costing methods: simple, coefficient, selling price, and phased — allowing accurate cost allocation per production batch.
 
-**E-Invoice**: This module allow the user to issues VAT e-invoice. Connect with Viettel, VNPT … supplier.
+**Invoice**: This module allows the user to issue self-printed VAT invoices for companies registered and permitted to self-issue invoices.
 
-**Approval System with WebVersion:** This module manages multi-level payment approval workflow: payment request, approval and disbursement.
+**E-Invoice**: This module allows the user to issue, track, and cancel e-invoices through e-invoice service providers (Viettel, VNPT, etc.).
 
-**Budget:** This module allows the user to manage the budget for company control
+**Approval System (Web):** This module manages multi-level payment approval workflow: payment request, approval and disbursement.
 
-**Purchase Order**: This module allows user to manage materials required for purchasing, purchased and still need to be purchased.
+**Budget:** This module allows the user to manage the budget for company control.
 
-**Sales Order**: This module allows user to manage Sales Orders from customer ordered, completed orders and still need to be delivered orders.
+**Purchase Order**: This module allows the user to manage materials required for purchasing, purchased and still to be purchased.
 
-**System Management**: This module allows user to create a list of the tax rate, exchange rate, opening balance input, user access permission, setup password, company information, user, …
+**Sales Order**: This module allows the user to manage sales orders from customers: ordered, completed, and pending delivery.
 
-**Utilities**: This module is used to check incorrect, double recorded Voucher. Sorting Voucher following order sequence.
+**System Management**: This module allows the user to configure shared reference data, manage user accounts and access permissions, and adjust system settings.
+
+**Utilities**: This module is used to sort vouchers by sequence, and to check for incorrect or duplicate voucher entries.

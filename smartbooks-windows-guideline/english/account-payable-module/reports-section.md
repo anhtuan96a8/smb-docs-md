@@ -24,7 +24,7 @@
 
 ---
 
-### General Journal 331-338
+### Summary Account Ledger 331-338
 
 **When to use:** To view summary balances and transactions of payable accounts (331 — Vendor Payable, 333 — Tax Payable, 334 — Employee Payable, 338 — Other Payables...) within a period.
 
@@ -41,7 +41,7 @@ To view the report, the user proceeds as follows:
 
 ---
 
-### Detail Vendor Payment Journal
+### Detailed Vendor Payment Ledger
 
 **When to use:** To view detailed transactions for each vendor — for payable reconciliation and balance confirmation with vendors.
 

@@ -22,7 +22,7 @@
 
 - **Operational notes:**
   - Before viewing financial statements, ensure all vouchers in the period are posted and closing entries are complete.
-  - If report figures do not match, reconcile in order: Trial balance → General ledger summary → Sub-ledger detail → source vouchers.
+  - If report figures do not match, reconcile in order: Trial balance → General ledger summary → Detailed general ledger → source vouchers.
   - For foreign currency reports, verify currency and exchange rate on source vouchers before concluding discrepancies.
 
 > **System validations on View grid:** Report date/period range must be valid. Financial statements depend on line item configuration and closing entries; missing configuration may result in incomplete line items.
@@ -126,7 +126,7 @@ To view the report, proceed as follows:
 
 ---
 
-### Sub-ledger detail
+### Detailed general ledger
 
 **When to use:** When viewing detailed journal lines for one or all accounts in the period — for reconciliation, review, and tracing transaction sources.
 

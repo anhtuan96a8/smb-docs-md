@@ -55,7 +55,7 @@
 
 * [7.1 BOM](inventory-management-module-1/7.1-bom.md)
 * [7.2	단순 제조원가 계산법](inventory-management-module-1/7.2.md)
-* [7.3	가중치법](inventory-management-module-1/7.3.md)
+* [7.3	계수법](inventory-management-module-1/7.3.md)
 * [7.4	판매단가법](inventory-management-module-1/7.4.md)
 * [7.5	단계별 원가계산](inventory-management-module-1/7.5.md)
 * [7.6	원가계산](inventory-management-module-1/7.6.md)
@@ -91,13 +91,13 @@
 * [12.1	전표 정렬](utilities-module/overview.md)
 * [12.2	전표 대차금액 확인](utilities-module/12.2.md)
 * [12.3	전표 중복기입 확인](utilities-module/12.3.md)
-* [12.4	외상매출금 전표 확인](utilities-module/12.4.md)
-* [12.5	외상매입금 전표 확인](utilities-module/12.5.md)
-* [12.6	비용 센터, 고용 센터 및 이익 센터](utilities-module/12.6.md)
+* [12.4	거래처 미수금 잔액 확인](utilities-module/12.4.md)
+* [12.5	매입처 미지급금 잔액 확인](utilities-module/12.5.md)
+* [12.6	비용 센터, 업무 센터 및 이익 센터](utilities-module/12.6.md)
 * [12.7	팀별 이익 및 비용 구성](utilities-module/12.7.md)
 * [12.8	팀별 이익 및 비용 보고](utilities-module/12.8.md)
 
-## 13. 결재 시스템 <a href="#approval-system" id="approval-system"></a>
+## 13. 승인 시스템 <a href="#approval-system" id="approval-system"></a>
 
 * [13.1 승인 시스템:](utilities-module-1/overview.md)
 * [13.2 현금장부 시작기간](utilities-module-1/13.2.md)

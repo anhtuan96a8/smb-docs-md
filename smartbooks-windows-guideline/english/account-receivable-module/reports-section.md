@@ -24,7 +24,7 @@
 
 ---
 
-### General Journal 131-138
+### Summary Ledger 131-138
 
 **When to use:** To view summary balances and transactions of receivable accounts (131 — Customer Receivable, 136 — Internal Receivable, 138 — Other Receivables...) within a period.
 
@@ -41,7 +41,7 @@ To view the report, the user proceeds as follows:
 
 ---
 
-### Detail Customer Payment Journal
+### Customer Detailed Payment Ledger
 
 **When to use:** To view detailed transactions for each customer — for receivable reconciliation, balance confirmation with customers, and collection progress monitoring.
 
@@ -96,7 +96,7 @@ To view the report, the user proceeds as follows:
 
 ### Print Accounting Vouchers
 
-**When to use:** To print accounting vouchers (posting documents) of the Account Receivable module by date range — for accounting record keeping or attachment to source documents.
+**When to use:** To print accounting vouchers (posting documents) of the Accounts Receivable module by date range — for accounting record keeping or attachment to source documents.
 
 To print accounting vouchers, the user proceeds as follows:
 
