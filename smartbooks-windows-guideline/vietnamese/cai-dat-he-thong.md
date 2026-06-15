@@ -4,9 +4,9 @@
 
 **Nghiệp vụ áp dụng:** Khai báo thông tin doanh nghiệp (tên công ty, địa chỉ, MST, logo, năm tài chính) — đây là bước bắt buộc khi bắt đầu sử dụng phần mềm hoặc khi cần thay đổi năm tài chính đang làm việc.
 
-![](../.gitbook/assets/general-setup-17.png)
+![](.gitbook/assets/general-setup-17.png)
 
-![](../.gitbook/assets/general-setup-18.png)
+![](.gitbook/assets/general-setup-18.png)
 
 Để thiết lập thông tin công ty, người dùng thực hiện như sau:
 
@@ -50,7 +50,7 @@
 
 **Nghiệp vụ áp dụng:** Khi người dùng cần thay đổi mật khẩu đăng nhập hệ thống để đảm bảo bảo mật tài khoản.
 
-![](../.gitbook/assets/general-setup-19.png)
+![](.gitbook/assets/general-setup-19.png)
 
 Để đổi mật khẩu, người dùng thực hiện như sau:
 
@@ -59,7 +59,7 @@
 3. Nhập lại **Xác nhận mật khẩu** mới.
 4. Nhấn **OK** để hoàn tất.
 
-![](../.gitbook/assets/general-setup-20.png)
+![](.gitbook/assets/general-setup-20.png)
 
 - **Các nút chức năng:**
   - OK: Xác nhận đổi mật khẩu.
@@ -79,7 +79,7 @@
 
 Cho phép Quản trị viên khởi tạo và quản lý các tài khoản đăng nhập độc lập cho từng nhân sự.
 
-![](../.gitbook/assets/general-setup-01.png)
+![](.gitbook/assets/general-setup-01.png)
 
 Để thêm người dùng, người dùng thực hiện như sau:
 
@@ -88,7 +88,7 @@ Cho phép Quản trị viên khởi tạo và quản lý các tài khoản đăn
 3. Thiết lập **Mật khẩu** cho tài khoản mới.
 4. Nhấn **Lưu** để lưu.
 
-![](../.gitbook/assets/general-setup-02.png)
+![](.gitbook/assets/general-setup-02.png)
 
 - **Các nút chức năng:**
   - F3 tại Mã người dùng: Tìm người dùng đã có để xem hoặc chỉnh sửa.
@@ -103,9 +103,9 @@ Cho phép Quản trị viên khởi tạo và quản lý các tài khoản đăn
 
 Xác định người dùng được phép truy cập những phân hệ nào (GL, AP, AR, CA, IN…).
 
-![](../.gitbook/assets/general-setup-03.png)
+![](.gitbook/assets/general-setup-03.png)
 
-![](../.gitbook/assets/general-setup-04.png)
+![](.gitbook/assets/general-setup-04.png)
 
 Để phân quyền phân hệ, người dùng thực hiện như sau:
 
@@ -127,7 +127,7 @@ Phân quyền chi tiết theo chức năng trong từng phân hệ đã được
 
 > **Ví dụ:** Phân quyền truy cập phân hệ "Quản lý kho" nhưng chỉ được phép xem báo cáo nhập xuất tồn, tình hình tồn kho — không được phép thêm/xóa/sửa chứng từ kho.
 
-![](../.gitbook/assets/general-setup-05.png)
+![](.gitbook/assets/general-setup-05.png)
 
 Để phân quyền chi tiết, người dùng thực hiện như sau:
 
@@ -136,7 +136,7 @@ Phân quyền chi tiết theo chức năng trong từng phân hệ đã được
 3. Tại lưới dữ liệu, tích chọn hoặc bỏ tích các chức năng cần phân quyền (xem, thêm, xóa, sửa, sao chép, in chứng từ, nhập liệu, xuất Excel, ghi sổ, bỏ ghi sổ).
 4. Nhấn **Lưu** để hoàn tất.
 
-![](../.gitbook/assets/general-setup-06.png)
+![](.gitbook/assets/general-setup-06.png)
 
 - **Ô chọn quyền chi tiết:**
   - Xem: Cho phép mở màn hình và xem dữ liệu.
@@ -174,7 +174,7 @@ Phân quyền chi tiết theo chức năng trong từng phân hệ đã được
 1. Nhập khoảng thời gian vào ô **Từ ngày / Đến ngày**.
 2. Nhấn **Xem lưới** để truy xuất danh sách chứng từ đã xóa.
 
-![](../.gitbook/assets/general-setup-07.png)
+![](.gitbook/assets/general-setup-07.png)
 
 - **Các nút chức năng:**
   - Xem lưới: Tải danh sách chứng từ đã xóa theo khoảng ngày.
@@ -191,7 +191,7 @@ Phân quyền chi tiết theo chức năng trong từng phân hệ đã được
 
 **Nghiệp vụ áp dụng:** Nhập dữ liệu chứng từ hàng loạt từ file Excel vào từng phân hệ kế toán tương ứng — giúp tối ưu hóa thời gian nhập liệu, giảm thiểu sai sót thủ công và nâng cao hiệu suất xử lý dữ liệu.
 
-![](../.gitbook/assets/general-setup-08.png)
+![](.gitbook/assets/general-setup-08.png)
 
 Để nhập dữ liệu từ Excel, người dùng thực hiện như sau:
 
@@ -205,7 +205,7 @@ Phân quyền chi tiết theo chức năng trong từng phân hệ đã được
 8. Sửa dữ liệu trực tiếp trên lưới hoặc quay lại file Excel để sửa, sau đó đọc lại file nếu cần.
 9. Khi không còn lỗi chặn nhập dữ liệu, nhấn **Nhập dữ liệu** để ghi dữ liệu vào SmartBooks.
 
-![](../.gitbook/assets/general-setup-09.png)
+![](.gitbook/assets/general-setup-09.png)
 
 - **Các trường và nút chức năng:**
   - Phân hệ: Chọn phân hệ/chứng từ cần nhập dữ liệu. Mẫu file, danh sách cột và quy tắc kiểm tra sẽ thay đổi theo phân hệ đã chọn.
@@ -259,7 +259,7 @@ Phân quyền chi tiết theo chức năng trong từng phân hệ đã được
 
 **Nghiệp vụ áp dụng:** Mở khóa các chứng từ đã ghi sổ thuộc một phân hệ bất kỳ, đưa chứng từ quay về trạng thái **Chưa ghi sổ** để có thể thực hiện hiệu chỉnh hoặc sửa đổi thông tin sai sót.
 
-![](../.gitbook/assets/general-setup-10.png)
+![](.gitbook/assets/general-setup-10.png)
 
 Để điều chỉnh chứng từ đã ghi sổ, người dùng thực hiện như sau:
 
@@ -268,7 +268,7 @@ Phân quyền chi tiết theo chức năng trong từng phân hệ đã được
 3. Tại lưới dữ liệu, tích chọn vào ô vuông ở cột đầu tiên tương ứng với các chứng từ cần mở khóa.
 4. Nhấn **Xử lý** để thực thi — các chứng từ được chọn sẽ tự động chuyển về trạng thái Chưa ghi sổ, cho phép chỉnh sửa hoặc xóa.
 
-![](../.gitbook/assets/general-setup-11.png)
+![](.gitbook/assets/general-setup-11.png)
 
 - **Ô chọn và nút chức năng:**
   - Kỳ kế toán: Lọc chứng từ theo một kỳ kế toán cụ thể.
@@ -288,7 +288,7 @@ Phân quyền chi tiết theo chức năng trong từng phân hệ đã được
 
 **Nghiệp vụ áp dụng:** Quản trị viên hoặc nhân sự được phân quyền thực hiện xóa hàng loạt các chứng từ/bút toán theo danh sách thuộc từng phân hệ — giúp xử lý nhanh dữ liệu lỗi hoặc dữ liệu nhập thử nghiệm.
 
-![](../.gitbook/assets/general-setup-12.png)
+![](.gitbook/assets/general-setup-12.png)
 
 Để xóa chứng từ hàng loạt, người dùng thực hiện như sau:
 
@@ -297,7 +297,7 @@ Phân quyền chi tiết theo chức năng trong từng phân hệ đã được
 3. Tại lưới dữ liệu, tích chọn các chứng từ cần xóa.
 4. Nhấn **Thực hiện / Xử lý** để thực hiện xóa.
 
-![](../.gitbook/assets/general-setup-13.png)
+![](.gitbook/assets/general-setup-13.png)
 
 - **Ô chọn và nút chức năng:**
   - Kỳ kế toán: Lọc chứng từ theo một kỳ kế toán cụ thể.
@@ -316,9 +316,9 @@ Phân quyền chi tiết theo chức năng trong từng phân hệ đã được
 
 **Nghiệp vụ áp dụng:** Quản trị viên thiết lập quy tắc đánh số chứng từ tự động và cấu hình số chữ số sau dấu thập phân (số lẻ) cho các chỉ tiêu số lượng, đơn giá, thành tiền theo từng màn hình nhập liệu cụ thể.
 
-![](../.gitbook/assets/general-setup-14.png)
+![](.gitbook/assets/general-setup-14.png)
 
-![](../.gitbook/assets/general-setup-15.png)
+![](.gitbook/assets/general-setup-15.png)
 
 - **Các trường và nút chức năng:**
   - Loại chứng từ/màn hình: Chọn phạm vi áp dụng quy tắc đánh số hoặc số chữ số thập phân.
@@ -337,7 +337,7 @@ Phân quyền chi tiết theo chức năng trong từng phân hệ đã được
 
 **Nghiệp vụ áp dụng:** Chuyển đổi giao diện làm việc sang ngôn ngữ phù hợp với nhu cầu sử dụng — hệ thống hỗ trợ đa ngôn ngữ: Tiếng Việt, Tiếng Anh, Hàn Quốc, Trung Quốc, Nhật Bản, Tiếng Khmer.
 
-![](../.gitbook/assets/general-setup-16.png)
+![](.gitbook/assets/general-setup-16.png)
 
 - **Cách thực hiện:**
   1. Mở chức năng **Ngôn ngữ**.

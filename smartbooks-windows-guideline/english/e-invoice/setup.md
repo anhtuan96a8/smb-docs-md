@@ -16,7 +16,7 @@ This function will have an option :
 
 For invoice form: click choose invoices and choose from the combo box, an Invoice form will be applied by combo box value
 
-![](<../.gitbook/assets/1invoice-report-03.png>)
+![](<../.gitbook/assets/einvoice-setup-02.png>)
 
 ![](<../.gitbook/assets/einvoice-setup-03.png>)
 

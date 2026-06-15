@@ -14,4 +14,4 @@ SmartBooks 회계 소프트웨어에서 작업을 시작하려면 사용자는 �
 
 **4단계: 로그인.** **OK/Enter**를 클릭합니다. 시스템은 계정을 확인하고 사용자별 권한을 불러옵니다. 권한이 변경된 경우 사용자는 **로그아웃 후 다시 로그인**해야 합니다.
 
-![](<../.gitbook/assets/general-input-01.png>)
+![](<.gitbook/assets/general-input-01.png>)

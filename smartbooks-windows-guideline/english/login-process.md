@@ -14,4 +14,4 @@ To start working in SmartBooks accounting software, users log in in the followin
 
 **Step 4: Log in.** Click **OK/Enter**. The system validates the account and loads permissions by user. After permissions are changed, the user must **log out and log in again**.
 
-![](<../.gitbook/assets/general-input-01.png>)
+![](<.gitbook/assets/general-input-01.png>)

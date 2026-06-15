@@ -4,9 +4,9 @@
 
 **사용 시기:** 회사명, 주소, 사업자등록번호, 로고, 회계연도, 원가계산 방법 등 회사 기본 정보를 등록합니다. 소프트웨어를 처음 사용하거나 작업 회계연도를 변경할 때 반드시 설정해야 합니다.
 
-![](../.gitbook/assets/general-setup-17.png)
+![](.gitbook/assets/general-setup-17.png)
 
-![](../.gitbook/assets/general-setup-18.png)
+![](.gitbook/assets/general-setup-18.png)
 
 회사 정보를 설정하려면 다음과 같이 합니다.
 
@@ -46,14 +46,14 @@
 
 **사용 시기:** 계정 보안을 위해 로그인 비밀번호를 변경할 때 사용합니다.
 
-![](../.gitbook/assets/general-setup-19.png)
+![](.gitbook/assets/general-setup-19.png)
 
 1. **현재 비밀번호**를 입력합니다.
 2. **새 비밀번호**를 입력합니다.
 3. **비밀번호 확인**을 다시 입력합니다.
 4. **OK**를 클릭합니다.
 
-![](../.gitbook/assets/general-setup-20.png)
+![](.gitbook/assets/general-setup-20.png)
 
 > **시스템 확인:** 현재 비밀번호가 맞아야 하며 새 비밀번호와 확인 비밀번호가 일치해야 합니다.
 
@@ -65,20 +65,20 @@
 
 #### 사용자 생성
 
-![](../.gitbook/assets/general-setup-01.png)
+![](.gitbook/assets/general-setup-01.png)
 
 1. **사용자 ID**를 입력하거나 **F3**으로 기존 사용자를 조회합니다.
 2. **사용자명**, **전화번호**, **위치**, **이메일**을 입력합니다.
 3. 새 계정의 비밀번호를 설정합니다.
 4. **저장**을 클릭합니다.
 
-![](../.gitbook/assets/general-setup-02.png)
+![](.gitbook/assets/general-setup-02.png)
 
 #### 모듈 접근 권한
 
-![](../.gitbook/assets/general-setup-03.png)
+![](.gitbook/assets/general-setup-03.png)
 
-![](../.gitbook/assets/general-setup-04.png)
+![](.gitbook/assets/general-setup-04.png)
 
 1. 사용자명을 입력하거나 **F3**으로 사용자를 선택합니다.
 2. GL, AP, AR, CA, IN 등 접근을 허용할 모듈을 체크합니다.
@@ -88,14 +88,14 @@
 
 #### 상세 기능 권한
 
-![](../.gitbook/assets/general-setup-05.png)
+![](.gitbook/assets/general-setup-05.png)
 
 1. **F3**으로 권한을 부여할 사용자를 선택합니다.
 2. 기존 권한을 빠르게 복사하려면 **권한 복사 원본 사용자**를 선택하고 복사 버튼을 클릭합니다.
 3. 조회, 추가, 삭제, 수정, 복사, 인쇄, 가져오기, Excel 내보내기, 전기, 전기 취소 권한을 체크 또는 해제합니다.
 4. **저장**을 클릭합니다.
 
-![](../.gitbook/assets/general-setup-06.png)
+![](.gitbook/assets/general-setup-06.png)
 
 > **참고:** 권한 변경 후 사용자는 로그아웃 후 다시 로그인해야 새 권한이 적용됩니다. 업무에 필요한 최소 권한만 부여하는 것이 좋습니다.
 
@@ -108,7 +108,7 @@
 1. **시작일 / 종료일**을 입력합니다.
 2. **그리드 보기**를 클릭합니다.
 
-![](../.gitbook/assets/general-setup-07.png)
+![](.gitbook/assets/general-setup-07.png)
 
 ---
 
@@ -116,7 +116,7 @@
 
 **사용 시기:** 각 회계 모듈의 전표 데이터를 Excel 파일로 일괄 가져옵니다.
 
-![](../.gitbook/assets/general-setup-08.png)
+![](.gitbook/assets/general-setup-08.png)
 
 1. **가져오기 -> Excel에서 가져오기** 메뉴를 엽니다.
 2. GL, AP, AR, 입금, 출금, 재고입고, 재고출고 등 대상 모듈을 선택합니다.
@@ -127,7 +127,7 @@
 7. **오류/경고 정보** 열과 강조 표시된 셀을 확인합니다.
 8. 차단 오류가 없으면 **데이터 가져오기**를 클릭합니다.
 
-![](../.gitbook/assets/general-setup-09.png)
+![](.gitbook/assets/general-setup-09.png)
 
 - **빨간색:** 차단 오류입니다. 빨간 행이 있으면 파일 전체를 가져올 수 없습니다.
 - **노란색:** 경고입니다. 가져오기는 가능할 수 있으나 사용자가 반드시 확인해야 합니다.
@@ -138,14 +138,14 @@
 
 전기된 전표를 선택한 모듈에서 잠금 해제하여 **미전기** 상태로 되돌리고, 사용자가 수정할 수 있도록 합니다.
 
-![](../.gitbook/assets/general-setup-10.png)
+![](.gitbook/assets/general-setup-10.png)
 
 1. **모듈**을 선택합니다.
 2. **회계기간** 또는 **회계연도**로 조회합니다.
 3. 조정할 전표를 체크합니다.
 4. **처리**를 클릭합니다.
 
-![](../.gitbook/assets/general-setup-11.png)
+![](.gitbook/assets/general-setup-11.png)
 
 ---
 
@@ -153,14 +153,14 @@
 
 오류 데이터 또는 테스트 데이터를 정리하기 위해 모듈별 전표를 일괄 삭제할 때 사용합니다.
 
-![](../.gitbook/assets/general-setup-12.png)
+![](.gitbook/assets/general-setup-12.png)
 
 1. **모듈**을 선택합니다.
 2. **회계기간** 또는 **회계연도**로 조회합니다.
 3. 삭제할 전표를 체크합니다.
 4. **실행 / 처리**를 클릭합니다.
 
-![](../.gitbook/assets/general-setup-13.png)
+![](.gitbook/assets/general-setup-13.png)
 
 > **주의:** 삭제된 전표는 복구할 수 없습니다. 일괄 삭제 전 데이터를 백업하는 것이 좋습니다.
 
@@ -170,9 +170,9 @@
 
 전표 자동번호 규칙 및 수량, 단가, 금액, 환율의 소수점 자리수를 설정합니다.
 
-![](../.gitbook/assets/general-setup-14.png)
+![](.gitbook/assets/general-setup-14.png)
 
-![](../.gitbook/assets/general-setup-15.png)
+![](.gitbook/assets/general-setup-15.png)
 
 > **참고:** 소수점 설정은 전체 전표에 영향을 주므로 실제 데이터 입력 전에 설정하는 것이 좋습니다.
 
@@ -182,7 +182,7 @@
 
 SmartBooks는 베트남어, 영어, 한국어, 중국어, 일본어, 크메르어를 지원합니다.
 
-![](../.gitbook/assets/general-setup-16.png)
+![](.gitbook/assets/general-setup-16.png)
 
 1. **언어** 기능을 엽니다.
 2. 사용할 언어를 선택합니다.

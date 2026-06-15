@@ -92,7 +92,7 @@
 
 ![](<../.gitbook/assets/in-report-14.png>)
 
-![](<../.gitbook/assets/1invoice-report-01.png>)
+![](<../.gitbook/assets/in-report-15.png>)
 
 * 조회할 회계기간 선택 (기산일/마감일)
 * 매입처에게 반품한 내역 조회시 “매입환출” 선택

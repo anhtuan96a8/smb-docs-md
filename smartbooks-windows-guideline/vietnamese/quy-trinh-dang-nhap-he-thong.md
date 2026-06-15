@@ -14,4 +14,4 @@
 
 **Bước 4: Đăng nhập.** Nhấn **OK/Enter**. Hệ thống kiểm tra tài khoản và nạp quyền theo người dùng. Sau khi đổi quyền: **đăng xuất và đăng nhập lại**.
 
-![](<../.gitbook/assets/general-input-01.png>)
+![](<.gitbook/assets/general-input-01.png>)

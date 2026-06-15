@@ -4,9 +4,9 @@
 
 **Applicable operation:** Declare company information such as company name, address, Tax Identification Number (TIN), logo, fiscal year, and costing method. This is a required setup when starting to use the software or when changing the working fiscal year.
 
-![](../.gitbook/assets/general-setup-17.png)
+![](.gitbook/assets/general-setup-17.png)
 
-![](../.gitbook/assets/general-setup-18.png)
+![](.gitbook/assets/general-setup-18.png)
 
 To set up company information, proceed as follows:
 
@@ -46,7 +46,7 @@ To set up company information, proceed as follows:
 
 **Applicable operation:** Use when a user needs to change the login password for account security.
 
-![](../.gitbook/assets/general-setup-19.png)
+![](.gitbook/assets/general-setup-19.png)
 
 To change the password:
 
@@ -55,7 +55,7 @@ To change the password:
 3. Re-enter **Confirm Password**.
 4. Click **OK** to complete.
 
-![](../.gitbook/assets/general-setup-20.png)
+![](.gitbook/assets/general-setup-20.png)
 
 > **System validation:** The current password must be correct, and the new password must match the confirmation password.
 
@@ -67,22 +67,22 @@ To change the password:
 
 #### Create a User
 
-![](../.gitbook/assets/general-setup-01.png)
+![](.gitbook/assets/general-setup-01.png)
 
 1. Enter **User ID** or press **F3** to search for an existing user.
 2. Fill in **User Name**, **Phone**, **Location**, and **Email**.
 3. Set the password for the new account.
 4. Click **Save**.
 
-![](../.gitbook/assets/general-setup-02.png)
+![](.gitbook/assets/general-setup-02.png)
 
 > **System validation:** User ID must be unique, and required information such as user name and password must be entered.
 
 #### Module Access Permission
 
-![](../.gitbook/assets/general-setup-03.png)
+![](.gitbook/assets/general-setup-03.png)
 
-![](../.gitbook/assets/general-setup-04.png)
+![](.gitbook/assets/general-setup-04.png)
 
 1. Enter the user or press **F3** to select the user.
 2. Tick the modules to grant access, such as GL, AP, AR, CA, or IN.
@@ -92,14 +92,14 @@ To change the password:
 
 #### Detailed Function Permission
 
-![](../.gitbook/assets/general-setup-05.png)
+![](.gitbook/assets/general-setup-05.png)
 
 1. Press **F3** to select the user.
 2. To inherit an existing permission set, choose the source user in **Copy Permission From** and click the copy button.
 3. Tick or untick permissions such as View, Add, Delete, Edit, Copy, Print, Import, Export Excel, Post, and Unpost.
 4. Click **Save**.
 
-![](../.gitbook/assets/general-setup-06.png)
+![](.gitbook/assets/general-setup-06.png)
 
 - **Detailed permissions:**
   - View: Open the screen and view data.
@@ -118,7 +118,7 @@ To change the password:
 1. Enter **From Date / To Date**.
 2. Click **View Grid** to load deleted vouchers.
 
-![](../.gitbook/assets/general-setup-07.png)
+![](.gitbook/assets/general-setup-07.png)
 
 ---
 
@@ -126,7 +126,7 @@ To change the password:
 
 **Applicable operation:** Import voucher data in bulk from Excel into each accounting module.
 
-![](../.gitbook/assets/general-setup-08.png)
+![](.gitbook/assets/general-setup-08.png)
 
 1. Go to **Import -> Import from Excel**.
 2. Select the target module, such as GL, AP, AR, Cash Receipt, Cash Payment, Inventory In, or Inventory Out.
@@ -137,7 +137,7 @@ To change the password:
 7. Review the **Error/Warning Information** column and highlighted cells.
 8. Correct the data, then click **Import Data** when there are no blocking errors.
 
-![](../.gitbook/assets/general-setup-09.png)
+![](.gitbook/assets/general-setup-09.png)
 
 - **Red rows:** Blocking errors. The file cannot be imported while any red row remains.
 - **Yellow rows:** Warnings. The file may still be imported, but users should review carefully.
@@ -150,14 +150,14 @@ To change the password:
 
 **Applicable operation:** Unlock posted vouchers in a selected module and return them to **Unposted** status so users can correct information.
 
-![](../.gitbook/assets/general-setup-10.png)
+![](.gitbook/assets/general-setup-10.png)
 
 1. Select the **Module**.
 2. Filter by **Accounting Period** or **Fiscal Year**.
 3. Tick the vouchers to adjust.
 4. Click **Process**.
 
-![](../.gitbook/assets/general-setup-11.png)
+![](.gitbook/assets/general-setup-11.png)
 
 > **Note:** Only authorized users can adjust posted vouchers. Check related modules before unlocking to avoid ledger differences.
 
@@ -167,14 +167,14 @@ To change the password:
 
 **Applicable operation:** Delete vouchers in bulk by module, usually for incorrect or test data.
 
-![](../.gitbook/assets/general-setup-12.png)
+![](.gitbook/assets/general-setup-12.png)
 
 1. Select the **Module**.
 2. Filter by **Accounting Period** or **Fiscal Year**.
 3. Tick the vouchers to delete.
 4. Click **Execute / Process**.
 
-![](../.gitbook/assets/general-setup-13.png)
+![](.gitbook/assets/general-setup-13.png)
 
 > **Warning:** Deleted vouchers cannot be restored. Back up data before bulk deletion.
 
@@ -184,9 +184,9 @@ To change the password:
 
 **Applicable operation:** Configure automatic voucher numbering and decimal places for quantity, unit price, amount, or exchange rate.
 
-![](../.gitbook/assets/general-setup-14.png)
+![](.gitbook/assets/general-setup-14.png)
 
-![](../.gitbook/assets/general-setup-15.png)
+![](.gitbook/assets/general-setup-15.png)
 
 > **Note:** Decimal configuration affects vouchers and should be set before entering production data.
 
@@ -196,7 +196,7 @@ To change the password:
 
 **Applicable operation:** Switch the interface language. SmartBooks supports Vietnamese, English, Korean, Chinese, Japanese, and Khmer.
 
-![](../.gitbook/assets/general-setup-16.png)
+![](.gitbook/assets/general-setup-16.png)
 
 1. Open **Language**.
 2. Select the language.
