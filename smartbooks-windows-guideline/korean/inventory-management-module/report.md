@@ -1,8 +1,8 @@
-# 6.4 보고서
+﻿# 6.4 보고서
 
 #### a) 장소별 재고현황
 
-![](<../.gitbook/assets/0 (95).png>)
+![](<../.gitbook/assets/in-report-01.png>)
 
 * 조회일을 입력
 * 재고자산 품목 범위 설정(F3 눌러서 목록에서 선택)
@@ -11,7 +11,7 @@
 
 #### b) 입출고내역서
 
-![](<../.gitbook/assets/1 (44).png>)
+![](<../.gitbook/assets/in-report-02.png>)
 
 * 조회할 회계기간을 선택 (기산일/마감일)
 * “조회(View)” 버튼 선택
@@ -22,7 +22,7 @@
 
 #### c) 재고자산 거래명세서
 
-![](<../.gitbook/assets/2 (43).png>)
+![](<../.gitbook/assets/in-report-07.png>)
 
 * 조회할 회계기간 선택(기산일/마감일)
 * 미리보기시 “인쇄 미리보기(print preview)” 버튼 선택
@@ -31,7 +31,7 @@
 
 #### d) 생산 투입을 위한 원자재 출고
 
-![](<../.gitbook/assets/3 (34).png>)
+![](<../.gitbook/assets/in-report-08.png>)
 
 * 조회할 회계기간 선택 (기산일/마감일)
 * 재고자산 품목 범위 설정(F3 눌러서 목록에서 선택)
@@ -40,7 +40,7 @@
 
 #### e) 완제품 입고내역서
 
-![](<../.gitbook/assets/4 (18).png>)
+![](<../.gitbook/assets/in-report-09.png>)
 
 * 조회할 회계기간 선택 (기산일/마감일)
 * 재고자산 품목 범위 설정(F3 눌러서 목록에서 선택)
@@ -49,7 +49,7 @@
 
 #### f) 원가집계표
 
-![](<../.gitbook/assets/5 (21).png>)
+![](<../.gitbook/assets/in-report-10.png>)
 
 * 조회할 회계기간 선택 (기산일/마감일)
 * 조회할 원가표 선택: 계수별, 제조생산 과정별, BOM 또는 특정 원재료별
@@ -59,7 +59,7 @@
 
 #### g) 품목별 목록
 
-![](<../.gitbook/assets/6 (22).png>)
+![](<../.gitbook/assets/in-report-11.png>)
 
 * 조회할 회계기간 선택 (기산일/마감일)
 * 재고자산 품목 범위 설정(F3 눌러서 목록에서 선택)
@@ -70,7 +70,7 @@
 
 **:** 각 품목에 대한 매출액과 매출원가를 비교하며, 매출총이익을 나타내는 명세서입니다.
 
-![](<../.gitbook/assets/7 (14).png>)
+![](<../.gitbook/assets/in-report-12.png>)
 
 * 조회할 회계기간 선택 (기산일/마감일)
 * 재고자산 품목 범위 설정(F3 눌러서 목록에서 선택)
@@ -81,7 +81,7 @@
 
 **:** 각 품목에 대한 매출액과 매출원가를 비교하며, 매출총이익을 나타내는 내역서입니다.
 
-![](<../.gitbook/assets/8 (12).png>)
+![](<../.gitbook/assets/in-report-13.png>)
 
 * 조회할 회계기간 선택 (기산일/마감일)
 * 재고자산 품목 범위 설정(F3 눌러서 목록에서 선택)
@@ -90,9 +90,9 @@
 
 #### j) 매입환출 및 매출환입
 
-![](<../.gitbook/assets/9 (7).png>)
+![](<../.gitbook/assets/in-report-14.png>)
 
-![](<../.gitbook/assets/10 (7).png>)
+![](<../.gitbook/assets/1invoice-report-01.png>)
 
 * 조회할 회계기간 선택 (기산일/마감일)
 * 매입처에게 반품한 내역 조회시 “매입환출” 선택
@@ -101,21 +101,21 @@
 
 #### k) 원자재 입고 내역
 
-![](<../.gitbook/assets/11 (4).png>)
+![](<../.gitbook/assets/in-report-04.png>)
 
 * 조회할 회계기간 선택 (기산일/마감일)
 * 미리보기시 “인쇄 미리보기(print preview)” 버튼 선택
 
 #### l) 원자재 출고 내역
 
-![](<../.gitbook/assets/12 (3).png>)
+![](<../.gitbook/assets/in-report-05.png>)
 
 * 조회할 회계기간 선택 (기산일/마감일)
 * 미리보기시 “인쇄 미리보기(print preview)” 버튼 선택
 
 #### m) 회계전표 인쇄
 
-![](<../.gitbook/assets/13 (2).png>)
+![](<../.gitbook/assets/in-report-06.png>)
 
 \-         시작일자부터 종료일자를 선택하세요.
 
@@ -143,7 +143,7 @@ By Item: F3 키를 눌러 출력할 품목 선택
 
 #### n) 기간 중 재공품 및 완제품 처리
 
-<figure><img src="../.gitbook/assets/image (97).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/costing-input-06.png" alt=""><figcaption></figcaption></figure>
 
 
 

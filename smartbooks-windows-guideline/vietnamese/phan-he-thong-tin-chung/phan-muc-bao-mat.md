@@ -1,8 +1,8 @@
-# 11.2 Phân mục bảo mật
+﻿# 11.2 Phân mục bảo mật
 
 Khi cần quản lý người sử dụng và phân quyền truy cập hệ thống: tạo tài khoản, gán nhóm quyền, cấu hình quyền truy cập theo phân hệ, thay đổi mật khẩu và quản lý thông tin công ty.
 
-![](../.gitbook/assets/0 (52).png)
+![](../.gitbook/assets/sysinfo-security-01.png)
 
 Phân mục bảo mật bao gồm các chức năng sau:
 

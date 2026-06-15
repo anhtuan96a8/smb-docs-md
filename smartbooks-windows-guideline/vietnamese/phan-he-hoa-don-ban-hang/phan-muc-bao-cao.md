@@ -1,4 +1,4 @@
-# 8.3 Phân mục báo cáo
+﻿# 8.3 Phân mục báo cáo
 
 ### Nút và tùy chọn chung trên báo cáo hóa đơn
 
@@ -27,7 +27,7 @@
 
 **Nghiệp vụ áp dụng:** Khi cần xem danh sách các mẫu hóa đơn đã đăng ký phát hành: mẫu, serial, số lượng, phạm vi số hóa đơn.
 
-![](../.gitbook/assets/0 (7).png)
+![](../.gitbook/assets/invoice-report-01.png)
 
 ---
 
@@ -35,7 +35,7 @@
 
 **Nghiệp vụ áp dụng:** Khi cần kiểm tra danh sách hóa đơn đã hủy trong kỳ để phục vụ báo cáo tình hình sử dụng hóa đơn gửi cơ quan thuế.
 
-![](../.gitbook/assets/1 (3).png)
+![](../.gitbook/assets/invoice-report-02.png)
 
 Để xem báo cáo, nhấn **Xem in** — hệ thống hiển thị báo cáo hủy hóa đơn nếu trong kỳ có hóa đơn bị hủy.
 
@@ -45,7 +45,7 @@
 
 **Nghiệp vụ áp dụng:** Khi cần lập báo cáo mất, cháy, hư hỏng hóa đơn gửi cơ quan thuế theo quy định.
 
-![](../.gitbook/assets/2 (4).png)
+![](../.gitbook/assets/invoice-report-03.png)
 
 ---
 
@@ -53,6 +53,6 @@
 
 **Nghiệp vụ áp dụng:** Khi cần lập báo cáo tổng hợp tình hình sử dụng hóa đơn theo quý hoặc năm: số đã sử dụng, số hủy, số mất, số tồn — theo mẫu BC26/AC gửi cơ quan thuế.
 
-![](../.gitbook/assets/3 (8).png)
+![](../.gitbook/assets/invoice-report-04.png)
 
 > **Lưu ý:** Báo cáo tình hình sử dụng hóa đơn phải được nộp cho cơ quan thuế theo quy định hàng quý (trước ngày 30 của tháng đầu quý sau).

@@ -1,4 +1,4 @@
-# 5.4 Fixed Asset Inquiry Section
+﻿# 5.4 Fixed Asset Inquiry Section
 
 ### Fixed Asset Journal Detail
 
@@ -6,7 +6,7 @@
 
 > **Example:** View depreciation journal detail for Jun/2026 to cross-check Account 214 balance on the general ledger.
 
-![](../.gitbook/assets/image105.png)
+![](../.gitbook/assets/fa-inquiry-01.png)
 
 To view the fixed asset journal detail report, the user proceeds as follows:
 

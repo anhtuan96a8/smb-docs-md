@@ -1,10 +1,10 @@
-# 4.1 Setup Section
+﻿# 4.1 Setup Section
 
 ### Department List
 
 **Applicable operation:** When you need to declare and organize the organizational chart structure (departments, workshops, divisions) within the company — for employee classification, access control, and departmental reporting.
 
-![](../.gitbook/assets/image79.png)
+![](../.gitbook/assets/ca-setup-01.png)
 
 To declare the department list, the user proceeds as follows:
 
@@ -17,7 +17,7 @@ To declare the department list, the user proceeds as follows:
 
 **Applicable operation:** When you need to declare the list of titles and positions (Director, Department Head, Staff, etc.) applicable within the company — for personnel management, system access control, and voucher approval authorization.
 
-![](../.gitbook/assets/image80.png)
+![](../.gitbook/assets/ca-setup-02.png)
 
 To declare the position list, the user proceeds as follows:
 
@@ -32,7 +32,7 @@ To declare the position list, the user proceeds as follows:
 
 > **Example:** Declare employee Nguyen Van A — Accounting Department, Position: Accountant, so the system can link when creating an advance voucher (Debit 141 / Credit 111).
 
-![](../.gitbook/assets/image81.png)
+![](../.gitbook/assets/ca-setup-03.png)
 
 To declare employee information, the user proceeds as follows:
 

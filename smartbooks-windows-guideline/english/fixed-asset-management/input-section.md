@@ -1,4 +1,4 @@
-# 5.2 Input Section
+﻿# 5.2 Input Section
 
 ### Fixed Asset Addition
 
@@ -70,7 +70,7 @@ To create an FA revaluation voucher, the user proceeds as follows:
 
 > **Example:** Dispose of old printer — historical cost 15,000,000 VND, accumulated depreciation 12,000,000 VND, residual value 3,000,000 VND. Sold for 2,000,000 VND → Disposal loss 1,000,000 VND.
 
-![](../.gitbook/assets/image102.png)
+![](../.gitbook/assets/fa-input-01.png)
 
 To create a fixed asset disposal voucher, the user proceeds as follows:
 

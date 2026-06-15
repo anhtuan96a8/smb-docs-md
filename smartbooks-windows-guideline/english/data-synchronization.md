@@ -1,8 +1,8 @@
-# 15. DATA SYNCHRONIZATION
+﻿# 15. DATA SYNCHRONIZATION
 
 Data synchronization
 
-![UpDownGuide](<.gitbook/assets/0 (1).jpeg>)
+![UpDownGuide](<.gitbook/assets/general-general-01.jpeg>)
 
 Data synchronization is the process of information exchange and synchronization among multiple data sources in a central server in two-dimensional data (Upload Data - Download Data) in real-time
 

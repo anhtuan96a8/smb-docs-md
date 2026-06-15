@@ -1,4 +1,4 @@
-# 3.4 Phân mục chi tiết hạch toán
+﻿# 3.4 Phân mục chi tiết hạch toán
 
 ### Chi tiết hạch toán phải thu
 
@@ -12,4 +12,4 @@
 2. Chọn **Tổng hợp** để xem số dư và tổng phát sinh theo khách hàng/tài khoản, hoặc **Chi tiết** để xem từng chứng từ phát sinh.
 3. Nhấn **Xem lưới** để hiển thị báo cáo.
 
-![](../.gitbook/assets/image71.png)
+![](../.gitbook/assets/ar-inquiry-01.png)

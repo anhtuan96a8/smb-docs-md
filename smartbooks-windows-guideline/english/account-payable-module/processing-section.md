@@ -1,4 +1,4 @@
-# 2.3 Processing Section: AP Batch Processing
+﻿# 2.3 Processing Section: AP Batch Processing
 
 ### Release Multiple Vouchers
 
@@ -12,7 +12,7 @@ To batch-process vouchers, the user proceeds as follows:
 2. Check each voucher to be processed, or check the column header checkbox to select all.
 3. Click **Execute** to run the batch processing, then click **Close** to exit.
 
-![](../.gitbook/assets/image58.png)
+![](../.gitbook/assets/ap-process-01.png)
 
 - **Checkboxes and Filters:**
   - All: Display vouchers within the system-permitted scope.

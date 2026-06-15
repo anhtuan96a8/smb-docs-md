@@ -1,10 +1,10 @@
-# 8.2 Input Section
+﻿# 8.2 Input Section
 
 ### Print Invoice
 
 **Applicable operation:** When you need to print sales invoices for vouchers that have already been entered in the Accounts Receivable (AR) module or the Inventory Management module (sales slips). After processing vouchers in those modules, the list of invoices to be printed will be displayed here.
 
-![](../.gitbook/assets/0 (14).png)
+![](../.gitbook/assets/invoice-input-01.png)
 
 To print invoices, the user proceeds as follows:
 
@@ -18,7 +18,7 @@ To print invoices, the user proceeds as follows:
 
 **Applicable operation:** When you need to verify the status of a specific invoice: whether it has been printed, what information is on the invoice, print date, and quantity.
 
-![](../.gitbook/assets/1 (1).png)
+![](../.gitbook/assets/invoice-input-02.png)
 
 To verify an invoice, the user proceeds as follows:
 

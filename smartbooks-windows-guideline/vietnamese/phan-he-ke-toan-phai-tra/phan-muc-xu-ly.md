@@ -1,4 +1,4 @@
-# 2.3 Phân mục xử lý: AP xử lý nhiều chứng từ
+﻿# 2.3 Phân mục xử lý: AP xử lý nhiều chứng từ
 
 ### Ghi sổ nhiều chứng từ
 
@@ -12,7 +12,7 @@
 2. Tích chọn từng chứng từ cần xử lý, hoặc tích ô đầu cột để chọn tất cả.
 3. Nhấn **Thực hiện** để chạy xử lý hàng loạt, sau đó nhấn **Đóng** để thoát.
 
-![](../.gitbook/assets/image58.png)
+![](../.gitbook/assets/ap-process-01.png)
 
 - **Ô chọn và bộ lọc:**
   - Tất cả: Hiển thị chứng từ theo phạm vi hệ thống cho phép.

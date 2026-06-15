@@ -1,14 +1,14 @@
-# 7.1 BOM
+﻿# 7.1 BOM
 
 Select method from Company Information
 
-<figure><img src="../.gitbook/assets/image (136).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/costing-setup-01.png" alt=""><figcaption></figcaption></figure>
 
 ## BOM
 
 ### **Steps of Costing calculation under BOM**
 
-<figure><img src="../.gitbook/assets/image (79).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/costing-setup-02.png" alt=""><figcaption></figcaption></figure>
 
 <figure><img src="https://lh7-us.googleusercontent.com/BTS-L92GXGtMLtJVobx6Uy_CxLHqgLzAVGZrQbcqICS-BZSQlfNG1ofKDF7XwXWwVmrYUUjyEPs7SVwgCF56UL2cXxCliLomZdUAtZmkubnBEOcM8ZL6qtnS-D8-ssOIiWHrLMofDQ-hLtfwoKrC57fkALicDug4" alt=""><figcaption></figcaption></figure>
 
@@ -31,7 +31,7 @@ For example: 1 product needs to use 4 main material and the norm of each type of
 | NIBA-07-CT | LED BULB A60 HOUSING 7W | 0.852          |
 | NIBA-07-CT | LED DRIVER 7W           | 0.570          |
 
-&#x20;![](<../.gitbook/assets/image (81).png>)
+&#x20;![](<../.gitbook/assets/costing-setup-03.png>)
 
 <figure><img src="https://lh7-us.googleusercontent.com/NHBr3ernKDhBhN0LjBSpTWzqgcIE_dWYe7ujT_pRtVIexCW2d7FAzg2Lgp4sd3tF855eyK1P1PeDps8QqXKq0qtbXbcX-EuXXQH2PW0mU-_3vZYNSdqsHU6hODXojbxQ_FyJurux64iauVTohvw_tCN_gtPmW7nP" alt=""><figcaption></figcaption></figure>
 
@@ -39,7 +39,7 @@ For example: 1 product needs to use 4 main material and the norm of each type of
 
 In this step, input the data into the SB on the finished goods import voucher.
 
-<figure><img src="../.gitbook/assets/image (82).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/costing-setup-04.png" alt=""><figcaption></figcaption></figure>
 
 <figure><img src="https://lh7-us.googleusercontent.com/yJtc34-kPL6mG3BJMyjIk0zh-IYk1b6O5hjOafQX2kVLy1_m0Y9YNl6C8SpY_genwNPr1x231tLP9yCadOh--O8qQ54Y7ih8ERlmewxsuALlgTgoYvZEdmv7Lo_pBZkLy2h6FDIBBbmkTkvctBN5IIFtFJoqHSLU" alt=""><figcaption></figcaption></figure>
 
@@ -71,9 +71,9 @@ After calculating the equivalent products with different unfinished rates, the s
 
 Each WIP code is assembled into each line and show the total of final equivalent converted FG, because the result of this step will be used to calculate the value of WIP in Step 9.&#x20;
 
-<figure><img src="../.gitbook/assets/image (83).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/costing-setup-05.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/image (84).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/costing-setup-06.png" alt=""><figcaption></figcaption></figure>
 
 <figure><img src="https://lh7-us.googleusercontent.com/jCDrMEWcszazXw9jjF_PRT6psgFb30GG8q3Pm-9yK_i_9b-47I7ChUbwlv6ote9zzdopy8X7OjxoOZ295QfJStxC_fUdAX69d2B5euyASkebI0C86Nnz2VZFY6IndUeXWzEkM3plI1tVm0PSbYGHtGHNNf4YkCVp" alt=""><figcaption></figcaption></figure>
 
@@ -99,7 +99,7 @@ Then, knowing the 3 factors of this equation will calculate the remaining factor
 
 On the SB will be setup to calculate the amount of manufactured products
 
-<figure><img src="../.gitbook/assets/image (85).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/costing-setup-07.png" alt=""><figcaption></figcaption></figure>
 
 <figure><img src="https://lh7-us.googleusercontent.com/0rqAwovnT984B4k4DIe9FxVnim1z5KA8MmSdflhcYjpwX7Wu5U2kTNbQbwXnHDQ0umDL01EuWYBVK-aAsfqyP283txlF0lprz68dqR3of4QOrh9Lm4JCqww3HvfpaFtMhQDy2dLylrDv-G4RWpBmR8plhlurhHA0" alt=""><figcaption></figcaption></figure>
 
@@ -134,7 +134,7 @@ SB should have an import form because with many finished goods, it will not be p
 | LED E27 CAP             |               45,909.50      |
 | LED BULB A60 HOUSING 7W |               51,385.13      |
 
-&#x20;![](<../.gitbook/assets/image (86).png>)
+&#x20;![](<../.gitbook/assets/costing-setup-08.png>)
 
 <figure><img src="https://lh7-us.googleusercontent.com/c1Y90kulZwGjouwcefDV_4fFYGh1dhN1uG5YXm9JrhDUjU1k--M-LMq_RyQYSXx5ZDAAD-99lXjkTfTatwmEtmIlMu4sCabTWF5MbmjLC4O5LjJ8UcFJA1coY7M9JHv1CcK0eVTXKnBrt8dymylDyn9GF82D5KPf" alt=""><figcaption></figcaption></figure>
 
@@ -174,7 +174,7 @@ Therefore, SB needs to set up 2 formulas to handle these 2 cases. Because there 
 
 🡺Check the excel file for details&#x20;
 
-<figure><img src="../.gitbook/assets/image (87).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/costing-setup-09.png" alt=""><figcaption></figcaption></figure>
 
 <figure><img src="https://lh7-us.googleusercontent.com/z6cTrVU5xSLQS4diLIrHNxlMpzFNUHP9QTzXOu-dlk2PDgfCwtoetZEMKvJ3WdbroPpyBJO7PoQDo_EKvJPTYKy-lMkAt4CFL_tHrYTQ4KL0hnrJ7elzFv0aPw6nt-HcMWkdfBV8chZ0S2LSC_PGnstM4TC1-Z0k" alt=""><figcaption></figcaption></figure>
 
@@ -186,7 +186,7 @@ After completing step 7, the amount of materials to calculate cost of goods manu
 
 This step will allocate the labor cost and overheads cost to each product according to the cost of material. The labor cost and overheads cost are collected and uploaded in the costing section as the table below:
 
-<figure><img src="../.gitbook/assets/image (88).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/costing-setup-10.png" alt=""><figcaption></figcaption></figure>
 
 <figure><img src="https://lh7-us.googleusercontent.com/war31YTlWBTIZ9bCxL8dwkjwFdb389nSkl57UPC9MTF5UuoGrFxBzxeH5Kjv-FBj-SnL5Jv5qWxGSF6HZ3xMW4-9s3zqDFh73R-ICSoYz9u9N-X2mo73coxezMGeTW1SyRao4yEZxNidIL9Mifyp5Ki-w4DX53OS" alt=""><figcaption></figcaption></figure>
 
@@ -202,7 +202,7 @@ When setting up on SB, the IT team should note this formula.
 
 ### Step 10: Calculate the value of WIP at the ending of the period
 
-<figure><img src="../.gitbook/assets/image (89).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/costing-setup-11.png" alt=""><figcaption></figcaption></figure>
 
 <figure><img src="https://lh7-us.googleusercontent.com/a9eARm4v2vIaIoFHAzFT3j7gAP8u-Nk6ftd6kY2wXNZfz8Tdlf_R742BWir9g65pia5vX88dW14i_aE5bZ47a9hqquySazfsyko3tBSh29dRb1XoMLWldhDCJ29FRBLseKo6s0NeuF113emILrReN-JzIcuTnNjZ" alt=""><figcaption></figcaption></figure>
 
@@ -214,7 +214,7 @@ The equivalent FG are determined at step 3, the unit cost is determined at step 
 
 ### Step 11: Determine the value of FG input during the period
 
-<figure><img src="../.gitbook/assets/image (90).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/costing-setup-12.png" alt=""><figcaption></figcaption></figure>
 
 <figure><img src="https://lh7-us.googleusercontent.com/d-azR4IYi_kf4VTqyVcWNDOUtXz6uN9kfltSDAdvMkYHl8QsKHNdeVhA9tSxt4eqa1FZI5hZjL0ihbVO2IDZ5dE15NgZEFn1DuRjWVCgkZECBEbVtVBa0XJ18d7VvisH8-HsMsKp71osj-BOIwlf5kbNNak4zaDB" alt=""><figcaption></figcaption></figure>
 
@@ -224,4 +224,4 @@ The value of FG input during the period = Value of WIP at the beginning of the p
 
 After calculating the value of input warehouse product-> determining the unit cost of products = total value of input product / total quantity of input finished products (determined at step 2)&#x20;
 
-<figure><img src="../.gitbook/assets/image (91).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/costing-setup-13.png" alt=""><figcaption></figcaption></figure>

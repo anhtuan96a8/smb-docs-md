@@ -1,4 +1,4 @@
-# 10.1 Input section
+﻿# 10.1 Input section
 
 ## BUDGET MODULE
 
@@ -9,7 +9,7 @@ From Main Menu, Budget module comprises two sections:
 
 ### Input Section
 
-![](<../.gitbook/assets/0 (129).png>)
+![](<../.gitbook/assets/budget-input-01.png>)
 
 * The user creates a budget for the current year.
 * Input description by VN, EN or KR

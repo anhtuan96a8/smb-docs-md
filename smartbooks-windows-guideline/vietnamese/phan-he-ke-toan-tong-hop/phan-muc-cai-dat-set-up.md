@@ -1,4 +1,4 @@
-# 1.1 Phân mục cài đặt
+﻿# 1.1 Phân mục cài đặt
 
 ### Danh mục tài khoản
 
@@ -6,7 +6,7 @@
 
 > **Ví dụ:** Doanh nghiệp cần thêm tài khoản 6421 — Chi phí bán hàng (lương nhân viên kinh doanh) dưới tài khoản cấp 1 là 642.
 
-![](../.gitbook/assets/image26.png)
+![](../.gitbook/assets/gl-setup-01.png)
 
 Để khai báo danh mục tài khoản, người dùng thực hiện:
 
@@ -44,7 +44,7 @@
 
 > **Ví dụ:** Nhóm "Tài sản ngắn hạn" bao gồm: Tiền và tương đương tiền (111, 112), Các khoản phải thu (131, 136, 138)…
 
-![](../.gitbook/assets/image27.png)
+![](../.gitbook/assets/gl-setup-02.png)
 
 Để khai báo danh mục nhóm tài khoản, người dùng thực hiện:
 
@@ -78,7 +78,7 @@
   - Tổng cộng: Tích chọn nếu đây là chỉ tiêu tổng — hệ thống sẽ tự cộng từ các chỉ tiêu con và không cho phép gán tài khoản trực tiếp.
   - Tình trạng: Tích chọn để ẩn chỉ tiêu này khỏi báo cáo tài chính; để trống nếu muốn hiển thị bình thường.
 
-![](../.gitbook/assets/image28.png)
+![](../.gitbook/assets/gl-setup-03.png)
 
 **Bước 2: Chỉ định số dư tài khoản theo mã chỉ tiêu**
 
@@ -104,19 +104,19 @@ Sau khi hoàn tất, nhấn **Lưu** để lưu lại, **Chuyển tiếp** để
 
 > **Hệ thống tự kiểm tra khi Lưu:** Chỉ tiêu tổng không nên gán trực tiếp tài khoản; tài khoản gán vào báo cáo phải tồn tại trong danh mục tài khoản và cần chọn đúng loại số dư Nợ/Có.
 
-![](../.gitbook/assets/image29.png)
+![](../.gitbook/assets/gl-setup-04.png)
 
 **Bước 3: Thiết lập các chỉ tiêu con lên chỉ tiêu cha**
 
 Gán các mã chỉ tiêu con lên các mã chỉ tiêu tổng hợp cao hơn để hệ thống tự động cộng dồn khi lên báo cáo.
 
-![](../.gitbook/assets/image30.png)
+![](../.gitbook/assets/gl-setup-05.png)
 
 **Bước 4: Thiết lập chỉ tiêu tổng lên chỉ tiêu tổng cao nhất**
 
 Gán các chỉ tiêu tổng lên chỉ tiêu tổng cao nhất (các chỉ tiêu này không có số dư trực tiếp từ tài khoản, chỉ cộng từ các chỉ tiêu con).
 
-![](../.gitbook/assets/image31.png)
+![](../.gitbook/assets/gl-setup-06.png)
 
 ---
 
@@ -126,7 +126,7 @@ Gán các chỉ tiêu tổng lên chỉ tiêu tổng cao nhất (các chỉ tiê
 
 > **Ví dụ:** Cuối kỳ kết chuyển doanh thu bán hàng — Nợ 511 / Có 911; kết chuyển chi phí quản lý — Nợ 911 / Có 642; sau đó kết chuyển lãi/lỗ — Nợ 911 / Có 4212.
 
-![](../.gitbook/assets/image32.png)
+![](../.gitbook/assets/gl-setup-07.png)
 
 Tại lưới dữ liệu, người dùng khai báo các thông tin cho từng bút toán kết chuyển:
 

@@ -1,4 +1,4 @@
-# 8.3 Report Section
+﻿# 8.3 Report Section
 
 ### Common Buttons and Options on Invoice Reports
 
@@ -27,7 +27,7 @@
 
 **Applicable operation:** When you need to view the list of registered invoice templates: template, serial, quantity, invoice number range.
 
-![](../.gitbook/assets/0 (7).png)
+![](../.gitbook/assets/invoice-report-01.png)
 
 ---
 
@@ -35,7 +35,7 @@
 
 **Applicable operation:** When you need to check the list of cancelled invoices during the period to prepare the invoice usage status report for submission to the tax authorities.
 
-![](../.gitbook/assets/1 (3).png)
+![](../.gitbook/assets/invoice-report-02.png)
 
 To view the report, click **Print Preview** — the system displays the invoice cancellation report if there are any cancelled invoices during the period.
 
@@ -45,7 +45,7 @@ To view the report, click **Print Preview** — the system displays the invoice 
 
 **Applicable operation:** When you need to prepare a report on lost, burned, or damaged invoices for submission to the tax authorities as required by regulations.
 
-![](../.gitbook/assets/2 (4).png)
+![](../.gitbook/assets/invoice-report-03.png)
 
 ---
 
@@ -53,6 +53,6 @@ To view the report, click **Print Preview** — the system displays the invoice 
 
 **Applicable operation:** When you need to prepare a consolidated report on invoice usage by quarter or year: number used, number cancelled, number lost, number remaining — according to form BC26/AC for submission to the tax authorities.
 
-![](../.gitbook/assets/3 (8).png)
+![](../.gitbook/assets/invoice-report-04.png)
 
 > **Note:** The invoice usage status report must be submitted to the tax authorities quarterly as required by regulations (before the 30th of the first month of the following quarter).

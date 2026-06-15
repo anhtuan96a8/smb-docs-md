@@ -1,4 +1,4 @@
-# 3.1 Phân mục cài đặt
+﻿# 3.1 Phân mục cài đặt
 
 ### Danh mục khách hàng
 
@@ -6,7 +6,7 @@
 
 > **Ví dụ:** Khai báo KH "Công ty CP Thương mại XYZ" — MST 0301234567, TK phải thu mặc định 131, thuế suất đầu ra 10%, loại tiền VND.
 
-![](../.gitbook/assets/image68.png)
+![](../.gitbook/assets/ar-general-01.png)
 
 Để khai báo thông tin khách hàng / nhà cung cấp, người dùng thực hiện như sau:
 

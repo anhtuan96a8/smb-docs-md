@@ -1,4 +1,4 @@
-# Quy trình đăng nhập hệ thống
+﻿# Quy trình đăng nhập hệ thống
 
 Để bắt đầu làm việc trên phần mềm kế toán SmartBooks, người dùng thực hiện tuần tự các bước đăng nhập:
 
@@ -14,4 +14,4 @@
 
 **Bước 4: Đăng nhập.** Nhấn **OK/Enter**. Hệ thống kiểm tra tài khoản và nạp quyền theo người dùng. Sau khi đổi quyền: **đăng xuất và đăng nhập lại**.
 
-![](<../.gitbook/assets/image4.png>)
+![](<../.gitbook/assets/general-input-01.png>)

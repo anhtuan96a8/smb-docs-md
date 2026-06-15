@@ -1,4 +1,4 @@
-# 2.5 Phân mục báo cáo
+﻿# 2.5 Phân mục báo cáo
 
 ### Nút và tùy chọn chung trên báo cáo phải trả
 
@@ -37,7 +37,7 @@
 3. Chọn **Tài khoản** cần xem trong nhóm nợ phải trả.
 4. Nhấn **Xem lưới** để hiển thị báo cáo.
 
-![](../.gitbook/assets/image61.png)
+![](../.gitbook/assets/ap-report-01.png)
 
 ---
 
@@ -51,7 +51,7 @@
 2. Chọn **Tài khoản** cần xem, sau đó chọn xem **Tất cả** nhà cung cấp hoặc lọc **Theo từng NCC** cụ thể.
 3. Nhấn **Xem lưới** để hiển thị báo cáo.
 
-![](../.gitbook/assets/image62.png)
+![](../.gitbook/assets/ap-report-02.png)
 
 ---
 
@@ -67,7 +67,7 @@
 2. Chọn xem **Tất cả** nhà cung cấp hoặc lọc **Theo từng NCC** cụ thể.
 3. Nhấn **Xem lưới** để hiển thị báo cáo.
 
-![](../.gitbook/assets/image63.png)
+![](../.gitbook/assets/ap-report-03.png)
 
 ---
 
@@ -80,9 +80,9 @@
 1. Nhập khoảng thời gian vào ô **Từ ngày / Đến ngày**.
 2. Nhấn **Xem lưới** để hiển thị báo cáo.
 
-![](../.gitbook/assets/image64.png)
+![](../.gitbook/assets/ap-report-04.png)
 
-![](../.gitbook/assets/image65.png)
+![](../.gitbook/assets/ap-report-05.png)
 
 ---
 
@@ -90,7 +90,7 @@
 
 **Nghiệp vụ áp dụng:** Khi cần in hoặc xuất danh sách toàn bộ nhà cung cấp đang quản lý trong hệ thống — phục vụ kiểm toán hoặc lưu trữ hồ sơ.
 
-![](../.gitbook/assets/image66.png)
+![](../.gitbook/assets/ap-report-06.png)
 
 ---
 
@@ -103,4 +103,4 @@
 1. Nhập khoảng thời gian vào ô **Từ ngày / Đến ngày**.
 2. Nhấn **Xem lưới** để hiển thị báo cáo.
 
-![](../.gitbook/assets/image67.png)
+![](../.gitbook/assets/ap-report-07.png)

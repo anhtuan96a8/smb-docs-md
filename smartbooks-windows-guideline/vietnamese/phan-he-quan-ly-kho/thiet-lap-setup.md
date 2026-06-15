@@ -1,4 +1,4 @@
-# 6.1 Thiết lập
+﻿# 6.1 Thiết lập
 
 ### Danh mục loại
 
@@ -10,7 +10,7 @@
 2. Nhập **Mã** và **Tên loại**.
 3. Nhấn **Lưu** để hoàn tất.
 
-![](../.gitbook/assets/image111.png)
+![](../.gitbook/assets/in-setup-01.png)
 
 ---
 
@@ -28,7 +28,7 @@
 4. Chọn **Tài khoản kho**, **Tài khoản giá thành**, **Tài khoản doanh thu**.
 5. Nhấn **Lưu** để hoàn tất.
 
-![](../.gitbook/assets/image112.png)
+![](../.gitbook/assets/in-setup-02.png)
 
 ---
 
@@ -42,7 +42,7 @@
 2. Nhập **Mã** và **Tên kho**.
 3. Nhấn **Lưu** để hoàn tất.
 
-![](../.gitbook/assets/image113.png)
+![](../.gitbook/assets/in-setup-03.png)
 
 ---
 
@@ -52,7 +52,7 @@
 
 > **Ví dụ:** Khai báo sản phẩm "Vải cotton 100%" — Mã: VC100, Nhóm: NVL chính, Kho: Kho NVL, ĐVT: mét, TK kho 1521.
 
-![](../.gitbook/assets/image114.png)
+![](../.gitbook/assets/in-setup-04.png)
 
 Để khai báo danh mục sản phẩm, người dùng thực hiện như sau:
 
@@ -89,7 +89,7 @@
 2. Nhập **Mã** và **Tên** đơn vị tính.
 3. Nhấn **Lưu** để hoàn tất.
 
-![](../.gitbook/assets/image115.png)
+![](../.gitbook/assets/in-setup-05.png)
 
 ---
 
@@ -99,7 +99,7 @@
 
 > **Ví dụ:** Nhập số dư đầu kỳ kho NVL tại 31/12/2025 — VD: Vải cotton tồn 500 mét, giá trị 75.000.000đ.
 
-![](../.gitbook/assets/image116.png)
+![](../.gitbook/assets/in-setup-06.png)
 
 Để khai báo số dư đầu kỳ kho, người dùng thực hiện như sau:
 

@@ -1,4 +1,4 @@
-# 3.2 Input section
+﻿# 3.2 Input section
 
 ### Accounts receivable
 
@@ -6,7 +6,7 @@
 
 > **Business example:** Sample new voucher AR26/050001 dated 25/05/2026, period 05-2026, invoice no. 0000001, form 1/001, serial C26TPT. As a new entry, customer and revenue lines are not yet filled; the accountant continues with customer code, revenue account, items/services, tax rate, and amounts per the actual invoice.
 
-![](../.gitbook/assets/image69.png)
+![](../.gitbook/assets/ar-input-01.png)
 
 To enter a sales invoice, proceed as follows:
 

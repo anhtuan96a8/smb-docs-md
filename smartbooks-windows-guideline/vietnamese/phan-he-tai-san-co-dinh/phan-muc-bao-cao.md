@@ -1,4 +1,4 @@
-# 5.5 Phân mục báo cáo
+﻿# 5.5 Phân mục báo cáo
 
 ### Nút và tùy chọn chung trên báo cáo tài sản cố định
 
@@ -30,7 +30,7 @@
 
 > **Ví dụ:** Xem bảng khấu hao tháng 06/2026 để kiểm tra tổng chi phí khấu hao trước khi lập bảng cân đối kế toán.
 
-![](../.gitbook/assets/image106.png)
+![](../.gitbook/assets/fa-report-01.png)
 
 Để xem báo cáo, người dùng thực hiện như sau:
 
@@ -45,7 +45,7 @@
 
 > **Ví dụ:** Lập bảng kê TSCĐ từ 01/01/2026 đến 30/06/2026 để phục vụ kiểm kê tài sản giữa năm.
 
-![](../.gitbook/assets/image107.png)
+![](../.gitbook/assets/fa-report-02.png)
 
 Để xem báo cáo, người dùng thực hiện như sau:
 
@@ -60,7 +60,7 @@
 
 > **Ví dụ:** Lập bảng tổng hợp TSCĐ năm 2026 để phục vụ thuyết minh BCTC — biểu B09-DN.
 
-![](../.gitbook/assets/image108.png)
+![](../.gitbook/assets/fa-report-03.png)
 
 Để xem báo cáo, người dùng thực hiện như sau:
 
@@ -75,7 +75,7 @@
 
 > **Ví dụ:** Xem bảng phân bổ chi phí trả trước quý 2/2026 để đối chiếu số dư TK 242 trên sổ cái.
 
-![](../.gitbook/assets/image109.png)
+![](../.gitbook/assets/fa-report-04.png)
 
 Để xem báo cáo, người dùng thực hiện như sau:
 
@@ -88,6 +88,6 @@
 
 **Nghiệp vụ áp dụng:** Khi cần xem toàn bộ danh sách tài sản cố định hiện có trong hệ thống, bao gồm cả tài sản đang sử dụng, đã thanh lý, hoặc đang chờ xử lý.
 
-![](../.gitbook/assets/image110.png)
+![](../.gitbook/assets/fa-report-05.png)
 
 > **Lưu ý:** Tất cả báo cáo đều có thể xuất ra Excel bằng nút **Xuất lưới** để phục vụ in ấn và lưu trữ.

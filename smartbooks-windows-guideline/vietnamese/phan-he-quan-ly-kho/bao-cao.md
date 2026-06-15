@@ -1,4 +1,4 @@
-# 6.4 Báo cáo
+﻿# 6.4 Báo cáo
 
 ### Báo cáo kho
 
@@ -21,6 +21,6 @@ Các loại báo cáo kho:
 3. Chọn **Kho**, **Nhóm vật tư**, **Mã vật tư** hoặc điều kiện lọc khác nếu báo cáo yêu cầu.
 4. Nhấn **Xem lưới / Xem trước** để hiển thị báo cáo, hoặc **In / Xuất Excel** để lưu trữ.
 
-![](../.gitbook/assets/image135.png)
+![](../.gitbook/assets/in-report-15.png)
 
 > **Lưu ý:** Số liệu báo cáo kho chỉ chính xác sau khi đã hoàn thành quy trình xử lý 5 bước tại **Xử lý → Tính giá thành & Giá vốn**. Nếu chưa chạy quy trình, giá vốn và tồn kho có thể chưa được cập nhật.

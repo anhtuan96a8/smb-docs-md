@@ -1,4 +1,4 @@
-# 5.3 Process Section
+﻿# 5.3 Process Section
 
 ### Calculate FA Depreciation
 
@@ -6,7 +6,7 @@
 
 > **Example:** Calculate depreciation for Jun/2026 for all FA — Debit Account 642/627 (Administrative/Production Expenses) / Credit Account 214 (Accumulated Depreciation). Example: Photocopier with historical cost 45,000,000 VND, depreciation 60 months → monthly depreciation 750,000 VND.
 
-![](../.gitbook/assets/image103.png)
+![](../.gitbook/assets/fa-process-01.png)
 
 To calculate monthly FA depreciation, the user proceeds as follows:
 
@@ -30,7 +30,7 @@ To calculate monthly FA depreciation, the user proceeds as follows:
 
 > **Example:** Allocate prepaid insurance expense for Jun/2026 — Debit Account 642 (Administrative Expense) / Credit Account 242 (Prepaid Expense). Example: Insurance 12,000,000 VND allocated over 12 months → monthly allocation 1,000,000 VND.
 
-![](../.gitbook/assets/image104.png)
+![](../.gitbook/assets/fa-process-02.png)
 
 To calculate monthly prepaid expense allocation, the user proceeds as follows:
 

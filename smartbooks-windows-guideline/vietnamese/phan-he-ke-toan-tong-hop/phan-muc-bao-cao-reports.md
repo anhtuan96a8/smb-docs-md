@@ -1,4 +1,4 @@
-# 1.5 Phân mục báo cáo
+﻿# 1.5 Phân mục báo cáo
 
 > **Lưu ý:** Trước khi xem Báo cáo tài chính, cần cấu hình chỉ tiêu tại **Cài đặt → Thiết lập Báo cáo tình hình tài chính** để mapping tài khoản vào bảng cân đối kế toán.
 
@@ -38,7 +38,7 @@
 1. Nhập khoảng thời gian vào ô **Từ ngày / Đến ngày**.
 2. Nhấn **Xem lưới** để hiển thị báo cáo.
 
-![](../.gitbook/assets/image43.png)
+![](../.gitbook/assets/gl-report-01.png)
 
 ---
 
@@ -53,7 +53,7 @@
 1. Nhập khoảng thời gian vào ô **Từ ngày / Đến ngày** và chọn **Loại tiền** (mặc định VND).
 2. Nhấn **Xem lưới** để hiển thị báo cáo.
 
-![](../.gitbook/assets/image44.png)
+![](../.gitbook/assets/gl-report-02.png)
 
 ---
 
@@ -66,7 +66,7 @@
 1. Nhập khoảng thời gian vào ô **Từ ngày / Đến ngày**.
 2. Nhấn **Xem lưới** để hiển thị báo cáo.
 
-![](../.gitbook/assets/image45.png)
+![](../.gitbook/assets/gl-report-03.png)
 
 ---
 
@@ -81,7 +81,7 @@
 1. Nhập khoảng thời gian vào ô **Từ ngày / Đến ngày** (Kỳ hiện tại và kỳ so sánh).
 2. Nhấn **Xem lưới** để hiển thị báo cáo.
 
-![](../.gitbook/assets/image46.png)
+![](../.gitbook/assets/gl-report-04.png)
 
 ---
 
@@ -94,7 +94,7 @@
 1. Nhập khoảng thời gian vào ô **Từ ngày / Đến ngày**.
 2. Nhấn **Xem lưới** để hiển thị báo cáo.
 
-![](../.gitbook/assets/image47.png)
+![](../.gitbook/assets/gl-report-05.png)
 
 ---
 
@@ -109,7 +109,7 @@
 1. Nhập khoảng thời gian vào ô **Từ ngày / Đến ngày**.
 2. Nhấn **Xem lưới** để hiển thị báo cáo.
 
-![](../.gitbook/assets/image48.png)
+![](../.gitbook/assets/gl-report-06.png)
 
 ---
 
@@ -122,7 +122,7 @@
 1. Nhập khoảng thời gian vào ô **Từ ngày / Đến ngày**.
 2. Nhấn **Xem lưới** để hiển thị báo cáo.
 
-![](../.gitbook/assets/image49.png)
+![](../.gitbook/assets/gl-report-07.png)
 
 ---
 
@@ -138,7 +138,7 @@
 2. Chọn xem **Tất cả** tài khoản hoặc lọc **Theo từng tài khoản** cụ thể.
 3. Nhấn **Xem lưới** để hiển thị báo cáo.
 
-![](../.gitbook/assets/image50.png)
+![](../.gitbook/assets/gl-report-08.png)
 
 ---
 
@@ -151,7 +151,7 @@
 1. Nhập khoảng thời gian vào ô **Từ ngày / Đến ngày**.
 2. Nhấn **Xem lưới** để hiển thị báo cáo.
 
-![](../.gitbook/assets/image51.png)
+![](../.gitbook/assets/gl-report-09.png)
 
 ---
 
@@ -164,7 +164,7 @@
 1. Nhập khoảng thời gian vào ô **Từ ngày / Đến ngày** (Kỳ hiện tại và kỳ so sánh).
 2. Nhấn **Xem lưới** để hiển thị báo cáo.
 
-![](../.gitbook/assets/image52.png)
+![](../.gitbook/assets/gl-report-10.png)
 
 ---
 
@@ -177,7 +177,7 @@
 1. Nhập khoảng thời gian vào ô **Từ ngày / Đến ngày**.
 2. Nhấn **Xem lưới** để hiển thị báo cáo.
 
-![](../.gitbook/assets/image53.png)
+![](../.gitbook/assets/gl-report-11.png)
 
 ---
 
@@ -185,7 +185,7 @@
 
 **Nghiệp vụ áp dụng:** Khi cần in hoặc xuất danh sách toàn bộ tài khoản kế toán đang sử dụng trong hệ thống — phục vụ kiểm toán hoặc lưu trữ hồ sơ.
 
-![](../.gitbook/assets/image54.png)
+![](../.gitbook/assets/gl-report-12.png)
 
 ---
 
@@ -198,4 +198,4 @@
 1. Nhập khoảng thời gian vào ô **Từ ngày / Đến ngày**.
 2. Nhấn **Xem lưới** để hiển thị báo cáo.
 
-![](../.gitbook/assets/image55.png)
+![](../.gitbook/assets/gl-report-13.png)

@@ -1,6 +1,6 @@
-# 11.1 Setup section
+﻿# 11.1 Setup section
 
-<figure><img src="../.gitbook/assets/image (26).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/po-input-01.png" alt=""><figcaption></figcaption></figure>
 
 From Main Menu, System management module comprises two sections: Setup and Security.
 
@@ -10,7 +10,7 @@ From Main Menu, System management module comprises two sections: Setup and Secur
 
 **a)     Tax rate list**
 
-<figure><img src="../.gitbook/assets/image (27).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/po-input-02.png" alt=""><figcaption></figcaption></figure>
 
 The user creates a list of input VAT and output VAT. There should be sufficient data on tax ID, description in VN, EN, KOR, tax rates, input VAT account, output VAT account.
 
@@ -20,11 +20,11 @@ The user creates a list of input VAT and output VAT. There should be sufficient 
 
 The user creates a list of available currency used in the company such as VND, USD, EUR, …
 
-<figure><img src="../.gitbook/assets/image (29).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/po-input-03.png" alt=""><figcaption></figcaption></figure>
 
 **c)     Terms Maintenance**
 
-<figure><img src="../.gitbook/assets/image (30).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/po-input-04.png" alt=""><figcaption></figcaption></figure>
 
 The user creates a list of available terms used in the company such as 00 , 01…
 
@@ -36,7 +36,7 @@ The user creates a list of available terms used in the company such as 00 , 01�
 
 **d)     User access permission**
 
-<figure><img src="../.gitbook/assets/image (31).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/po-input-05.png" alt=""><figcaption></figcaption></figure>
 
 After creating a new account in general ledger module, for this Account to be used in all modules when hitting the F3 key, the user needs to access this section, click update account list and tick into the “new “created Account. Then click “save.”
 
@@ -44,7 +44,7 @@ After creating a new account in general ledger module, for this Account to be us
 
 **e)     Opening Balance**
 
-<figure><img src="../.gitbook/assets/image (32).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/po-input-06.png" alt=""><figcaption></figcaption></figure>
 
 Choose the ending date of the previous year.
 

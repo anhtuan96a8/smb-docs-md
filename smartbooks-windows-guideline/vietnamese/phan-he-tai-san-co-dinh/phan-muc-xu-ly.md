@@ -1,4 +1,4 @@
-# 5.3 Phân mục xử lý
+﻿# 5.3 Phân mục xử lý
 
 ### Tính khấu hao TSCĐ
 
@@ -6,7 +6,7 @@
 
 > **Ví dụ:** Trích khấu hao tháng 06/2026 cho toàn bộ TSCĐ — Nợ TK 642/627 (Chi phí quản lý/sản xuất) / Có TK 214 (Khấu hao lũy kế). Ví dụ: Máy photocopy nguyên giá 45.000.000đ, khấu hao 60 tháng → mỗi tháng trích 750.000đ.
 
-![](../.gitbook/assets/image103.png)
+![](../.gitbook/assets/fa-process-01.png)
 
 Để thực hiện tính khấu hao TSCĐ hàng tháng, người dùng thực hiện như sau:
 
@@ -30,7 +30,7 @@
 
 > **Ví dụ:** Phân bổ chi phí bảo hiểm trả trước tháng 06/2026 — Nợ TK 642 (Chi phí quản lý) / Có TK 242 (Chi phí trả trước). Ví dụ: Bảo hiểm 12.000.000đ phân bổ 12 tháng → mỗi tháng trích 1.000.000đ.
 
-![](../.gitbook/assets/image104.png)
+![](../.gitbook/assets/fa-process-02.png)
 
 Để thực hiện phân bổ chi phí trả trước hàng tháng, người dùng thực hiện như sau:
 

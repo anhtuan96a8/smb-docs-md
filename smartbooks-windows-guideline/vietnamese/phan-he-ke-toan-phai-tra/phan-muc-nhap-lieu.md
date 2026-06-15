@@ -1,4 +1,4 @@
-# 2.2 Phân mục nhập liệu
+﻿# 2.2 Phân mục nhập liệu
 
 ### Hóa đơn nhà cung cấp
 
@@ -6,7 +6,7 @@
 
 > **Ví dụ nghiệp vụ:** Chứng từ AP26/050012 ngày 10/05/2026 — nhận HĐ 00003240, sêri 1C25TAJ từ Công ty TNHH AJ RENTAL. Nội dung là phí thuê 2 máy Photocopy Apeos 5570 tháng 05/2026, TK công nợ 33111; chi tiết Nợ TK 6427 tổng 5.800.000đ, VAT 8% là 464.000đ, tổng thanh toán 6.264.000đ.
 
-![](../.gitbook/assets/image57.png)
+![](../.gitbook/assets/ap-input-01.png)
 
 Để nhập hóa đơn mua hàng, người dùng thực hiện như sau:
 

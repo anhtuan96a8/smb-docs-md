@@ -1,4 +1,4 @@
-# 1.2 Phân mục nhập liệu
+﻿# 1.2 Phân mục nhập liệu
 
 ### Bút toán tổng hợp
 
@@ -6,7 +6,7 @@
 
 > **Ví dụ nghiệp vụ:** Chứng từ GL26/030116 ngày 31/03/2026 — Trích BHXH, BHYT, BHTN người VN T03/2026 phần Công ty trả: Nợ TK 62716 / Có TK 3383, số tiền 7.991.550đ. Tổng chứng từ trên ảnh là 264.980.405đ và có 5 dòng định khoản.
 
-![](<../.gitbook/assets/image33.png>)
+![](<../.gitbook/assets/gl-input-01.png>)
 
 Để nhập chứng từ kế toán tổng hợp, người dùng thực hiện như sau:
 
@@ -62,7 +62,7 @@
 
 > **Ví dụ nghiệp vụ:** Chứng từ OF26/010001 ngày 05/01/2026 — Trích trước 5% bảo hành hệ thống xử lý nước thải (HTC): Nợ TK 3311 số tiền 5.744.310đ cho đối tượng HTC 1 / Có TK 3311 số tiền 5.744.310đ cho đối tượng MOITRUONGH... Chênh lệch trên màn hình là 0.00.
 
-![](<../.gitbook/assets/image34.png>)
+![](<../.gitbook/assets/gl-input-02.png>)
 
 Để nhập chứng từ bù trừ công nợ, người dùng thực hiện như sau:
 

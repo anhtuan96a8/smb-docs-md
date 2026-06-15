@@ -1,4 +1,4 @@
-# 1.3 Process section
+﻿# 1.3 Process section
 
 ### Automatic closing entries
 
@@ -6,7 +6,7 @@
 
 > **Business example:** At end of January 2026, close revenue Dr 511 / Cr 911: 200,000,000 VND; close expenses Dr 911 / Cr 642: 150,000,000 VND; close profit Dr 911 / Cr 4212: 50,000,000 VND.
 
-![](../.gitbook/assets/image35.png)
+![](../.gitbook/assets/gl-process-01.png)
 
 To run automatic closing entries, proceed as follows:
 
@@ -33,7 +33,7 @@ To run automatic closing entries, proceed as follows:
 
 > **Note:** Before closing, ensure all vouchers in the period are posted. Closing entries depend on configuration at **Setup → Declare account balance closing entries**.
 
-![](../.gitbook/assets/image36.png)
+![](../.gitbook/assets/gl-process-02.png)
 
 ---
 
@@ -43,9 +43,9 @@ To run automatic closing entries, proceed as follows:
 
 > **Note:** Do not confuse this with changing **Fiscal year** under **Security → Company information** — that only changes the display year and does not perform period-end closing.
 
-![](../.gitbook/assets/image37.png)
+![](../.gitbook/assets/gl-process-03.png)
 
-![](../.gitbook/assets/image38.png)
+![](../.gitbook/assets/gl-process-04.png)
 
 To review and perform period-end closing, proceed as follows:
 
@@ -81,7 +81,7 @@ To process vouchers in bulk, proceed as follows:
 2. Tick each voucher to process, or tick the header checkbox to select all.
 3. Click **Execute** to run bulk processing, then click **Close** to exit.
 
-![](../.gitbook/assets/image39.png)
+![](../.gitbook/assets/gl-process-05.png)
 
 - **Selection and filters:**
   - All: Display vouchers across periods within system scope.
@@ -134,4 +134,4 @@ To lock the accounting books, proceed as follows:
 
 > **Note:** After locking, vouchers in the locked period cannot be edited or deleted. To edit, unlock first (Delete lock command).
 
-![](../.gitbook/assets/image40.png)
+![](../.gitbook/assets/gl-process-06.png)

@@ -1,4 +1,4 @@
-# 3.2 Phân mục nhập liệu
+﻿# 3.2 Phân mục nhập liệu
 
 ### Khoản phải thu
 
@@ -6,7 +6,7 @@
 
 > **Ví dụ nghiệp vụ:** Ảnh minh họa chứng từ mới số AR26/050001 ngày 25/05/2026, kỳ 05-2026, hóa đơn số 0000001, mẫu số 1/001, sêri C26TPT. Đây là hóa đơn đang nhập mới nên chưa có khách hàng và dòng doanh thu; kế toán nhập tiếp mã khách hàng, TK doanh thu, hàng hóa/dịch vụ, thuế suất và số tiền theo hóa đơn thực tế.
 
-![](../.gitbook/assets/image69.png)
+![](../.gitbook/assets/ar-input-01.png)
 
 Để nhập hóa đơn bán hàng, người dùng thực hiện như sau:
 

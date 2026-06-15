@@ -1,4 +1,4 @@
-# 1.1 Setup Section
+﻿# 1.1 Setup Section
 
 ### Chart of Accounts
 
@@ -6,7 +6,7 @@
 
 > **Example:** The company needs to add account 6421 — Selling Expenses (sales staff salaries) under the level-1 account 642.
 
-![](../.gitbook/assets/image26.png)
+![](../.gitbook/assets/gl-setup-01.png)
 
 To declare the chart of accounts, the user proceeds as follows:
 
@@ -44,7 +44,7 @@ To declare the chart of accounts, the user proceeds as follows:
 
 > **Example:** The "Current Assets" group includes: Cash and cash equivalents (111, 112), Receivables (131, 136, 138)…
 
-![](../.gitbook/assets/image27.png)
+![](../.gitbook/assets/gl-setup-02.png)
 
 To declare account groups, the user proceeds as follows:
 
@@ -78,7 +78,7 @@ To configure, go to the **General Ledger** module, select **Statement of Financi
   - Total: Check if this is a summary line item — the system will automatically sum from child line items and will not allow direct account assignment.
   - Status: Check to hide this line item from the financial report; leave blank to display normally.
 
-![](../.gitbook/assets/image28.png)
+![](../.gitbook/assets/gl-setup-03.png)
 
 **Step 2: Assign account balances to line item codes**
 
@@ -104,19 +104,19 @@ After completion, click **Save** to save, **Next** to proceed to the next step, 
 
 > **System validations on Save:** Summary line items should not have accounts directly assigned; accounts mapped to the report must exist in the chart of accounts and the correct Debit/Credit balance type must be selected.
 
-![](../.gitbook/assets/image29.png)
+![](../.gitbook/assets/gl-setup-04.png)
 
 **Step 3: Set up child line items under parent line items**
 
 Assign child line item codes to higher-level summary line items so the system automatically aggregates when generating the report.
 
-![](../.gitbook/assets/image30.png)
+![](../.gitbook/assets/gl-setup-05.png)
 
 **Step 4: Set up summary line items under the highest-level summary**
 
 Assign summary line items to the highest-level summary line items (these items do not have direct account balances; they only aggregate from child items).
 
-![](../.gitbook/assets/image31.png)
+![](../.gitbook/assets/gl-setup-06.png)
 
 ---
 
@@ -126,7 +126,7 @@ Assign summary line items to the highest-level summary line items (these items d
 
 > **Example:** Period-end closing entries: transfer sales revenue — Debit 511 / Credit 911; transfer administrative expenses — Debit 911 / Credit 642; then transfer profit/loss — Debit 911 / Credit 4212.
 
-![](../.gitbook/assets/image32.png)
+![](../.gitbook/assets/gl-setup-07.png)
 
 In the data grid, users declare information for each closing entry:
 

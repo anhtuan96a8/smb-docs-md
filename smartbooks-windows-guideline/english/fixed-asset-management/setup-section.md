@@ -1,4 +1,4 @@
-# 5.1 Setup Section
+﻿# 5.1 Setup Section
 
 ### Fixed Asset Group Maintenance
 
@@ -6,7 +6,7 @@
 
 > **Example:** Register group "Machinery and Equipment" — Historical cost account 211, Accumulated depreciation account 2141, Depreciation expense account 6274.
 
-![](../.gitbook/assets/image99.png)
+![](../.gitbook/assets/fa-setup-03.png)
 
 To register a fixed asset group, the user proceeds as follows:
 
@@ -34,7 +34,7 @@ To register a fixed asset group, the user proceeds as follows:
 
 > **Example:** Register FA "Ricoh MP3055 Photocopier" — Historical cost 45,000,000 VND, depreciation 60 months, Historical cost account 2111, Accumulated depreciation account 21411, Depreciation expense account 6424.
 
-![](../.gitbook/assets/image100.png)
+![](../.gitbook/assets/fa-setup-01.png)
 
 To register a fixed asset, the user proceeds as follows:
 
@@ -84,7 +84,7 @@ To register a fixed asset, the user proceeds as follows:
 
 > **Example:** Register tools "Office Furniture Set" — Historical cost 12,000,000 VND, allocation 12 months, Tools account 242, Allocation expense account 6423.
 
-![](../.gitbook/assets/image101.png)
+![](../.gitbook/assets/fa-setup-02.png)
 
 To register prepaid expenses, the user proceeds as follows:
 

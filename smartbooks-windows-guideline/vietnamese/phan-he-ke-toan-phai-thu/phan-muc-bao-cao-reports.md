@@ -1,4 +1,4 @@
-# 3.5 Phân mục báo cáo
+﻿# 3.5 Phân mục báo cáo
 
 ### Nút và tùy chọn chung trên báo cáo phải thu
 
@@ -37,7 +37,7 @@
 3. Chọn **Tài khoản** cần xem trong nhóm nợ phải thu.
 4. Nhấn **Xem lưới** để hiển thị báo cáo.
 
-![](../.gitbook/assets/image72.png)
+![](../.gitbook/assets/ar-report-01.png)
 
 ---
 
@@ -51,7 +51,7 @@
 2. Chọn **Tài khoản** cần xem, sau đó chọn xem **Tất cả** khách hàng hoặc lọc **Theo từng KH** cụ thể.
 3. Nhấn **Xem lưới** để hiển thị báo cáo.
 
-![](../.gitbook/assets/image73.png)
+![](../.gitbook/assets/ar-report-02.png)
 
 ---
 
@@ -67,9 +67,9 @@
 2. Chọn xem **Tất cả** khách hàng hoặc lọc **Theo từng KH** cụ thể.
 3. Nhấn **Xem lưới** để hiển thị báo cáo.
 
-![](../.gitbook/assets/image74.png)
+![](../.gitbook/assets/ar-report-03.png)
 
-![](../.gitbook/assets/image75.png)
+![](../.gitbook/assets/ar-report-04.png)
 
 ---
 
@@ -82,7 +82,7 @@
 1. Nhập khoảng thời gian vào ô **Từ ngày / Đến ngày**.
 2. Nhấn **Xem lưới** để hiển thị báo cáo.
 
-![](../.gitbook/assets/image76.png)
+![](../.gitbook/assets/ar-report-05.png)
 
 ---
 
@@ -90,7 +90,7 @@
 
 **Nghiệp vụ áp dụng:** Khi cần in hoặc xuất danh sách toàn bộ khách hàng đang quản lý trong hệ thống — phục vụ kiểm toán hoặc lưu trữ hồ sơ.
 
-![](../.gitbook/assets/image77.png)
+![](../.gitbook/assets/ar-report-06.png)
 
 ---
 
@@ -103,4 +103,4 @@
 1. Nhập khoảng thời gian vào ô **Từ ngày / Đến ngày**.
 2. Nhấn **Xem lưới** để hiển thị báo cáo.
 
-![](../.gitbook/assets/image78.png)
+![](../.gitbook/assets/ar-report-07.png)

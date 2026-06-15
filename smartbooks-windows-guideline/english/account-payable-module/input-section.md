@@ -1,4 +1,4 @@
-# 2.2 Input section
+﻿# 2.2 Input section
 
 ### Vendor invoice
 
@@ -6,7 +6,7 @@
 
 > **Business example:** Voucher AP26/050012 dated 10/05/2026 — invoice 00003240, serial 1C25TAJ from AJ RENTAL Co., Ltd. Photocopy rental for two Apeos 5570 machines in May 2026; AP account 33111; detail Dr 6427 total 5,800,000 VND, VAT 8% 464,000 VND, total payable 6,264,000 VND.
 
-![](../.gitbook/assets/image57.png)
+![](../.gitbook/assets/ap-input-01.png)
 
 To enter a purchase invoice, proceed as follows:
 

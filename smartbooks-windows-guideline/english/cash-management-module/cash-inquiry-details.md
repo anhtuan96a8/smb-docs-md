@@ -1,4 +1,4 @@
-# 4.4 Cash Inquiry Details
+﻿# 4.4 Cash Inquiry Details
 
 ### Cash Accounting Details
 
@@ -12,4 +12,4 @@ To view the report, the user proceeds as follows:
 2. Select **Summary** to view balances and total transactions, or **Detail** to view each individual voucher transaction.
 3. Click **View Grid** to display the report.
 
-![](../.gitbook/assets/image90.png)
+![](../.gitbook/assets/ca-inquiry-01.png)

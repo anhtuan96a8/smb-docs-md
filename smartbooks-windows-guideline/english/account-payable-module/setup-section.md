@@ -1,4 +1,4 @@
-# 2.1 Setup Section
+﻿# 2.1 Setup Section
 
 ### Vendor / Customer Maintenance
 
@@ -6,7 +6,7 @@
 
 > **Example:** Register vendor "ABC Materials Co., Ltd." — Tax code 0312345678, default payable account 331, VAT rate 10%, currency VND.
 
-![](../.gitbook/assets/image56.png)
+![](../.gitbook/assets/ap-setup-01.png)
 
 To register vendor / customer information, the user proceeds as follows:
 

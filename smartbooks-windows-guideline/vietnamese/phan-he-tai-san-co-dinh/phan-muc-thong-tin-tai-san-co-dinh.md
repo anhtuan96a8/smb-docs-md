@@ -1,4 +1,4 @@
-# 5.4 Phân mục thông tin tài sản cố định
+﻿# 5.4 Phân mục thông tin tài sản cố định
 
 ### Chi tiết hạch toán tài sản
 
@@ -6,7 +6,7 @@
 
 > **Ví dụ:** Xem chi tiết hạch toán khấu hao tháng 06/2026 để đối chiếu số dư TK 214 trên sổ cái tổng hợp.
 
-![](../.gitbook/assets/image105.png)
+![](../.gitbook/assets/fa-inquiry-01.png)
 
 Để xem báo cáo chi tiết hạch toán tài sản, người dùng thực hiện như sau:
 

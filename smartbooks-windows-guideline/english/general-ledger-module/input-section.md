@@ -1,4 +1,4 @@
-# 1.2 Input Section
+﻿# 1.2 Input Section
 
 ### General Journal Entry
 
@@ -6,7 +6,7 @@
 
 > **Example:** Voucher GL26/030116 dated 31/03/2026 — Accrual of social insurance, health insurance, unemployment insurance for Vietnamese employees Mar/2026 (company portion): Debit 62716 / Credit 3383, amount 7,991,550 VND. Total voucher amount shown is 264,980,405 VND with 5 journal lines.
 
-![](../.gitbook/assets/image33.png)
+![](../.gitbook/assets/gl-input-01.png)
 
 To enter a general journal voucher, the user proceeds as follows:
 
@@ -62,7 +62,7 @@ To enter a general journal voucher, the user proceeds as follows:
 
 > **Example:** Voucher OF26/010001 dated 05/01/2026 — 5% warranty accrual for wastewater treatment system (HTC): Debit 3311 amount 5,744,310 VND for entity HTC 1 / Credit 3311 amount 5,744,310 VND for entity MOITRUONGH... Difference on screen is 0.00.
 
-![](../.gitbook/assets/image34.png)
+![](../.gitbook/assets/gl-input-02.png)
 
 To enter a payable/receivable offset voucher, the user proceeds as follows:
 

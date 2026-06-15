@@ -1,4 +1,4 @@
-# 2.5 보고서
+﻿# 2.5 보고서
 
 ### 매입채무 보고서 공통 버튼 및 옵션
 
@@ -37,7 +37,7 @@
 3. 채무 계정과목 그룹에서 조회할 **계정과목**을 선택합니다.
 4. **그리드 보기**를 클릭하여 보고서를 표시합니다.
 
-![](../.gitbook/assets/image61.png)
+![](../.gitbook/assets/ap-report-01.png)
 
 ---
 
@@ -51,7 +51,7 @@
 2. 조회할 **계정과목**을 선택한 후, **전체** 공급업체를 조회하거나 **거래처별**로 필터링합니다.
 3. **그리드 보기**를 클릭하여 보고서를 표시합니다.
 
-![](../.gitbook/assets/image62.png)
+![](../.gitbook/assets/ap-report-02.png)
 
 ---
 
@@ -67,7 +67,7 @@
 2. **전체** 공급업체를 조회하거나 **거래처별**로 필터링합니다.
 3. **그리드 보기**를 클릭하여 보고서를 표시합니다.
 
-![](../.gitbook/assets/image63.png)
+![](../.gitbook/assets/ap-report-03.png)
 
 ---
 
@@ -80,9 +80,9 @@
 1. **시작일 / 종료일** 필드에 기간을 입력합니다.
 2. **그리드 보기**를 클릭하여 보고서를 표시합니다.
 
-![](../.gitbook/assets/image64.png)
+![](../.gitbook/assets/ap-report-04.png)
 
-![](../.gitbook/assets/image65.png)
+![](../.gitbook/assets/ap-report-05.png)
 
 ---
 
@@ -90,7 +90,7 @@
 
 **사용 시기:** 시스템에서 관리 중인 전체 공급업체 목록을 인쇄하거나 내보낼 때 사용합니다 — 감사 또는 기록 보관에 활용됩니다.
 
-![](../.gitbook/assets/image66.png)
+![](../.gitbook/assets/ap-report-06.png)
 
 ---
 
@@ -103,4 +103,4 @@
 1. **시작일 / 종료일** 필드에 기간을 입력합니다.
 2. **그리드 보기**를 클릭하여 보고서를 표시합니다.
 
-![](../.gitbook/assets/image67.png)
+![](../.gitbook/assets/ap-report-07.png)

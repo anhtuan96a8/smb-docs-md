@@ -1,4 +1,4 @@
-# 4.2 Phân mục nhập liệu
+﻿# 4.2 Phân mục nhập liệu
 
 ### Phiếu chi (Chi tiền mặt / Chi ngân hàng)
 
@@ -8,7 +8,7 @@
 
 > **Ví dụ nghiệp vụ:** Phiếu chi PC26/040025 ngày 29/04/2026 — chi tiền mặt thanh toán CÔNG TY TNHH LLVK mua đồ ăn cho ký túc xá theo HĐ 00003076, số tiền 2.664.000đ — Nợ TK 3311 / Có TK 1111.
 
-![](../.gitbook/assets/image82.png)
+![](../.gitbook/assets/ca-input-01.png)
 
 Để nhập phiếu chi, người dùng thực hiện như sau:
 
@@ -71,7 +71,7 @@
 
 > **Ví dụ nghiệp vụ:** Phiếu thu PT26/010001 ngày 14/01/2026 — thu tiền mặt từ CÔNG TY CỔ PHẦN I.T.C VIỆT NAM thanh toán theo HĐ 283, số tiền 896.400đ — Nợ TK 1111 / Có TK 1311.
 
-![](../.gitbook/assets/image83.png)
+![](../.gitbook/assets/ca-input-02.png)
 
 Để nhập phiếu thu, người dùng thực hiện như sau:
 

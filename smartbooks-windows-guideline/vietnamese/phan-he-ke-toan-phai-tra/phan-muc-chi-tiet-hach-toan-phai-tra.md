@@ -1,4 +1,4 @@
-# 2.4 Phân mục chi tiết hạch toán phải trả
+﻿# 2.4 Phân mục chi tiết hạch toán phải trả
 
 ### Chi tiết hạch toán phải trả
 
@@ -6,7 +6,7 @@
 
 > **Ví dụ:** Kiểm tra chi tiết phát sinh TK 331 tháng 01/2026 — xem tất cả hóa đơn mua vào và thanh toán NCC để đối chiếu với bảng xác nhận công nợ.
 
-![](../.gitbook/assets/image59.png)
+![](../.gitbook/assets/ap-inquiry-01.png)
 
 Để xem báo cáo, người dùng thực hiện như sau:
 
@@ -14,4 +14,4 @@
 2. Chọn **Tổng hợp** để xem số dư và tổng phát sinh theo nhà cung cấp/tài khoản, hoặc **Chi tiết** để xem từng chứng từ phát sinh.
 3. Nhấn **Xem lưới** để hiển thị báo cáo.
 
-![](../.gitbook/assets/image60.png)
+![](../.gitbook/assets/ap-inquiry-02.png)

@@ -1,4 +1,4 @@
-# 3.4 AR Inquiry Section
+﻿# 3.4 AR Inquiry Section
 
 ### Account Receivable Journal Detail
 
@@ -12,4 +12,4 @@ To view the report, the user proceeds as follows:
 2. Select **Summary** to view balances and total transactions by customer/account, or **Detail** to view each individual voucher.
 3. Click **View Grid** to display the report.
 
-![](../.gitbook/assets/image71.png)
+![](../.gitbook/assets/ar-inquiry-01.png)

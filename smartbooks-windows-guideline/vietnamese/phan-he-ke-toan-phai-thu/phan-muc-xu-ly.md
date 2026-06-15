@@ -1,4 +1,4 @@
-# 3.3 Phân mục xử lý
+﻿# 3.3 Phân mục xử lý
 
 ### Ghi sổ nhiều chứng từ
 
@@ -12,7 +12,7 @@
 2. Tích chọn từng chứng từ cần xử lý, hoặc tích ô đầu cột để chọn tất cả.
 3. Nhấn **Thực hiện** để chạy xử lý hàng loạt, sau đó nhấn **Đóng** để thoát.
 
-![](../.gitbook/assets/image70.png)
+![](../.gitbook/assets/ar-process-01.png)
 
 - **Ô chọn và bộ lọc:**
   - Tất cả: Hiển thị chứng từ theo phạm vi hệ thống cho phép.

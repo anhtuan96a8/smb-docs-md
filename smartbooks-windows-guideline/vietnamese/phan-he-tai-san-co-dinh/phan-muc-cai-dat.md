@@ -1,4 +1,4 @@
-# 5.1 Phân mục cài đặt
+﻿# 5.1 Phân mục cài đặt
 
 ### Danh mục nhóm TSCĐ
 
@@ -6,7 +6,7 @@
 
 > **Ví dụ:** Khai báo nhóm "Máy móc thiết bị" — TK nguyên giá 211, TK khấu hao lũy kế 2141, TK chi phí khấu hao 6274.
 
-![](../.gitbook/assets/image99.png)
+![](../.gitbook/assets/fa-setup-03.png)
 
 Để khai báo nhóm tài sản cố định, người dùng thực hiện như sau:
 
@@ -34,7 +34,7 @@
 
 > **Ví dụ:** Khai báo TSCĐ "Máy photocopy Ricoh MP3055" — nguyên giá 45.000.000đ, khấu hao 60 tháng, TK nguyên giá 2111, TK khấu hao lũy kế 21411, TK chi phí khấu hao 6424.
 
-![](../.gitbook/assets/image100.png)
+![](../.gitbook/assets/fa-setup-01.png)
 
 Để khai báo tài sản cố định, người dùng thực hiện như sau:
 
@@ -84,7 +84,7 @@
 
 > **Ví dụ:** Khai báo CCDC "Bộ bàn ghế văn phòng" — nguyên giá 12.000.000đ, phân bổ 12 tháng, TK CCDC 242, TK chi phí phân bổ 6423.
 
-![](../.gitbook/assets/image101.png)
+![](../.gitbook/assets/fa-setup-02.png)
 
 Để khai báo chi phí trả trước, người dùng thực hiện như sau:
 

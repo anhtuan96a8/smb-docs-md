@@ -1,4 +1,4 @@
-# 11.1 Cài đặt
+﻿# 11.1 Cài đặt
 
 ### Danh mục thuế suất
 
@@ -6,7 +6,7 @@ Khi cần khai báo các loại thuế VAT áp dụng trong doanh nghiệp, bao 
 
 > **Ví dụ:** Mã "10" — Thuế VAT 10%, TK đầu ra 33311 (Thuế GTGT đầu ra), TK đầu vào 1331 (Thuế GTGT được khấu trừ HH, DV). Ngoài ra hệ thống hỗ trợ các mã: 00 (0%), 05 (5%), 08 (8%), BVMT (Thuế BVMT 30%), NK (Thuế nhập khẩu), NKVAT (Thuế GTGT hàng NK), TTDB (Thuế tiêu thụ đặc biệt).
 
-![](../.gitbook/assets/image149.png)
+![](../.gitbook/assets/sysinfo-setup-01.png)
 
 Để khai báo danh mục thuế suất, người dùng thực hiện:
 
@@ -24,7 +24,7 @@ Khi doanh nghiệp có giao dịch ngoại tệ, cần khai báo tỷ giá theo 
 
 > **Ví dụ:** Khai báo tỷ giá USD ngày 01/06/2026 — Tỷ giá mua: 25.450, Tỷ giá bán: 25.520, Tỷ giá bình quân: 25.485.
 
-![](../.gitbook/assets/image150.png)
+![](../.gitbook/assets/sysinfo-setup-02.png)
 
 Để tạo mới tỷ giá, người dùng thực hiện như sau:
 
@@ -42,7 +42,7 @@ Khi doanh nghiệp có giao dịch ngoại tệ, cần khai báo tỷ giá theo 
 
 Khi cần khai báo các loại tiền tệ sử dụng trong doanh nghiệp (VND, USD, EUR, JPY...), làm cơ sở cho việc hạch toán các nghiệp vụ có liên quan đến ngoại tệ.
 
-![](../.gitbook/assets/image151.png)
+![](../.gitbook/assets/sysinfo-setup-03.png)
 
 Để tạo danh mục tiền tệ, người dùng thực hiện như sau:
 
@@ -58,7 +58,7 @@ Khi cần khai báo các kỳ hạn thanh toán áp dụng cho giao dịch với
 
 > **Ví dụ:** Khai báo "NET 30" — Thanh toán trong vòng 30 ngày, chiết khấu 0%.
 
-![](../.gitbook/assets/image152.png)
+![](../.gitbook/assets/sysinfo-setup-04.png)
 
 Để tạo danh mục thời hạn thanh toán, người dùng thực hiện như sau:
 
@@ -72,7 +72,7 @@ Khi cần khai báo các kỳ hạn thanh toán áp dụng cho giao dịch với
 
 Khi cần khai báo các mã phân bổ chi phí phục vụ cho việc theo dõi chi phí theo trung tâm chi phí (Cost Center), dự án (Job/Project) hoặc trung tâm lợi nhuận (Profit Center). Các mã này được sử dụng xuyên suốt trong các phân hệ khi hạch toán.
 
-![](../.gitbook/assets/image153.png)
+![](../.gitbook/assets/sysinfo-setup-05.png)
 
 Để tạo mã chi phí / vụ việc / lợi nhuận, người dùng thực hiện như sau:
 
@@ -89,7 +89,7 @@ Khi cần khai báo các mã phân bổ chi phí phục vụ cho việc theo dõ
 
 Khi cần phân quyền hạch toán cho từng tài khoản kế toán: xác định tài khoản nào được phép hạch toán chi tiết, tài khoản nào chỉ dùng để tổng hợp, và tài khoản áp dụng cho phân hệ nào.
 
-![](../.gitbook/assets/image154.png)
+![](../.gitbook/assets/sysinfo-setup-06.png)
 
 Để phân quyền truy cập tài khoản, người dùng thực hiện như sau:
 
@@ -107,6 +107,6 @@ Khi cần phân quyền hạch toán cho từng tài khoản kế toán: xác đ
 
 Khi bắt đầu sử dụng phần mềm hoặc chuyển đổi từ hệ thống cũ, cần khai báo số dư đầu kỳ của các tài khoản kế toán tính đến ngày 31/12 năm trước. Đây là bước bắt buộc để hệ thống có số liệu gốc cho các báo cáo và đối chiếu.
 
-![](../.gitbook/assets/image155.png)
+![](../.gitbook/assets/sysinfo-setup-07.png)
 
 > **Lưu ý:** Có thể nhập liệu trực tiếp trên hệ thống hoặc nhập dữ liệu từ file Excel. Số dư đầu kỳ phải khớp với bảng cân đối kế toán cuối năm trước.

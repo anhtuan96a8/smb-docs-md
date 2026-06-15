@@ -1,4 +1,4 @@
-# 2.1 Phân mục cài đặt
+﻿# 2.1 Phân mục cài đặt
 
 ### Danh mục nhà cung cấp
 
@@ -6,7 +6,7 @@
 
 > **Ví dụ:** Khai báo NCC "Công ty TNHH Vật tư ABC" — MST 0312345678, TK phải trả mặc định 331, thuế suất 10%, loại tiền VND.
 
-![](../.gitbook/assets/image56.png)
+![](../.gitbook/assets/ap-setup-01.png)
 
 Để khai báo thông tin nhà cung cấp / khách hàng, người dùng thực hiện như sau:
 

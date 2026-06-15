@@ -1,4 +1,4 @@
-# 6.3 Production Cost Calculation and Cost of Goods Sold Process
+﻿# 6.3 Production Cost Calculation and Cost of Goods Sold Process
 
 ### Period-End Inventory Processing Workflow
 
@@ -6,16 +6,16 @@
 
 > **Example:** Process inventory for Jun/2026 — Post all receipt/issue slips, apply weighted average pricing for raw material issues, calculate finished product cost from account 154, apply COGS to account 632, transfer to GL.
 
-![](../.gitbook/assets/image127.png)
+![](../.gitbook/assets/in-process-01.png)
 
 To execute the inventory processing workflow, the user proceeds as follows:
 
 1. Enter the date range in the **From Date / To Date** fields.
 2. Click **Process** to start the 5-step workflow.
 
-![](../.gitbook/assets/image128.png)
+![](../.gitbook/assets/in-process-02.png)
 
-![](../.gitbook/assets/image129.png)
+![](../.gitbook/assets/in-process-03.png)
 
 The workflow consists of 5 sequential steps:
 
@@ -30,7 +30,7 @@ Batch-post inventory vouchers (receipt/issue/transfer/adjustment) from Hold to R
 3. Click **Execute** to batch-post.
 4. Click **Close** to exit.
 
-![](../.gitbook/assets/image130.png)
+![](../.gitbook/assets/in-process-04.png)
 
 ---
 
@@ -45,7 +45,7 @@ Calculate issue unit price for all raw materials in the period using the selecte
 3. Click **Calculate** to compute and apply issue unit prices.
 4. Review results on the grid — click **Save** to confirm.
 
-![](../.gitbook/assets/image131.png)
+![](../.gitbook/assets/in-process-05.png)
 
 ---
 
@@ -57,7 +57,7 @@ Calculate finished product receipt unit price from production costs in the perio
 2. Click **Calculate** to compute receipt unit prices from production costs.
 3. Review results — click **Save** to confirm.
 
-![](../.gitbook/assets/image132.png)
+![](../.gitbook/assets/in-process-06.png)
 
 ---
 
@@ -65,7 +65,7 @@ Calculate finished product receipt unit price from production costs in the perio
 
 Update cost of goods sold (Account 632) for sales issue vouchers in the period based on issue prices calculated in Step 2.
 
-![](../.gitbook/assets/image133.png)
+![](../.gitbook/assets/in-process-07.png)
 
 ---
 
@@ -73,7 +73,7 @@ Update cost of goods sold (Account 632) for sales issue vouchers in the period b
 
 Transfer all inventory data (receipts, issues, COGS) to the General Ledger (GL). After this step, inventory data is reflected in GL accounts 152, 155, 156, 632.
 
-![](../.gitbook/assets/image134.png)
+![](../.gitbook/assets/in-process-08.png)
 
 - **Operational Notes:**
   - Steps must be executed in the correct order — do not skip or reorder steps.

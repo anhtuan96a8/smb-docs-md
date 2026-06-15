@@ -1,4 +1,4 @@
-# 3.1 Setup Section
+﻿# 3.1 Setup Section
 
 ### Customer Maintenance
 
@@ -6,7 +6,7 @@
 
 > **Example:** Register customer "XYZ Trading JSC" — Tax code 0301234567, default receivable account 131, output VAT rate 10%, currency VND.
 
-![](../.gitbook/assets/image68.png)
+![](../.gitbook/assets/ar-general-01.png)
 
 To register customer / vendor information, the user proceeds as follows:
 

@@ -1,4 +1,4 @@
-# 3.5 Reports Section
+﻿# 3.5 Reports Section
 
 ### Common Buttons and Options on Receivable Reports
 
@@ -37,7 +37,7 @@ To view the report, the user proceeds as follows:
 3. Select the **Account** to view within the receivable account group.
 4. Click **View Grid** to display the report.
 
-![](../.gitbook/assets/image72.png)
+![](../.gitbook/assets/ar-report-01.png)
 
 ---
 
@@ -51,7 +51,7 @@ To view the report, the user proceeds as follows:
 2. Select the **Account** to view, then choose **All** customers or filter **By Customer**.
 3. Click **View Grid** to display the report.
 
-![](../.gitbook/assets/image73.png)
+![](../.gitbook/assets/ar-report-02.png)
 
 ---
 
@@ -67,9 +67,9 @@ To view the report, the user proceeds as follows:
 2. Choose **All** customers or filter **By Customer**.
 3. Click **View Grid** to display the report.
 
-![](../.gitbook/assets/image74.png)
+![](../.gitbook/assets/ar-report-03.png)
 
-![](../.gitbook/assets/image75.png)
+![](../.gitbook/assets/ar-report-04.png)
 
 ---
 
@@ -82,7 +82,7 @@ To view the report, the user proceeds as follows:
 1. Enter the date range in the **From Date / To Date** fields.
 2. Click **View Grid** to display the report.
 
-![](../.gitbook/assets/image76.png)
+![](../.gitbook/assets/ar-report-05.png)
 
 ---
 
@@ -90,7 +90,7 @@ To view the report, the user proceeds as follows:
 
 **When to use:** To print or export the complete list of customers managed in the system — for audit purposes or record keeping.
 
-![](../.gitbook/assets/image77.png)
+![](../.gitbook/assets/ar-report-06.png)
 
 ---
 
@@ -103,4 +103,4 @@ To print accounting vouchers, the user proceeds as follows:
 1. Enter the date range in the **From Date / To Date** fields.
 2. Click **View Grid** to display the report.
 
-![](../.gitbook/assets/image78.png)
+![](../.gitbook/assets/ar-report-07.png)

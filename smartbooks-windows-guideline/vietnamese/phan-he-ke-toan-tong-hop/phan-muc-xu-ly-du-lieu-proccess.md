@@ -1,4 +1,4 @@
-# 1.3 Phân mục xử lý dữ liệu
+﻿# 1.3 Phân mục xử lý dữ liệu
 
 ### Bút toán kết chuyển tự động
 
@@ -6,7 +6,7 @@
 
 > **Ví dụ:** Cuối tháng 01/2026, kết chuyển doanh thu Nợ 511 / Có 911: 200.000.000đ; kết chuyển chi phí Nợ 911 / Có 642: 150.000.000đ; kết chuyển lãi Nợ 911 / Có 4212: 50.000.000đ.
 
-![](../.gitbook/assets/image35.png)
+![](../.gitbook/assets/gl-process-01.png)
 
 Để thực hiện kết chuyển tự động, người dùng thực hiện như sau:
 
@@ -33,7 +33,7 @@
 
 > **Lưu ý:** Trước khi kết chuyển, cần đảm bảo tất cả chứng từ phát sinh trong kỳ đã được ghi sổ. Bút toán kết chuyển phụ thuộc vào cấu hình tại **Cài đặt → Khai báo bút toán kết chuyển số dư tài khoản**.
 
-![](../.gitbook/assets/image36.png)
+![](../.gitbook/assets/gl-process-02.png)
 
 ---
 
@@ -43,9 +43,9 @@
 
 > **Lưu ý:** Không nhầm với việc đổi **Năm tài chính** trên **Bảo mật → Thông tin công ty** — thao tác đó chỉ đổi năm hiển thị, không thay đổi kết chuyển cuối kỳ.
 
-![](../.gitbook/assets/image37.png)
+![](../.gitbook/assets/gl-process-03.png)
 
-![](../.gitbook/assets/image38.png)
+![](../.gitbook/assets/gl-process-04.png)
 
 Để kiểm tra và kết chuyển cuối kỳ, người dùng thực hiện như sau:
 
@@ -81,7 +81,7 @@
 2. Tích chọn từng chứng từ cần xử lý, hoặc tích ô đầu cột để chọn tất cả.
 3. Nhấn **Thực hiện** để chạy xử lý hàng loạt, sau đó nhấn **Đóng** để thoát.
 
-![](../.gitbook/assets/image39.png)
+![](../.gitbook/assets/gl-process-05.png)
 
 - **Ô chọn và bộ lọc:**
   - Tất cả: Hiển thị chứng từ của nhiều kỳ theo phạm vi hệ thống cho phép.
@@ -134,4 +134,4 @@
 
 > **Lưu ý:** Sau khi khóa sổ, mọi chứng từ phát sinh trong kỳ đã khóa sẽ không thể chỉnh sửa hay xóa. Muốn sửa phải mở khóa (Xóa lệnh khóa) trước.
 
-![](../.gitbook/assets/image40.png)
+![](../.gitbook/assets/gl-process-06.png)

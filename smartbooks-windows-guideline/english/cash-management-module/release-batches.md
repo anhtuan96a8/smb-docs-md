@@ -1,4 +1,4 @@
-# 4.3 Voucher Processing
+﻿# 4.3 Voucher Processing
 
 ### Release Multiple Vouchers
 
@@ -12,7 +12,7 @@ To batch-process vouchers, the user proceeds as follows:
 2. Check each voucher to process, or check the column header checkbox to select all.
 3. Click **Execute** to run the batch process, then click **Close** to exit.
 
-![](../.gitbook/assets/image84.png)
+![](../.gitbook/assets/ca-process-01.png)
 
 - **Checkboxes and Filters:**
   - All: Display receipt/payment vouchers within the system-permitted scope.
@@ -40,14 +40,14 @@ To batch-process vouchers, the user proceeds as follows:
 
 > **Example:** At the end of January 2026, the USD/VND exchange rate changes from 24,500 to 24,800 — it is necessary to revalue the balance of Account 112 (USD) and record the exchange rate variance in Account 413 or Account 515/635.
 
-![](../.gitbook/assets/image85.png)
+![](../.gitbook/assets/ca-process-02.png)
 
 Before performing the evaluation, you need to set up the exchange rate variance accounts:
 
 - **Daily Transaction Exchange Rate Account:** The account for recording exchange rate variances arising during the period (commonly using Account 515 — Exchange Rate Gains, Account 635 — Exchange Rate Losses).
 - **Period-End Revaluation Account:** The account for recording revaluation variances at month-end/year-end (commonly using Account 413 — Foreign Exchange Rate Differences).
 
-![](../.gitbook/assets/image86.png)
+![](../.gitbook/assets/ca-process-03.png)
 
 #### Transaction Exchange Rate Variance
 
@@ -57,7 +57,7 @@ Click **Load Data** to retrieve the list of foreign currency transactions, check
 
 > **Note:** The system automatically deletes previous evaluation results before re-posting.
 
-![](../.gitbook/assets/image87.png)
+![](../.gitbook/assets/ca-process-04.png)
 
 #### Exchange Rate Variance by Account
 
@@ -65,7 +65,7 @@ When you need to evaluate exchange rate variances by date range and by specific 
 
 Enter the date range and select the account, click **Load Data** to retrieve the list, then click **Execute** to update the variances in the cash ledger and post to the General Ledger.
 
-![](../.gitbook/assets/image88.png)
+![](../.gitbook/assets/ca-process-05.png)
 
 #### Period-End Exchange Rate Variance
 
@@ -79,7 +79,7 @@ When you need to revalue exchange rate variances for foreign currency receivable
 
 Click **Load Data** to retrieve the list, click **Execute** to post variances by each entity.
 
-![](../.gitbook/assets/image89.png)
+![](../.gitbook/assets/ca-process-06.png)
 
 - **Common Function Buttons for Exchange Rate Evaluation:**
   - Load Data: Retrieve the list of foreign currency transactions or balances to evaluate.

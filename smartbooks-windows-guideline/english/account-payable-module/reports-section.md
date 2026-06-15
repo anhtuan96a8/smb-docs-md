@@ -1,4 +1,4 @@
-# 2.5 Reports Section
+﻿# 2.5 Reports Section
 
 ### Common Buttons and Options on Payable Reports
 
@@ -37,7 +37,7 @@ To view the report, the user proceeds as follows:
 3. Select the **Account** to view within the payable account group.
 4. Click **View Grid** to display the report.
 
-![](../.gitbook/assets/image61.png)
+![](../.gitbook/assets/ap-report-01.png)
 
 ---
 
@@ -51,7 +51,7 @@ To view the report, the user proceeds as follows:
 2. Select the **Account** to view, then choose **All** vendors or filter **By Vendor**.
 3. Click **View Grid** to display the report.
 
-![](../.gitbook/assets/image62.png)
+![](../.gitbook/assets/ap-report-02.png)
 
 ---
 
@@ -67,7 +67,7 @@ To view the report, the user proceeds as follows:
 2. Choose **All** vendors or filter **By Vendor**.
 3. Click **View Grid** to display the report.
 
-![](../.gitbook/assets/image63.png)
+![](../.gitbook/assets/ap-report-03.png)
 
 ---
 
@@ -80,9 +80,9 @@ To view the report, the user proceeds as follows:
 1. Enter the date range in the **From Date / To Date** fields.
 2. Click **View Grid** to display the report.
 
-![](../.gitbook/assets/image64.png)
+![](../.gitbook/assets/ap-report-04.png)
 
-![](../.gitbook/assets/image65.png)
+![](../.gitbook/assets/ap-report-05.png)
 
 ---
 
@@ -90,7 +90,7 @@ To view the report, the user proceeds as follows:
 
 **When to use:** To print or export the complete list of vendors managed in the system — for audit purposes or record keeping.
 
-![](../.gitbook/assets/image66.png)
+![](../.gitbook/assets/ap-report-06.png)
 
 ---
 
@@ -103,4 +103,4 @@ To print accounting vouchers, the user proceeds as follows:
 1. Enter the date range in the **From Date / To Date** fields.
 2. Click **View Grid** to display the report.
 
-![](../.gitbook/assets/image67.png)
+![](../.gitbook/assets/ap-report-07.png)

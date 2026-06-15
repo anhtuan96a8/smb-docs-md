@@ -1,4 +1,4 @@
-# 5.2 Phân mục nhập liệu
+﻿# 5.2 Phân mục nhập liệu
 
 ### Ghi tăng TSCĐ
 
@@ -70,7 +70,7 @@
 
 > **Ví dụ:** Thanh lý máy in cũ — nguyên giá 15.000.000đ, khấu hao lũy kế 12.000.000đ, giá trị còn lại 3.000.000đ. Bán thanh lý được 2.000.000đ → Lỗ thanh lý 1.000.000đ.
 
-![](../.gitbook/assets/image102.png)
+![](../.gitbook/assets/fa-input-01.png)
 
 Để lập phiếu ghi giảm tài sản do thanh lý hoặc nhượng bán, người dùng thực hiện như sau:
 

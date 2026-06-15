@@ -1,4 +1,4 @@
-# 4.5 Report Section
+﻿# 4.5 Report Section
 
 ### Common Buttons and Options on Cash Reports
 
@@ -37,7 +37,7 @@ To view the report, the user proceeds as follows:
 2. Select the **Account** to view, choose **All** for a consolidated view or **Detail** to see each individual transaction.
 3. Click **View Grid** to display the report.
 
-![](../.gitbook/assets/image91.png)
+![](../.gitbook/assets/ca-report-01.png)
 
 ---
 
@@ -50,7 +50,7 @@ To view the report, the user proceeds as follows:
 1. Enter the date range in the **From Date / To Date** fields.
 2. Click **View Grid** to display the report.
 
-![](../.gitbook/assets/image92.png)
+![](../.gitbook/assets/ca-report-02.png)
 
 ---
 
@@ -63,7 +63,7 @@ To view the report, the user proceeds as follows:
 1. Enter the date range in the **From Date / To Date** fields.
 2. Click **View Grid** to display the report.
 
-![](../.gitbook/assets/image93.png)
+![](../.gitbook/assets/ca-report-03.png)
 
 ---
 
@@ -79,7 +79,7 @@ To view the report, the user proceeds as follows:
 2. Choose to view **All** accounts or filter **By Specific Account**.
 3. Click **View Grid** to display the report.
 
-![](../.gitbook/assets/image94.png)
+![](../.gitbook/assets/ca-report-04.png)
 
 ---
 
@@ -93,7 +93,7 @@ To view the report, the user proceeds as follows:
 2. Select the report type: **Cash Receipt** or **Cash Payment**.
 3. Click **View Grid** to display the report.
 
-![](../.gitbook/assets/image95.png)
+![](../.gitbook/assets/ca-report-05.png)
 
 ---
 
@@ -107,7 +107,7 @@ To view the report, the user proceeds as follows:
 2. Filter **By Specific Account**.
 3. Click **View Grid** to display the report.
 
-![](../.gitbook/assets/image96.png)
+![](../.gitbook/assets/ca-report-06.png)
 
 ---
 
@@ -121,7 +121,7 @@ To print payment vouchers, the user proceeds as follows:
 2. Select **All** to export both cash and bank payment vouchers, or select a specific type.
 3. Click **View Grid** to display the report.
 
-![](../.gitbook/assets/image97.png)
+![](../.gitbook/assets/ca-report-07.png)
 
 ---
 
@@ -135,4 +135,4 @@ To print receipt vouchers, the user proceeds as follows:
 2. Select **All** to export both cash and bank receipt vouchers, or select a specific type.
 3. Click **View Grid** to display the report.
 
-![](../.gitbook/assets/image98.png)
+![](../.gitbook/assets/ca-report-08.png)

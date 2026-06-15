@@ -1,4 +1,4 @@
-# 4.2 Input Section
+﻿# 4.2 Input Section
 
 ### Payment Voucher (Cash Payment / Bank Payment)
 
@@ -8,7 +8,7 @@
 
 > **Business example:** Payment voucher PC26/040025 dated 29/04/2026 — cash payment to LLVK CO., LTD for dormitory food purchase per Invoice 00003076, amount 2,664,000 VND — Debit Account 3311 / Credit Account 1111.
 
-![](../.gitbook/assets/image82.png)
+![](../.gitbook/assets/ca-input-01.png)
 
 To enter a payment voucher, the user proceeds as follows:
 
@@ -71,7 +71,7 @@ To enter a payment voucher, the user proceeds as follows:
 
 > **Business example:** Receipt voucher PT26/010001 dated 14/01/2026 — cash receipt from I.T.C VIETNAM JOINT STOCK COMPANY payment per Invoice 283, amount 896,400 VND — Debit Account 1111 / Credit Account 1311.
 
-![](../.gitbook/assets/image83.png)
+![](../.gitbook/assets/ca-input-02.png)
 
 To enter a receipt voucher, the user proceeds as follows:
 

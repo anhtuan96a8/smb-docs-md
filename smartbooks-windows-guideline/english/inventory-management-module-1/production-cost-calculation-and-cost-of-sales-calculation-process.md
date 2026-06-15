@@ -1,10 +1,10 @@
-# 7.3 Coefficient
+﻿# 7.3 Coefficient
 
 ## COEFFICIENT
 
 **Steps of Costing calculation under Coefficient Method**
 
-<figure><img src="../.gitbook/assets/image (101).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/costing-process-01.png" alt=""><figcaption></figcaption></figure>
 
 <figure><img src="https://lh7-us.googleusercontent.com/U_XmtlpyI5LWAmpkdflgsw5v0Lssz_U4bIx-CIiOtGBr3v-uo4OmSUaZ_lfWxg5-yiy7RLL1IPmsm2BrTcT1nwtiFWKZkk-IOuf4N0wvud9nBbIC8lHkpUXADEv_Ky-67Q4HfmrTEik7a1GZx9P-1Fa-fr8MV25o" alt=""><figcaption></figcaption></figure>
 
@@ -14,11 +14,11 @@ The coefficient method will be applied to enterprises that is only manufacturing
 
 At that time, it is necessary to choose a product as a standard product to convert other products. For example, in the above case, a glass bottle with size 1l will be selected as the standard product.
 
-<figure><img src="../.gitbook/assets/image (102).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/costing-process-02.png" alt=""><figcaption></figcaption></figure>
 
 At this step, SB needs to set up an initial product coefficient declaration table for users to declare on the software. Should have the form.
 
-<figure><img src="../.gitbook/assets/image (103).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/costing-process-03.png" alt=""><figcaption></figcaption></figure>
 
 <figure><img src="https://lh7-us.googleusercontent.com/SSyV9aUfx3mOYl8IFRdylOQ9E_Jv0ZXah26MBc5jlM4TDvtXqGiQbSgAhsBSgeEq50cnxkOYvoNjntBA_DBeXUEB3tVuHQK3uxHpuC2JkMb4e6vRVebzc0YswHNC5_ryrTD9dUGHxducXV3jORTtXCJobLexIuzS" alt=""><figcaption></figcaption></figure>
 
@@ -26,7 +26,7 @@ At this step, SB needs to set up an initial product coefficient declaration tabl
 
 At this step, data is only entered into SB through finished goods import vouchers
 
-<figure><img src="../.gitbook/assets/image (104).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/costing-process-04.png" alt=""><figcaption></figcaption></figure>
 
 <figure><img src="https://lh7-us.googleusercontent.com/RyopTmIYJC4VPQUe9XMk5l6aVMYt1BRdHTpP7C0dTo_0mI-Xuea9sz4HXWogBDwtYidTFXI01cIIaLeDxaelBBumxJkgFIiJD9KXl8vJbjYiIeJwRRm_Ut3iVT85mzmfxASBPmG5tH92MuOvgXYy8GI4Ql-DXgn1" alt=""><figcaption></figcaption></figure>
 
@@ -55,13 +55,13 @@ After calculating the equivalent products with different unfinished rates, the s
 
 Each unfinished good code is needed collection into each line and show the total of final equivalent converted product, because the result of this part will be used to calculated the value of unfinished goods in next Step.
 
-<figure><img src="../.gitbook/assets/image (105).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/costing-process-05.png" alt=""><figcaption></figcaption></figure>
 
 &#x20;
 
 <figure><img src="https://lh7-us.googleusercontent.com/omRD58WGq-Wgn-wMO4DFFY4HKTFDV5uz1xuwyvU93dN5CqmKaystnyg3OeAKsYgZRUAqRuqDuHeI1KYOii2Kl2hqoPuokksGhaEha5jLou-9RHyUrjbPgP2kM2mGWTE2hQq_8sNA-VMRmbfpwV6VtX_lmwiH6iX1" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/image (106).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/costing-process-06.png" alt=""><figcaption></figcaption></figure>
 
 <figure><img src="https://lh7-us.googleusercontent.com/RvF4_z9t7r3LcOyFk-aD8IvzSYTtDJu1sK4HxDKnySTdasV_kY5YnQQRrPyaN8Mbs8qOHyo2oqPIUUlc-mBsFniwaO7JxAcyJaqSEjAnA9E07lAjNImMFvn5JjVHeI7g7baqCN5es3HfMH2-RqL4vIyjCzOBCb8W" alt=""><figcaption></figcaption></figure>
 
@@ -89,7 +89,7 @@ Then, If knowing the 3 factors of this equation, it can be calculated the remain
 
 On the SB, It will be setup to calculate the quantity of this products manufactured.
 
-<figure><img src="../.gitbook/assets/image (107).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/costing-process-07.png" alt=""><figcaption></figcaption></figure>
 
 <figure><img src="https://lh7-us.googleusercontent.com/0rqAwovnT984B4k4DIe9FxVnim1z5KA8MmSdflhcYjpwX7Wu5U2kTNbQbwXnHDQ0umDL01EuWYBVK-aAsfqyP283txlF0lprz68dqR3of4QOrh9Lm4JCqww3HvfpaFtMhQDy2dLylrDv-G4RWpBmR8plhlurhHA0" alt=""><figcaption></figcaption></figure>
 
@@ -99,7 +99,7 @@ After determining the number of products manufactured in the period according to
 
 Using the standard product ratio established in step 1 multiplies the number of products manufactured during the period in order to convert to the standard product
 
-<figure><img src="../.gitbook/assets/image (108).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/costing-process-08.png" alt=""><figcaption></figcaption></figure>
 
 <figure><img src="https://lh7-us.googleusercontent.com/AKkrQ7aEL9XHlRR7C4AWMrR61kbkhIAxPZ1c5Xjcktpjx9Mcul_A2B_I4wo4hwMff2_RcCLQVP-kbd_gLyStW-YY5lEEcUuN_yUbgNVwLUpxwJgdOagXZXWAHH010mjYYVjNjCggLRLZwtNNZ9-KzJlH13ljdio7" alt=""><figcaption></figcaption></figure>
 
@@ -121,7 +121,7 @@ Use the costing  of standard product calculated in step 6 and the standard produ
 
 SB will set up the costing re-calculation table for each type of product, as the table below :
 
-<figure><img src="../.gitbook/assets/image (109).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/costing-process-09.png" alt=""><figcaption></figcaption></figure>
 
 <figure><img src="https://lh7-us.googleusercontent.com/sK62jOaFOCvYUacH4cMbh0iOSOqr4kZ7kRhHccC8DcL0QxK5-aMBpBUKZkK_P9_WWFI7SeZ2YT-KMvE5BQC1ZqldAUJS6JMoVvfhe9yWyc0FvQyL_vHuXz3BO_jw_bj6MjHoRFulz1dokmh4mQGeI7jADJ4dYLQw" alt=""><figcaption></figcaption></figure>
 
@@ -135,7 +135,7 @@ The equivalent finished goods \* unit cost
 
 The equivalent finished goods are determined at step 3, the unit cost is determined at step 6
 
-<figure><img src="../.gitbook/assets/image (110).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/costing-process-10.png" alt=""><figcaption></figcaption></figure>
 
 <figure><img src="https://lh7-us.googleusercontent.com/tpWJqO54kUPLLjxHzFqcVjLuKb3lwz1zIAAH1_LeuQo6sBgyUk0o8jI61H4XpA2JAWwzsqDq5_PQOFgdqk08pnJHoP5nt5r2FUCrl_hKidnNPdcXlJLqHh-2rMKXTPloJjZAhDSnRdX7GndLHr2MdjjAGoOfBJJS" alt=""><figcaption></figcaption></figure>
 
@@ -149,8 +149,8 @@ The value of finished goods input warehouse during the period = Value of unfinis
 
 After calculating the value of input warehouse product-> determining the unit cost of products = total value of input product / total quantity of input finished products (determined at step 2)
 
-<figure><img src="../.gitbook/assets/image (111).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/costing-process-11.png" alt=""><figcaption></figcaption></figure>
 
 <figure><img src="https://lh7-us.googleusercontent.com/n2u-k4I6e8t9L4R70M28B0XnI27BG6Qadv8YpCiiRP2QXnqasrXAyRfb9cwUX27GI5jb1qYBJbqTEXKc2SgewLqHPziCGtU6s_AcQfOi5JeKgnPMudXFhW8Y1VflsEWKbeC5UuvoCug9ypCJpaix6tCE8nYpPAoF" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/image (112).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/costing-process-12.png" alt=""><figcaption></figcaption></figure>

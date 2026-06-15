@@ -1,4 +1,4 @@
-# 1.4 All journal entries detail (Inquiry)
+﻿# 1.4 All journal entries detail (Inquiry)
 
 ### All journal entries detail
 
@@ -6,7 +6,7 @@
 
 > **Business example:** At month end, the chief accountant reviews all journal lines in January 2026 to check whether any Dr 642 / Cr 142 entries have incorrect amounts.
 
-![](../.gitbook/assets/image41.png)
+![](../.gitbook/assets/gl-inquiry-01.png)
 
 To view the report, proceed as follows:
 
@@ -15,7 +15,7 @@ To view the report, proceed as follows:
 3. Click **View grid** to display the report.
 4. Review each journal line and use print/Export Excel to save a reconciliation file if needed.
 
-![](../.gitbook/assets/image42.png)
+![](../.gitbook/assets/gl-inquiry-02.png)
 
 - **Function buttons:**
   - View grid: Load journal detail by selected conditions.

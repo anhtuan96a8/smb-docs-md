@@ -1,4 +1,4 @@
-# 6.1 Setup
+﻿# 6.1 Setup
 
 ### Category List
 
@@ -8,7 +8,7 @@
 2. Enter **Code** and **Category Name**.
 3. Click **Save** to complete.
 
-![](../.gitbook/assets/image111.png)
+![](../.gitbook/assets/in-setup-01.png)
 
 ---
 
@@ -24,7 +24,7 @@
 4. Select **Warehouse Account**, **Production Cost Account**, **Revenue Account**.
 5. Click **Save** to complete.
 
-![](../.gitbook/assets/image112.png)
+![](../.gitbook/assets/in-setup-02.png)
 
 ---
 
@@ -36,7 +36,7 @@
 2. Enter **Code** and **Warehouse Name**.
 3. Click **Save** to complete.
 
-![](../.gitbook/assets/image113.png)
+![](../.gitbook/assets/in-setup-03.png)
 
 ---
 
@@ -46,7 +46,7 @@
 
 > **Example:** Register item "100% Cotton Fabric" — Code: VC100, Group: Main Raw Materials, Warehouse: Raw Material Warehouse, UOM: meter, Warehouse account 1521.
 
-![](../.gitbook/assets/image114.png)
+![](../.gitbook/assets/in-setup-04.png)
 
 To register an item, the user proceeds as follows:
 
@@ -81,7 +81,7 @@ To register an item, the user proceeds as follows:
 2. Enter **Code** and **Name**.
 3. Click **Save** to complete.
 
-![](../.gitbook/assets/image115.png)
+![](../.gitbook/assets/in-setup-05.png)
 
 ---
 
@@ -91,7 +91,7 @@ To register an item, the user proceeds as follows:
 
 > **Example:** Enter opening balance for Raw Material Warehouse at 31/12/2025 — e.g., Cotton Fabric: 500 meters, value 75,000,000 VND.
 
-![](../.gitbook/assets/image116.png)
+![](../.gitbook/assets/in-setup-06.png)
 
 To enter opening inventory balance, the user proceeds as follows:
 

@@ -1,4 +1,4 @@
-# 1.5 Reports section
+﻿# 1.5 Reports section
 
 > **Note:** Before viewing Financial Statements, configure line items at **Setup → Statement of Financial Position Setup** to map accounts to the balance sheet.
 
@@ -38,7 +38,7 @@ To view the report, proceed as follows:
 1. Enter the date range in **From date / To date**.
 2. Click **View grid** to display the report.
 
-![](../.gitbook/assets/image43.png)
+![](../.gitbook/assets/gl-report-01.png)
 
 ---
 
@@ -53,7 +53,7 @@ To view the report, proceed as follows:
 1. Enter the date range in **From date / To date** and select **Currency** (default VND).
 2. Click **View grid** to display the report.
 
-![](../.gitbook/assets/image44.png)
+![](../.gitbook/assets/gl-report-02.png)
 
 ---
 
@@ -66,7 +66,7 @@ To view the report, proceed as follows:
 1. Enter the date range in **From date / To date**.
 2. Click **View grid** to display the report.
 
-![](../.gitbook/assets/image45.png)
+![](../.gitbook/assets/gl-report-03.png)
 
 ---
 
@@ -81,7 +81,7 @@ To view the report, proceed as follows:
 1. Enter the date range in **From date / To date** (current period and comparison period).
 2. Click **View grid** to display the report.
 
-![](../.gitbook/assets/image46.png)
+![](../.gitbook/assets/gl-report-04.png)
 
 ---
 
@@ -94,7 +94,7 @@ To view the report, proceed as follows:
 1. Enter the date range in **From date / To date**.
 2. Click **View grid** to display the report.
 
-![](../.gitbook/assets/image47.png)
+![](../.gitbook/assets/gl-report-05.png)
 
 ---
 
@@ -109,7 +109,7 @@ To view the report, proceed as follows:
 1. Enter the date range in **From date / To date**.
 2. Click **View grid** to display the report.
 
-![](../.gitbook/assets/image48.png)
+![](../.gitbook/assets/gl-report-06.png)
 
 ---
 
@@ -122,7 +122,7 @@ To view the report, proceed as follows:
 1. Enter the date range in **From date / To date**.
 2. Click **View grid** to display the report.
 
-![](../.gitbook/assets/image49.png)
+![](../.gitbook/assets/gl-report-07.png)
 
 ---
 
@@ -138,7 +138,7 @@ To view the report, proceed as follows:
 2. Select **All** accounts or filter **By account** for a specific account.
 3. Click **View grid** to display the report.
 
-![](../.gitbook/assets/image50.png)
+![](../.gitbook/assets/gl-report-08.png)
 
 ---
 
@@ -151,7 +151,7 @@ To view the report, proceed as follows:
 1. Enter the date range in **From date / To date**.
 2. Click **View grid** to display the report.
 
-![](../.gitbook/assets/image51.png)
+![](../.gitbook/assets/gl-report-09.png)
 
 ---
 
@@ -164,7 +164,7 @@ To view the report, proceed as follows:
 1. Enter the date range in **From date / To date** (current period and comparison period).
 2. Click **View grid** to display the report.
 
-![](../.gitbook/assets/image52.png)
+![](../.gitbook/assets/gl-report-10.png)
 
 ---
 
@@ -177,7 +177,7 @@ To view the report, proceed as follows:
 1. Enter the date range in **From date / To date**.
 2. Click **View grid** to display the report.
 
-![](../.gitbook/assets/image53.png)
+![](../.gitbook/assets/gl-report-11.png)
 
 ---
 
@@ -185,7 +185,7 @@ To view the report, proceed as follows:
 
 **When to use:** When printing or exporting the full list of accounts in use — for audit or record keeping.
 
-![](../.gitbook/assets/image54.png)
+![](../.gitbook/assets/gl-report-12.png)
 
 ---
 
@@ -198,4 +198,4 @@ To print journal vouchers, proceed as follows:
 1. Enter the date range in **From date / To date**.
 2. Click **View grid** to display the report.
 
-![](../.gitbook/assets/image55.png)
+![](../.gitbook/assets/gl-report-13.png)

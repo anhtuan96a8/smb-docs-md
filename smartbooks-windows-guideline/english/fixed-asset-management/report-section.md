@@ -1,4 +1,4 @@
-# 5.5 Reports Section
+﻿# 5.5 Reports Section
 
 ### Common Buttons and Options on Fixed Asset Reports
 
@@ -30,7 +30,7 @@
 
 > **Example:** View the depreciation schedule for Jun/2026 to verify total depreciation expense before preparing the balance sheet.
 
-![](../.gitbook/assets/image106.png)
+![](../.gitbook/assets/fa-report-01.png)
 
 To view the report, the user proceeds as follows:
 
@@ -45,7 +45,7 @@ To view the report, the user proceeds as follows:
 
 > **Example:** Generate FA detail list from 01/01/2026 to 30/06/2026 for mid-year asset inventory.
 
-![](../.gitbook/assets/image107.png)
+![](../.gitbook/assets/fa-report-02.png)
 
 To view the report, the user proceeds as follows:
 
@@ -60,7 +60,7 @@ To view the report, the user proceeds as follows:
 
 > **Example:** Generate the FA summary report for 2026 for financial statement notes.
 
-![](../.gitbook/assets/image108.png)
+![](../.gitbook/assets/fa-report-03.png)
 
 To view the report, the user proceeds as follows:
 
@@ -75,7 +75,7 @@ To view the report, the user proceeds as follows:
 
 > **Example:** View the prepaid expense allocation schedule for Q2/2026 to reconcile Account 242 balance on the general ledger.
 
-![](../.gitbook/assets/image109.png)
+![](../.gitbook/assets/fa-report-04.png)
 
 To view the report, the user proceeds as follows:
 
@@ -88,6 +88,6 @@ To view the report, the user proceeds as follows:
 
 **When to use:** To view the complete list of all fixed assets currently in the system, including assets in use, disposed, or pending processing.
 
-![](../.gitbook/assets/image110.png)
+![](../.gitbook/assets/fa-report-05.png)
 
 > **Note:** All reports can be exported to Excel using the **Export Grid** button for printing and archiving.

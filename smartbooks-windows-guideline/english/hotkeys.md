@@ -1,4 +1,4 @@
-# Hotkeys and icons are used on the Smartbooks System
+﻿# Hotkeys and icons are used on the Smartbooks System
 
 **Hotkeys**
 
@@ -32,11 +32,11 @@
 
 **icons**
 
-![](<.gitbook/assets/0 (37).png>) : Back to Main Menu
+![](<.gitbook/assets/general-hotkeys-02.png>) : Back to Main Menu
 
-![](<.gitbook/assets/1 (31).png>): Login, Logout, Backup and restore the database
+![](<.gitbook/assets/general-hotkeys-03.png>): Login, Logout, Backup and restore the database
 
-![](<.gitbook/assets/2 (5).png>): Security
+![](<.gitbook/assets/general-hotkeys-05.png>): Security
 
 * Users
 * Groups User
@@ -46,16 +46,16 @@
 * Delete batch list
 * Form and Report system
 
-![](<.gitbook/assets/3 (9).png>): Input data from Excel file
+![](<.gitbook/assets/general-hotkeys-08.png>): Input data from Excel file
 
-![](<.gitbook/assets/4 (11).png>) :
+![](<.gitbook/assets/general-hotkeys-09.png>) :
 
 * Unreleased
 * Delete Voucher by list
 
-![](<.gitbook/assets/5 (9).png>): Setup format number types for each module and forms
+![](<.gitbook/assets/general-hotkeys-12.png>): Setup format number types for each module and forms
 
-![](<.gitbook/assets/6 (13).png>): Close all form – exclude Main Menu
+![](<.gitbook/assets/general-hotkeys-13.png>): Close all form – exclude Main Menu
 
 **Language is used on Smartbooks System:**
 
@@ -67,7 +67,7 @@
 
 Change language :
 
-![](<.gitbook/assets/7 (6).png>)
+![](<.gitbook/assets/general-hotkeys-16.png>)
 
 Other Language
 

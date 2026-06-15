@@ -1,4 +1,4 @@
-# 1.4 Chi tiết hạch toán
+﻿# 1.4 Chi tiết hạch toán
 
 ### Chi tiết hạch toán
 
@@ -6,7 +6,7 @@
 
 > **Ví dụ:** Cuối tháng, kế toán trưởng xem chi tiết tất cả bút toán phát sinh tháng 01/2026 để kiểm tra xem có bút toán Nợ 642 / Có 142 nào bị nhập sai số tiền không.
 
-![](../.gitbook/assets/image41.png)
+![](../.gitbook/assets/gl-inquiry-01.png)
 
 Để xem báo cáo, người dùng thực hiện như sau:
 
@@ -15,7 +15,7 @@
 3. Nhấn **Xem lưới** để hiển thị báo cáo.
 4. Kiểm tra từng dòng định khoản và dùng chức năng in/xuất Excel để lưu file đối chiếu nếu cần.
 
-![](../.gitbook/assets/image42.png)
+![](../.gitbook/assets/gl-inquiry-02.png)
 
 - **Các nút chức năng:**
   - Xem lưới: Tải dữ liệu chi tiết hạch toán theo điều kiện đã chọn.

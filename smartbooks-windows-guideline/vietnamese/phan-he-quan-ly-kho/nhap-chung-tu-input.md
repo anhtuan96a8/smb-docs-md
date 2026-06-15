@@ -1,4 +1,4 @@
-# 6.2 Nhập chứng từ
+﻿# 6.2 Nhập chứng từ
 
 ### Quy tắc kiểm tra khi nhập từ Excel
 
@@ -26,7 +26,7 @@
 
 > **Ví dụ:** Nhập kho 100 tấn thép từ NCC — Nợ TK 1521 / Có TK 331: 500.000.000đ. Thuế GTGT đầu vào 10%: Nợ TK 1331 / Có TK 331: 50.000.000đ.
 
-![](../.gitbook/assets/image117.png)
+![](../.gitbook/assets/in-put-21.png)
 
 Để lập phiếu nhập kho nguyên vật liệu, người dùng thực hiện như sau:
 
@@ -69,7 +69,7 @@
 
 > **Ví dụ:** Nhập kho 500 sản phẩm hoàn thành — Nợ TK 155 / Có TK 154: 25.000.000đ.
 
-![](../.gitbook/assets/image118.png)
+![](../.gitbook/assets/in-put-22.png)
 
 Để lập phiếu nhập kho thành phẩm từ sản xuất, người dùng thực hiện như sau:
 
@@ -106,7 +106,7 @@
 
 > **Ví dụ:** Kiểm kê phát hiện thừa 50 bộ linh kiện — Nợ TK 1522 / Có TK 7113: 2.500.000đ.
 
-![](../.gitbook/assets/image119.png)
+![](../.gitbook/assets/in-put-23.png)
 
 Để lập phiếu nhập khác, người dùng thực hiện như sau:
 
@@ -142,7 +142,7 @@
 
 > **Ví dụ:** Trả lại 20 tấn thép lỗi cho NCC — Nợ TK 331 / Có TK 1521: 100.000.000đ. Thuế GTGT điều chỉnh giảm: Nợ TK 331 / Có TK 1331: 10.000.000đ.
 
-![](../.gitbook/assets/image120.png)
+![](../.gitbook/assets/in-put-24.png)
 
 Để lập phiếu trả hàng nhà cung cấp, người dùng thực hiện như sau:
 
@@ -183,7 +183,7 @@
 
 > **Ví dụ:** Xuất 200kg vải cho phân xưởng may — Nợ TK 6211 / Có TK 1521: 30.000.000đ.
 
-![](../.gitbook/assets/image121.png)
+![](../.gitbook/assets/in-put-25.png)
 
 Để lập phiếu xuất kho cho sản xuất, người dùng thực hiện như sau:
 
@@ -222,7 +222,7 @@
 
 > **Ghi sổ:** Lưu ở trạng thái Chưa ghi sổ → khi chuyển Ghi sổ, hệ thống tạo/cập nhật chứng từ phải thu (AR) và ghi sổ GL. Giá vốn được tính ở bước xử lý cuối ngày.
 
-![](../.gitbook/assets/image122.png)
+![](../.gitbook/assets/in-put-26.png)
 
 Để lập phiếu bán hàng, người dùng thực hiện như sau:
 
@@ -267,7 +267,7 @@
 
 > **Ví dụ:** Xuất kho vật tư biếu tặng — Nợ TK 811 (Chi phí khác) / Có TK 1521: 5.000.000đ.
 
-![](../.gitbook/assets/image123.png)
+![](../.gitbook/assets/in-put-27.png)
 
 Để lập phiếu xuất kho khác, người dùng thực hiện như sau:
 
@@ -306,7 +306,7 @@
 
 > **Ghi sổ:** Liên kết tới phiếu bán hàng gốc. Trạng thái Ghi sổ chủ yếu để khóa chứng từ; bút toán GL được sinh ở bước xử lý cuối ngày, không phát sinh ngay khi lưu.
 
-![](../.gitbook/assets/image124.png)
+![](../.gitbook/assets/in-put-28.png)
 
 Để lập phiếu hàng bán bị trả lại, người dùng thực hiện như sau:
 
@@ -349,7 +349,7 @@
 
 > **Ví dụ:** Chuyển 100kg vải từ kho NVL sang kho sản xuất — Nợ TK 1521 (Kho SX) / Có TK 1521 (Kho NVL): 15.000.000đ.
 
-![](../.gitbook/assets/image125.png)
+![](../.gitbook/assets/in-put-29.png)
 
 Để lập phiếu chuyển kho, người dùng thực hiện như sau:
 
@@ -387,7 +387,7 @@
 
 > **Ví dụ:** Kiểm kê phát hiện thiếu 10 sản phẩm — Điều chỉnh giảm: Nợ TK 6421 (Chi phí quản lý) / Có TK 1551: 5.000.000đ.
 
-![](../.gitbook/assets/image126.png)
+![](../.gitbook/assets/in-put-30.png)
 
 Để lập phiếu điều chỉnh kho, người dùng thực hiện như sau:
 

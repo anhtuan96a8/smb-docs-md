@@ -1,4 +1,4 @@
-# 스마트북 시스템의 단축키 및 아이콘 설명
+﻿# 스마트북 시스템의 단축키 및 아이콘 설명
 
 **단축키 설명**
 
@@ -32,11 +32,11 @@
 
 **아이콘 설명**
 
-![](<.gitbook/assets/0 (146).png>) : 메인메뉴로 이동
+![](<.gitbook/assets/general-hotkeys-01.png>) : 메인메뉴로 이동
 
-![](<.gitbook/assets/1 (83).png>): 로그인, 로그아웃, 데이터 백업 및 복구
+![](<.gitbook/assets/general-hotkeys-04.png>): 로그인, 로그아웃, 데이터 백업 및 복구
 
-![](<.gitbook/assets/2 (60).png>): 보안
+![](<.gitbook/assets/general-hotkeys-06.png>): 보안
 
 * 사용자
 * 사용자 그룹
@@ -46,16 +46,16 @@
 * 삭제된 전표
 * 보고서 양식
 
-![](<.gitbook/assets/3 (36).png>): 가져오기
+![](<.gitbook/assets/general-hotkeys-07.png>): 가져오기
 
-![](<.gitbook/assets/4 (42).png>) :
+![](<.gitbook/assets/general-hotkeys-10.png>) :
 
 * 상태수정
 * 삭제된 전표 목록
 
-![](<.gitbook/assets/5 (27).png>): 모듈 양식 및 번호 유형 설정
+![](<.gitbook/assets/general-hotkeys-11.png>): 모듈 양식 및 번호 유형 설정
 
-![](<.gitbook/assets/6 (26).png>): 메인메뉴를 제외한 모든 창 닫기
+![](<.gitbook/assets/general-hotkeys-14.png>): 메인메뉴를 제외한 모든 창 닫기
 
 **스마트북 시스템에서 사용되는 언어:**
 
@@ -67,7 +67,7 @@
 
 언어 변경:
 
-![](<.gitbook/assets/7 (27).png>)
+![](<.gitbook/assets/general-hotkeys-15.png>)
 
 기타 언어
 

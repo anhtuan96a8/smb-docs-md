@@ -1,10 +1,10 @@
-# 6.1 설정
+﻿# 6.1 설정
 
 ## 6. 재고자산 관리
 
 
 
-<figure><img src="../.gitbook/assets/image (94).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/costing-input-03.png" alt=""><figcaption></figcaption></figure>
 
 재고자산관리 모듈은 아래의 4가지 부문으로 구성됩니다. :
 

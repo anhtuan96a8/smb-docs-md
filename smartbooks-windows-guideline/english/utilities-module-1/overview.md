@@ -1,4 +1,4 @@
-# 13.1 Approval System
+﻿# 13.1 Approval System
 
 <figure><img src="https://lh7-us.googleusercontent.com/ANej-KE0UNRcCK9_ovyclX9uLUq82odL2XrDRPyhpU_bWoY26zXQP1kgsYlZ5FsRrD7lNVx6h0H0xfiyqb18tq32iXVf3vLiz9QxDEPY811W70U85E-W1d2rqJGirmF6tuUuDC_a_gE2lq5DrLIFRsMKC5OyXo7z" alt=""><figcaption></figcaption></figure>
 
@@ -6,7 +6,7 @@ Approval System consists of 2 parts: Approval system and Report
 
 **Approval System**
 
-<figure><img src="../.gitbook/assets/image (43).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/approval-overview-01.png" alt=""><figcaption></figcaption></figure>
 
 ## This part contains six modules :
 
@@ -31,7 +31,7 @@ Example: if you want members in your group (Employee A) before sending a payment
 
 If you do not enter anything, the default is applied for everyone
 
-<figure><img src="../.gitbook/assets/image (44).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/approval-overview-02.png" alt=""><figcaption></figcaption></figure>
 
 <figure><img src="https://lh7-us.googleusercontent.com/WPQHpcgpVhuYPYOIAwJ40wnW7pjnB3FIrqy0pxig5oeeqEilM4neRkr1DqF7L6qUnfJ9uZmKKLshfH5nhr0KWLbn9Vqlq9A-YUEEW2rH5OIGkxRoCrkZIifKOo7dwsGYLqXk0UiyCkLqW6geFoTRw7gizg8UpBTH" alt=""><figcaption></figcaption></figure>
 
@@ -39,7 +39,7 @@ If you do not enter anything, the default is applied for everyone
 
 <figure><img src="https://lh7-us.googleusercontent.com/7oi2FfOSHr1vQ_fXisRnKzW0Iqs7fiS3SYGV0Lgz592YxoaqHn1Sxe6rAl9IhodOAh7zwoHJ7rOQWZKLgR_KHclaSzqXjK1D6JQZx2eiz2adMGPyFEXx_giOMC5DjfkF1vapuRlcLSqsXRtyllZbnHzDFvgNUh0a" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/image (45).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/approval-overview-03.png" alt=""><figcaption></figcaption></figure>
 
 This screen allows requester to manage his/her requisition with the status of each form, including:&#x20;
 
@@ -55,7 +55,7 @@ Add new
 
 ### Click into Add new to fill out information of the approval request.&#x20;
 
-<figure><img src="../.gitbook/assets/image (46).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/approval-overview-04.png" alt=""><figcaption></figcaption></figure>
 
 <figure><img src="https://lh7-us.googleusercontent.com/ZtLy4Su0BLf320wwN0ayCK5DC1ZNEC4TA96GUalFSNgkgOT9vEoi4G01_bcaWGZpOrBaHyev1CzU0zkvm5MUaS1z-ZhT4nzApoNjtBA84Zke0EZxSqBuqD7Nrchj4ZczKIKf7iAc5I8iAR_bSTKGaqjPEvT3MgAr" alt=""><figcaption></figcaption></figure>
 
@@ -96,7 +96,7 @@ Approver simply double click on the item, a detail screen will display approval 
 
 <figure><img src="https://lh7-us.googleusercontent.com/Ary4RdzIu9E0LJZCPQiCo1T93pVDy8Olg43WfLZKtfQsQBQuaYuTmai5G9OeEIzquis-p9p8BOki5Lz1w29IVquFeKI1mvbE3FlL_QS6yblL29lWr3ZYbMLsXkKzaIKN3Zp2CdS0d_b8ndfsxBUz0_DC6ixGrufM" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/image (48).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/approval-overview-05.png" alt=""><figcaption></figcaption></figure>
 
 This window allows Approver to make decision on payment approval, there are 3 status including:&#x20;
 
@@ -124,7 +124,7 @@ Steps:&#x20;
 
 Double click to view payment details&#x20;
 
-<figure><img src="../.gitbook/assets/image (49).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/approval-overview-06.png" alt=""><figcaption></figcaption></figure>
 
 <figure><img src="https://lh7-us.googleusercontent.com/btyq9uM_Q8rVhd34r_Ot4iva0tjxOIrGQ4976CZBL-uJXqsw7Qn3poS9yajA4bDwLWgS5fb_1-eZ3thtxqINwaZLRMRpXhp1cO0_n47TerQCJ0cGovzmMjfyIbpbSjDLnamlNxuPmB9pe5B2_fqt3Ykl4mOY5sHA" alt=""><figcaption></figcaption></figure>
 
@@ -135,7 +135,7 @@ On this screen, cashier enters actual payment amount:&#x20;
 * Enter the remaining information if necessary
 * Click into processing payment to create payment voucher
 
-<figure><img src="../.gitbook/assets/image (50).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/approval-overview-07.png" alt=""><figcaption></figcaption></figure>
 
 
 
@@ -151,7 +151,7 @@ Payment reason
 
 Payment amount
 
-<figure><img src="../.gitbook/assets/image (51).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/approval-overview-08.png" alt=""><figcaption></figcaption></figure>
 
 <figure><img src="https://lh7-us.googleusercontent.com/yrobXNhuYLYEq1yuw0LZX5LVtngnoLX0arpsW_nc1Bfpz0hhLm0D31FBSbAy_us6nYYMVYJUO8cqD0liIc7k7q_glxJjQkonl4HBZEy7hfrZT6PvDLXweE4M_aiT1lZzVrhzePzLmBXbyEo1iibOE7k4PMCjabw1" alt=""><figcaption></figcaption></figure>
 

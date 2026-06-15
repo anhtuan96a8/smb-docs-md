@@ -1,4 +1,4 @@
-# 4.5 Phân mục báo cáo
+﻿# 4.5 Phân mục báo cáo
 
 ### Nút và tùy chọn chung trên báo cáo tiền
 
@@ -37,7 +37,7 @@
 2. Chọn **Tài khoản** cần xem, chọn **Tất cả** xem tổng hợp hoặc **Chi tiết** xem từng lần phát sinh.
 3. Nhấn **Xem lưới** để hiển thị báo cáo.
 
-![](../.gitbook/assets/image91.png)
+![](../.gitbook/assets/ca-report-01.png)
 
 ---
 
@@ -50,7 +50,7 @@
 1. Nhập khoảng thời gian vào ô **Từ ngày / Đến ngày**.
 2. Nhấn **Xem lưới** để hiển thị báo cáo.
 
-![](../.gitbook/assets/image92.png)
+![](../.gitbook/assets/ca-report-02.png)
 
 ---
 
@@ -63,7 +63,7 @@
 1. Nhập khoảng thời gian vào ô **Từ ngày / Đến ngày**.
 2. Nhấn **Xem lưới** để hiển thị báo cáo.
 
-![](../.gitbook/assets/image93.png)
+![](../.gitbook/assets/ca-report-03.png)
 
 ---
 
@@ -79,7 +79,7 @@
 2. Chọn xem **Tất cả** tài khoản hoặc lọc **Theo từng tài khoản** cụ thể.
 3. Nhấn **Xem lưới** để hiển thị báo cáo.
 
-![](../.gitbook/assets/image94.png)
+![](../.gitbook/assets/ca-report-04.png)
 
 ---
 
@@ -93,7 +93,7 @@
 2. Chọn loại báo cáo: **Thu tiền** hoặc **Chi tiền**.
 3. Nhấn **Xem lưới** để hiển thị báo cáo.
 
-![](../.gitbook/assets/image95.png)
+![](../.gitbook/assets/ca-report-05.png)
 
 ---
 
@@ -107,7 +107,7 @@
 2. Lọc **Theo từng tài khoản** cụ thể.
 3. Nhấn **Xem lưới** để hiển thị báo cáo.
 
-![](../.gitbook/assets/image96.png)
+![](../.gitbook/assets/ca-report-06.png)
 
 ---
 
@@ -121,7 +121,7 @@
 2. Chọn **Tất cả** để xuất cả phiếu chi tiền mặt và tiền gửi ngân hàng, hoặc chọn chi tiết từng loại.
 3. Nhấn **Xem lưới** để hiển thị báo cáo.
 
-![](../.gitbook/assets/image97.png)
+![](../.gitbook/assets/ca-report-07.png)
 
 ---
 
@@ -135,4 +135,4 @@
 2. Chọn **Tất cả** để xuất cả phiếu thu tiền mặt và tiền gửi ngân hàng, hoặc chọn chi tiết từng loại.
 3. Nhấn **Xem lưới** để hiển thị báo cáo.
 
-![](../.gitbook/assets/image98.png)
+![](../.gitbook/assets/ca-report-08.png)

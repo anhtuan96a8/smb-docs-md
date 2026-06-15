@@ -1,4 +1,4 @@
-# 3.5 보고서
+﻿# 3.5 보고서
 
 ### 매출채권 보고서 공통 버튼 및 옵션
 
@@ -37,7 +37,7 @@
 3. 채권 계정과목 그룹에서 조회할 **계정과목**을 선택합니다.
 4. **그리드 보기**를 클릭하여 보고서를 표시합니다.
 
-![](../.gitbook/assets/image72.png)
+![](../.gitbook/assets/ar-report-01.png)
 
 ---
 
@@ -51,7 +51,7 @@
 2. 조회할 **계정과목**을 선택한 후, **전체** 고객을 조회하거나 **고객별**로 필터링합니다.
 3. **그리드 보기**를 클릭하여 보고서를 표시합니다.
 
-![](../.gitbook/assets/image73.png)
+![](../.gitbook/assets/ar-report-02.png)
 
 ---
 
@@ -67,9 +67,9 @@
 2. **전체** 고객을 조회하거나 **고객별**로 필터링합니다.
 3. **그리드 보기**를 클릭하여 보고서를 표시합니다.
 
-![](../.gitbook/assets/image74.png)
+![](../.gitbook/assets/ar-report-03.png)
 
-![](../.gitbook/assets/image75.png)
+![](../.gitbook/assets/ar-report-04.png)
 
 ---
 
@@ -82,7 +82,7 @@
 1. **시작일 / 종료일** 필드에 기간을 입력합니다.
 2. **그리드 보기**를 클릭하여 보고서를 표시합니다.
 
-![](../.gitbook/assets/image76.png)
+![](../.gitbook/assets/ar-report-05.png)
 
 ---
 
@@ -90,7 +90,7 @@
 
 **사용 시기:** 시스템에서 관리 중인 전체 고객 목록을 인쇄하거나 내보낼 때 사용합니다 — 감사 또는 기록 보관에 활용됩니다.
 
-![](../.gitbook/assets/image77.png)
+![](../.gitbook/assets/ar-report-06.png)
 
 ---
 
@@ -103,4 +103,4 @@
 1. **시작일 / 종료일** 필드에 기간을 입력합니다.
 2. **그리드 보기**를 클릭하여 보고서를 표시합니다.
 
-![](../.gitbook/assets/image78.png)
+![](../.gitbook/assets/ar-report-07.png)

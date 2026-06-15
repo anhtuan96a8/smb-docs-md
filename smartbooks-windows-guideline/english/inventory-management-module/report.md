@@ -1,4 +1,4 @@
-# 6.4 Reports
+﻿# 6.4 Reports
 
 ### Inventory Reports
 
@@ -21,6 +21,6 @@ To view a report, the user proceeds as follows:
 3. Select **Warehouse**, **Material Group**, **Item Code**, or other filter conditions as required.
 4. Click **View Grid / Preview** to display the report, or **Print / Export Excel** for archiving.
 
-![](../.gitbook/assets/image135.png)
+![](../.gitbook/assets/in-report-15.png)
 
 > **Note:** Inventory report data is only accurate after completing the 5-step processing workflow at **Processing → Production Cost & COGS Calculation**. If the workflow has not been run, COGS and inventory balances may not be updated.

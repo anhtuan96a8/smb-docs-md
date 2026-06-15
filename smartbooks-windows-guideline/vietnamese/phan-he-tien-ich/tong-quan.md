@@ -1,4 +1,4 @@
-# 12.1 Sắp xếp số chứng từ
+﻿# 12.1 Sắp xếp số chứng từ
 
 ### Sắp xếp số chứng từ
 
@@ -6,7 +6,7 @@ Dùng để sắp xếp lại số chứng từ theo thứ tự trong tháng c�
 
 Người dùng chọn phân hệ, nhập kỳ kế toán theo định dạng tháng-năm, sau đó nhấn Sắp xếp/Thực hiện. Khi hoàn tất, hệ thống thông báo kết quả để người dùng kiểm tra lại số chứng từ.
 
-![](<../.gitbook/assets/image156.png>)
+![](<../.gitbook/assets/util-overview-02.png>)
 
 ### Kiểm tra chứng từ
 
@@ -28,7 +28,7 @@ Dùng để kiểm tra các chứng từ đã được xử lý lên sổ, phát
 
 - Đối chiếu danh sách kết quả trước khi thực hiện bỏ ghi sổ hoặc chỉnh sửa chứng từ.
 
-![](<../.gitbook/assets/image157.png>)
+![](<../.gitbook/assets/util-overview-03.png>)
 
 ### Kiểm tra công nợ khách hàng
 
