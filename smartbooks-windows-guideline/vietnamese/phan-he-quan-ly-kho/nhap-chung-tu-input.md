@@ -44,8 +44,8 @@
   - Số hóa đơn / Số Serial / Mẫu số HĐ / Ngày hóa đơn: Thông tin hóa đơn GTGT phục vụ bảng kê thuế.
   - Tài khoản công nợ: Tài khoản phải trả NCC (mặc định TK 331).
   - Diễn giải (VN/EN): Mô tả nội dung nhập kho.
-  - Tab Mã chi phí: Chọn chứng từ ghi nhận chi phí và nhập số tiền phân bổ.
-  - Tab Phân bổ chi phí: Nhấn **Tính** để phân bổ theo giá trị (mặc định) hoặc theo số lượng.
+  - Tab Mã chi phí khác: Chọn chứng từ ghi nhận chi phí (thuế nhập khẩu, chi phí mua hàng khác) và nhập **Số tiền phân bổ** (mặc định bằng giá trị chứng từ trừ phần đã phân bổ). Các dòng chi phí phải dùng cùng một tài khoản phân bổ.
+  - Tab Phân bổ chi phí: Nhấn **Tính** để phân bổ chi phí vào giá vốn từng vật tư theo giá trị (mặc định) hoặc theo số lượng. Tổng chi phí đã phân bổ phải bằng tổng số tiền khai báo ở tab Mã chi phí khác.
 
 - **Lưới chi tiết:**
   - Mã vật tư: Chọn từ danh mục — hệ thống tự điền tên, tài khoản kho, mã kho, đơn vị tính.
@@ -56,6 +56,11 @@
   - Phiếu nhập kho: In phiếu theo mẫu.
   - P. Sau / P. Trước: Duyệt chứng từ liền kề.
   - Sao chép / Tạo mới / Lưu / Xóa / Đóng: Các thao tác tiêu chuẩn.
+
+- **Kiểm tra & cảnh báo khi lưu phân bổ chi phí:**
+  - Phiếu Chưa ghi sổ (Hold), nhấn **Lưu**: nếu tab Phân bổ chi phí đã có dữ liệu, hệ thống tự động **Tính** lại và lưu phần phân bổ theo số liệu mới nhất — không cần vào lại tab để tính thủ công.
+  - Lưu tại tab Mã chi phí khác khi tổng tiền đã thay đổi: hệ thống cảnh báo *"Số tiền phân bổ cũ và hiện tại khác nhau. Cũ … / Hiện tại …"* và hỏi có tiếp tục không. Chọn **Có** để lưu và chuyển sang tab Phân bổ chi phí (nhấn **Tính** để phân bổ lại); chọn **Không** để hủy lưu.
+  - Lưu tại tab Phân bổ chi phí khi tổng tiền không khớp tab Mã chi phí khác: hệ thống **chặn lưu** và yêu cầu nhấn **Tính** để phân bổ lại trước khi lưu.
 
 - **Lưu ý khi thao tác:**
   - Chi phí mua hàng (vận chuyển, bốc xếp) có thể phân bổ vào giá trị nhập kho tại tab "Phân bổ chi phí".
