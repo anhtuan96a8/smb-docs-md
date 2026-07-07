@@ -1,2 +1,0 @@
-# 3 SALE ORDER MODULE
-
