@@ -46,9 +46,11 @@
 
 > **Ví dụ:** Nâng cấp máy nén khí, chi phí tập hợp trên TK 2412 là 30.000.000đ. Lập phiếu lý do **Nâng cấp, sửa chữa lớn**, tiền điều chỉnh 30.000.000đ, chọn chứng từ nguồn là phiếu mua dịch vụ nâng cấp. Ghi sổ: Nợ 2112 / Có 2412 30.000.000đ; nguyên giá và giá trị còn lại của máy tăng 30.000.000đ, khấu hao các tháng sau tính trên giá trị còn lại mới.
 
+![](../.gitbook/assets/fa-revalue-01.png)
+
 Để lập phiếu điều chỉnh nguyên giá, người dùng thực hiện như sau:
 
-1. Nhấn **Thêm mới**, nhập **Ngày chứng từ**, **Số chứng từ**, **Diễn giải**.
+1. Nhấn **Thêm mới**, nhập **Ngày chứng từ**, **Diễn giải**. **Số chứng từ** được điền sẵn; nếu số đó vừa có người dùng thì khi lưu phần mềm lấy số kế tiếp.
 2. Chọn **Lý do**:
 
 | Lý do | TK đối ứng mặc định | Bút toán khi tăng (giảm thì ngược lại) |
@@ -70,11 +72,15 @@
   - Tiền điều chỉnh tự tăng bằng tổng chứng từ nguồn nếu đang nhỏ hơn. Bấm **[x]** để bỏ hết; nhấp đúp ô để xem danh sách đã chọn.
   - Một chứng từ đã gắn hết cho thẻ tài sản khác hoặc phiếu khác thì không chọn thêm được.
 
+![](../.gitbook/assets/fa-revalue-02.png)
+
 - **Các nút chức năng:**
   - **Bỏ ghi sổ:** trả thẻ tài sản về số trước phiếu và xóa bút toán, để sửa phiếu.
-  - **Xóa:** phiếu đã ghi sổ được bỏ ghi sổ rồi xóa.
+  - **Xóa:** phiếu đã ghi sổ phải **Bỏ ghi sổ** trước rồi mới xóa được.
   - **Xuất lưới:** xuất lưới chi tiết ra Excel.
   - Từ sổ cái, sổ chi tiết: nhấp đúp dòng bút toán để mở lại phiếu.
+
+![](../.gitbook/assets/fa-revalue-03.png)
 
 - **Lưu ý khi thao tác:**
   - Chỉ điều chỉnh **nguyên giá**, không điều chỉnh hao mòn lũy kế. Tháo dỡ một phần tài sản thì dùng màn **Ghi giảm TSCĐ, CCDC**.

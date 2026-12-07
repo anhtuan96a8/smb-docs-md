@@ -100,6 +100,7 @@
 * [12.7	팀별 이익 및 비용 구성](utilities-module/12.7.md)
 * [12.8	팀별 이익 및 비용 보고](utilities-module/12.8.md)
 * [12.9 기말 점검](utilities-module/12.9.md)
+* [12.10 변경 이력](utilities-module/12.10.md)
 
 ## 13. 승인 시스템 <a href="#approval-system" id="approval-system"></a>
 

@@ -46,9 +46,11 @@ To create a fixed asset addition voucher, the user proceeds as follows:
 
 > **Example:** An air compressor is upgraded; the upgrade cost collected on account 2412 is 30,000,000 VND. Create a voucher with reason **Upgrade, major repair**, adjustment amount 30,000,000 VND, and pick the upgrade service purchase as the source document. On release: Dr 2112 / Cr 2412 30,000,000 VND; the machine's cost and net book value increase by 30,000,000 VND and later depreciation is based on the new net book value.
 
+![](../.gitbook/assets/fa-revalue-01.png)
+
 To create a cost adjustment voucher, the user proceeds as follows:
 
-1. Click **New**, enter **Date**, **Voucher No.** and **Description**.
+1. Click **New**, enter **Date** and **Description**. **Voucher No.** is pre-filled; if someone has just used it, the next number is taken on saving.
 2. Select the **Reason**:
 
 | Reason | Default offset account | Entry for an increase (reversed for a decrease) |
@@ -70,11 +72,15 @@ To create a cost adjustment voucher, the user proceeds as follows:
   - The adjustment amount is raised to the source document total if it is lower. Click **[x]** to remove them all; double-click the cell to see the list.
   - A document already fully used by another asset card or voucher cannot be picked again.
 
+![](../.gitbook/assets/fa-revalue-02.png)
+
 - **Function buttons:**
   - **Unrelease:** returns the asset card to its figures before the voucher and removes the entry, so the voucher can be edited.
-  - **Delete:** a released voucher is unreleased, then deleted.
+  - **Delete:** a released voucher must be **Unreleased** first, then it can be deleted.
   - **Export Grid:** exports the detail grid to Excel.
   - From the general ledger / ledger detail, double-click the entry line to open the voucher.
+
+![](../.gitbook/assets/fa-revalue-03.png)
 
 - **Operational Notes:**
   - Only the **cost** is adjusted, not accumulated depreciation. For partial dismantling use the **Asset & Tool Write-off** screen.

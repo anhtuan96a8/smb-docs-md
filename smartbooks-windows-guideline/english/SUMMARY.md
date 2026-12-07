@@ -100,6 +100,7 @@
 * [12.7 Config Profit and Cost by Team](utilities-module/12.7-config-profit-and-cost-by-team.md)
 * [12.8 Report Profit and Cost by Team](utilities-module/input.md)
 * [12.9 Period-end Check](utilities-module/12.9-period-end-check.md)
+* [12.10 Change Log](utilities-module/12.10-change-log.md)
 
 ## 13. APPROVAL SYSTEM <a href="#approval-system" id="approval-system"></a>
 
