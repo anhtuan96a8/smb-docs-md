@@ -84,6 +84,8 @@
 
 ![](../.gitbook/assets/ap-report-05.png)
 
+- **Hóa đơn nhập khẩu:** thuế GTGT hàng nhập khẩu (nhập ở tab Thuế nhập khẩu của hóa đơn nhà cung cấp hoặc phiếu nhập kho) lên bảng kê sau khi chứng từ đã ghi sổ; giá chưa thuế là giá tính thuế GTGT, số hóa đơn là số tờ khai.
+
 ---
 
 ### Danh sách nhà cung cấp

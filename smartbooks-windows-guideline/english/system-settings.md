@@ -141,6 +141,8 @@ To change the password:
 
 - **Red rows:** Blocking errors. The file cannot be imported while any red row remains.
 - **Yellow rows:** Warnings. The file may still be imported, but users should review carefully.
+- **Editing on the grid:** You can correct data directly on the grid (date, amount, account…) instead of fixing the Excel file and reading it again. After an edit, the system checks again and updates the colors and the **Error/Warning Information** column; that column itself cannot be edited.
+- Imported vouchers are saved in **Hold** status and must be posted separately.
 
 > **System validation:** The system checks module, template structure, accounts, customers, vendors, employees, items, warehouses, units of measure, tax codes, voucher number, voucher date, accounting period, and posting status before importing.
 

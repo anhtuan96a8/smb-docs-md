@@ -108,3 +108,27 @@ To enter a receipt/payment voucher, proceed as follows:
 > - Voucher no. must be unique in the accounting period.
 
 > **Note:** After posting, the system automatically updates customer receivable balance. Prepayments offset automatically when sales invoices are issued.
+
+---
+
+### Checks When Importing Multiple Vouchers from Excel
+
+**When to use:** When importing receivable invoices in bulk on the **Excel Import** screen (module **AR - Accounts Receivable**). The system checks every voucher number in the file before writing any line. For the import steps, see **Import Data from Excel** in System Settings.
+
+- **Blocking errors (red):**
+  - Posted voucher: a voucher number in the file matches a voucher that is already posted. Unpost that voucher before importing again.
+  - Customer code blank or not in the list; account not in the list or not a detail account; AR account is not a receivable/payable account; tax ID, payment term or currency not in the list. Correct the Excel file or the grid.
+
+- **Warnings (yellow):**
+  - The voucher is in **Hold** status: it can still be imported, and its existing data will be overwritten.
+  - The month/year in the voucher number does not match the **Voucher date**: check the number and date in the file.
+
+- **Check order:**
+  1. The system checks all voucher numbers in the file at once before importing.
+  2. If any red line remains, no line is imported. If a voucher already has GL entries, clicking **Import Data** shows an error and stops; handle those entries first.
+  3. If there are only yellow warnings, the import can continue.
+
+- **Operational notes:**
+  - Read the **Error/Warning information** column for the reason on each line.
+  - You can edit data directly on the grid (date, amount, account…) instead of correcting the Excel file and reading it again. After an edit, the system checks again and updates the colors and the warning column. The **Error/Warning information** column itself cannot be edited.
+  - Imported invoices are in **Hold** status and must be posted separately on the invoice screen or with **Post multiple AR vouchers**.

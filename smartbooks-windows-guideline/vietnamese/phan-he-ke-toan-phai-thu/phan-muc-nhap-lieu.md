@@ -108,3 +108,27 @@
 > - Số chứng từ không được trùng trong cùng kỳ kế toán.
 
 > **Lưu ý:** Sau khi ghi sổ, hệ thống tự động cập nhật số dư công nợ phải thu của khách hàng. Khoản trả trước sẽ được tự động bù trừ khi phát sinh hóa đơn bán hàng.
+
+---
+
+### Kiểm tra dữ liệu khi nhập nhiều chứng từ từ Excel
+
+**Nghiệp vụ áp dụng:** Khi nhập hàng loạt hóa đơn phải thu từ file Excel qua menu **Nhập liệu → Nhập liệu từ Excel** (phân hệ **Phải thu**). Hệ thống kiểm tra toàn bộ số chứng từ trong file trước khi ghi bất kỳ dòng nào. Các bước nhập xem mục **Nhập liệu từ Excel** trong phần Cài đặt hệ thống.
+
+- **Lỗi chặn (nền đỏ):**
+  - Chứng từ đã ghi sổ: số chứng từ trong file trùng chứng từ đang **Đã ghi sổ**. Bỏ ghi sổ chứng từ đó trước khi nhập lại.
+  - Mã khách hàng trống hoặc không có trong danh mục; tài khoản không có trong danh mục hoặc không phải tài khoản chi tiết; TK công nợ không phải tài khoản phải thu/phải trả; mã thuế, điều khoản thanh toán, loại tiền không có trong danh mục. Sửa trong file Excel hoặc sửa trên lưới.
+
+- **Cảnh báo (nền vàng):**
+  - Chứng từ đang **Chưa ghi sổ**: vẫn được nhập, dữ liệu cũ của chứng từ này bị ghi đè.
+  - Tháng/năm trong số chứng từ không khớp **Ngày chứng từ**: kiểm tra lại số và ngày trong file.
+
+- **Thứ tự kiểm tra:**
+  1. Hệ thống kiểm tra tất cả số chứng từ trong file một lần trước khi nhập.
+  2. Còn dòng đỏ thì không nhập dòng nào. Nếu chứng từ đã có bút toán trên Sổ Cái, khi nhấn **Nhập liệu** hệ thống báo lỗi và dừng; cần xử lý bút toán đó trước.
+  3. Chỉ có cảnh báo vàng thì vẫn được nhập tiếp.
+
+- **Lưu ý khi thao tác:**
+  - Đọc cột **Thông tin lỗi/cảnh báo** để biết lý do cụ thể của từng dòng.
+  - Có thể sửa trực tiếp trên lưới (ngày, số tiền, tài khoản…) thay vì sửa file Excel rồi đọc lại. Sau khi sửa, hệ thống tự kiểm tra lại và cập nhật màu, cột cảnh báo. Riêng cột **Thông tin lỗi/cảnh báo** không sửa được.
+  - Hóa đơn nhập từ Excel ở trạng thái **Chưa ghi sổ**; cần ghi sổ riêng tại màn hóa đơn hoặc **Ghi sổ nhiều chứng từ AR**.

@@ -120,3 +120,76 @@ To register prepaid expenses, the user proceeds as follows:
   - When allocating to multiple departments, total % at Expense Account 1 and 2 must equal 100%.
 
 > **Note:** After registration, prepaid expenses will be included in the monthly allocation calculation at **Processing → Allocate Prepaid Expenses**.
+
+---
+
+### Fixed Asset / Tools Card Source and Put into Use
+
+**When to use:** Link a fixed asset or tools card to posted vouchers (purchase invoices, payment vouchers, journal vouchers…) so that its historical cost matches the ledger. An asset bought and still held on account 241 is **put into use** directly on the card, and the software records the transfer entry automatically. Applies to both the fixed asset list and the prepaid expense list.
+
+> **Example:** A machine bought for 150,000,000 VND is recorded Dr 2411 / Cr 331. After installation, pick this voucher on the card and put it into use: the software records Dr 2112 / Cr 2411: 150,000,000 VND.
+
+Steps:
+
+1. Register the asset card and click **Save**.
+2. Open the **4. Source** tab and click **Pick vouchers**.
+3. Tick the vouchers to take. To take only part of a voucher, edit the **Amount for card** column. Click **OK**.
+
+![](../.gitbook/assets/fa-source-01.png)
+
+4. If the voucher is still on account 241, the card is **Not in use** (no depreciation, historical cost is 0).
+
+![](../.gitbook/assets/fa-source-02.png)
+
+5. Click **Put into use**, enter the **Use date**, **Depreciation start** (**Allocation start** for tools) and description, then click **Put into use**.
+
+![](../.gitbook/assets/fa-source-03.png)
+
+6. The software creates a transfer voucher (number GT…); the card is now in use, with historical cost equal to the source total.
+
+![](../.gitbook/assets/fa-source-04.png)
+
+- **One voucher split across several cards:** save the cards first, select the voucher and click **Split to cards**; tick the receiving cards, then type the amounts or click **Split evenly**.
+
+![](../.gitbook/assets/fa-source-05.png)
+
+- **Source check:** click **Source check** to see, for each voucher, how much has been assigned, how much remains and to which cards. Double-click a line to open the voucher.
+
+![](../.gitbook/assets/fa-source-06.png)
+
+- **Operational Notes:**
+  - Once a card is linked to vouchers, its historical cost comes from the sources and cannot be typed.
+  - You cannot assign more than the voucher amount.
+  - To redo, click **Cancel use** (only when the card has not been depreciated and the period is not closed). A card that is in use cannot be deleted.
+  - Cards created before this feature keep the manual historical cost entry as before.
+
+- **Other cases:**
+  - **Bought and used at once (posted directly to Dr 211x / 213x):** picking the voucher is enough. The card is in use with historical cost equal to the source total. No **Put into use**, no GT voucher.
+  - **Costs on 241 plus a voucher on Dr 211x:** **Put into use** transfers only the part on 241; the card's historical cost is still the total of all sources.
+  - **Tools:** vouchers on Dr 153 (bought, not yet used) or Dr 242. Sources on 153 keep the card Not in use; **Put into use** posts Dr 242 / Cr 153 and allocation starts. Sources on 242 put the card in use at once. Stock receipts on Dr 153 are not listed; for tools that go through the warehouse, pick the stock issue on Dr 242.
+  - **Vouchers dated before the feature start date** are not listed. Assets bought before that keep the manual historical cost entry on the card.
+  - Only vouchers of the **branch you are logged in to** are listed.
+  - **Vendor invoices and payment vouchers no longer update the card's historical cost** from the asset code on the voucher line. Historical cost comes from the **Source** tab (or manual entry for cards without vouchers).
+  - **Unreleasing a source voucher** does not remove it from the card. Open **Source check**: lines with status **No longer in GL** need action: release the voucher again, or remove it from the card and pick a new one.
+  - **Utilities → Period-end Check**, item **Asset increase without card**, lists Dr 211x / 213x vouchers not fully linked to cards.
+
+- **Common messages:**
+
+| Message | Cause | What to do |
+|---|---|---|
+| Card … not found. Save the card first. | Picking or splitting vouchers before the card is saved | Click **Save**, then try again |
+| Card … was created before source tracking; vouchers cannot be linked. | Card created before the feature | Enter the historical cost on the card as before |
+| Card … is already in use. Cancel use before changing sources. | Adding, removing or changing vouchers of a card in use | Click **Cancel use**, change the sources, then **Put into use** again |
+| Card … has been depreciated / allocated and cannot be changed. | Depreciation / allocation already calculated, or opening accumulated depreciation / allocation entered | Sources are locked. Record any cost difference with a separate adjustment |
+| Account … cannot be a source for this card type. | The voucher's debit account does not fit (assets: 241x, 211x, 213x; tools: 153x, 242x) | Pick the right voucher, or correct the account on the voucher |
+| Exceeds the voucher's remaining amount. Remaining: … | The total assigned to cards is more than the voucher amount | Lower **Amount for card** / the split amounts; see **Source check** for the cards already taking it |
+| Voucher … was reduced; the amount assigned to the card exceeds the GL. | The source voucher was edited down after it was linked | Set **Amount for card** to the new amount, then **Put into use** |
+| The voucher is no longer in the GL (unreleased or deleted). | The source voucher was unreleased or deleted | Release the voucher again, or remove it from the card |
+| Period … is closed. | The use date, or the GT voucher being cancelled, falls in a closed period | Pick a date in an open period, or reopen the period |
+| Use date is required. | **Use date** left blank | Enter the use date |
+| Card … has no cost account. | No cost account on the card | Set the account on the card, **Save** |
+| Card … has no depreciation / allocation months. | No useful life on the card | Enter the months on the card, **Save** |
+| Card … has no cost pending transfer. | **Put into use** clicked when the card has no source on 241 (tools: 153) | Not needed when sources are already on 211x / 213x (tools: 242) |
+| Card … is not in use. | **Cancel use** clicked on a card without a GT voucher | Nothing to do |
+| The card is in use. Cancel use before deleting. | Deleting a card in use | Click **Cancel use**, then delete |
+| The Source tab shows only a "script has not been run" line | The database has not been updated for this feature | Contact support |

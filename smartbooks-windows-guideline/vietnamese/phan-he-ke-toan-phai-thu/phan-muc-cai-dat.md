@@ -26,3 +26,31 @@
   - Lưu / Sao chép / Thêm mới / Xóa / Đóng: Các thao tác tiêu chuẩn.
 
 > **Lưu ý:** Danh mục KH/NCC dùng chung cho cả phân hệ Phải thu (AR) và Phải trả (AP). Khi tích chọn đồng thời "Là KH" và "Là NCC", đối tượng sẽ xuất hiện ở cả hai phân hệ.
+
+- **Tra MST (lấy tên, địa chỉ theo mã số thuế):**
+
+  Nút **Tra MST** cạnh ô **Mã số thuế** lấy tên và địa chỉ đăng ký từ dữ liệu của cơ quan thuế, không phải gõ tay. Máy cần có internet.
+
+  1. Nhấn **Thêm mới**, nhập **Mã khách hàng**.
+  2. Ở tab **1. Thông tin khách hàng**, nhập **Mã số thuế** (10 số, 10 số-3 số với chi nhánh, hoặc 12 số với cá nhân).
+  3. Nhấn **Tra MST**. Phần mềm điền **Tên khách hàng** và **Địa chỉ**.
+  4. Kiểm tra lại, bổ sung thông tin khác rồi nhấn **Lưu**. Tra MST không tự lưu.
+
+![](../.gitbook/assets/ar-setup-taxlookup-01.png)
+
+  - Ô tên hoặc địa chỉ đang có nội dung khác thì phần mềm hỏi trước khi thay.
+  - Doanh nghiệp không còn hoạt động (ngừng, tạm ngừng, bỏ địa chỉ…) thì phần mềm báo trạng thái để kiểm tra trước khi giao dịch.
+  - Dữ liệu tra cứu được tổng hợp từ trang của cơ quan thuế, có thể chậm vài tuần so với thay đổi mới nhất.
+  - Dịch vụ tra cứu miễn phí giới hạn khoảng 100 lần mỗi 15 phút cho một đường mạng. Các máy cùng văn phòng hoặc cùng máy chủ dùng chung giới hạn này.
+
+| Thông báo | Cách xử lý |
+|---|---|
+| Nhập mã số thuế trước khi tra. | Nhập mã số thuế rồi nhấn lại **Tra MST** |
+| Mã số thuế không đúng: phải gồm 10 số, 10 số-3 số (chi nhánh) hoặc 12 số (cá nhân). | Sửa mã số thuế cho đúng định dạng |
+| Không tìm thấy mã số thuế … trên dữ liệu cơ quan thuế. | Kiểm tra lại mã với hóa đơn / giấy phép; doanh nghiệp mới đăng ký có thể chưa có dữ liệu |
+| Không kết nối được dịch vụ tra cứu MST. Kiểm tra mạng internet của máy. | Kiểm tra internet, hoặc nhập tên và địa chỉ bằng tay |
+| Dịch vụ tra cứu MST đang không phản hồi. Thử lại sau. | Thử lại sau ít phút |
+| Đã tra MST quá nhiều lần trong thời gian ngắn … Thử lại sau … phút. | Chờ đủ số phút báo trên màn hình rồi tra tiếp |
+| Cơ quan thuế ghi nhận trạng thái: … | Đối tác không còn hoạt động bình thường; kiểm tra trước khi xuất / nhận hóa đơn |
+
+![](../.gitbook/assets/ar-setup-taxlookup-02.png)

@@ -26,3 +26,31 @@ To register customer / vendor information, the user proceeds as follows:
   - Save / Copy / Add New / Delete / Close: Standard operations.
 
 > **Note:** The Customer/Vendor master data is shared between the Account Receivable (AR) and Account Payable (AP) modules. When both "Is Customer" and "Is Vendor" are checked, the entity will appear in both modules.
+
+- **Look up (get name and address by tax code):**
+
+  The **Look up** button next to the **Registration No.** box gets the registered name and address from the tax authority's data, so you do not have to type them. The computer needs an internet connection.
+
+  1. Press **New** and enter the **Customer ID**.
+  2. On the **1. Customer Info** tab, enter the **Registration No.** (10 digits, 10 digits-3 digits for a branch, or 12 digits for an individual).
+  3. Press **Look up**. The software fills in **Customer Name** and **Address**.
+  4. Check the result, add the other information, then press **Save**. Look up does not save by itself.
+
+![](../.gitbook/assets/ar-setup-taxlookup-01.png)
+
+  - If the name or address box already has different content, the software asks before replacing it.
+  - If the business is no longer active (closed, suspended, not at its registered address…), the software shows its status so you can check before trading.
+  - The lookup data is collected from the tax authority's website and may be a few weeks behind the latest changes.
+  - The free lookup service allows about 100 lookups every 15 minutes per internet connection. Computers in the same office or on the same server share this limit.
+
+| Message | What to do |
+|---|---|
+| Please enter the tax code first. | Enter the tax code, then press **Look up** again |
+| Invalid tax code. A tax code has 10 digits, 10 digits-3 digits (branch) or 12 digits (individual). | Correct the tax code format |
+| Tax code … was not found at the tax authority. | Check the code against the invoice / business license; a newly registered business may not have data yet |
+| Cannot connect to the tax code lookup service. Please check the internet connection of this computer. | Check the internet connection, or type the name and address by hand |
+| The tax code lookup service is not responding. Please try again later. | Try again in a few minutes |
+| Too many tax code lookups in a short time (the free service limits lookups). Please try again in … minute(s). | Wait the number of minutes shown on screen, then look up again |
+| The tax authority records this taxpayer as: … | The partner is no longer operating normally; check before issuing / receiving invoices |
+
+![](../.gitbook/assets/ar-setup-taxlookup-02.png)

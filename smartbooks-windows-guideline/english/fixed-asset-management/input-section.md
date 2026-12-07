@@ -122,6 +122,26 @@ To create a write-off (disposal) voucher, the user proceeds as follows:
   - Print Preview / Export Excel: Preview or export data to Excel file.
   - Add New / Save / Delete / Close: Standard operations.
 
+- **Leaving the Revenue Account (Revenue-Expense Account) blank:**
+  - For tools / prepaid expenses it may be left blank when the remaining value does not need to be posted (for example, the remaining amount was already settled with a receipt or payment voucher). The software asks for confirmation and does not post the remaining value entry.
+  - For a fixed asset that still has a remaining value, it is required.
+
+![](../.gitbook/assets/fa-disposal-02.png)
+
+  > **Example:** A lease contract is terminated. The remaining prepaid amount of 2,722,193 VND has been refunded by the lessor and already posted on a receipt voucher Dr 112 / Cr 242. When creating the disposal voucher, set the **Liquidation** box to the prepaid expense type (**Allocation Expense**) and leave the **Revenue Account** blank.
+
+![](../.gitbook/assets/fa-disposal-03.png)
+
+  - Press **Save**. The software asks: the Revenue Account is empty, so the remaining value will not be posted. Choose **Yes** to save; choose **No** to go back and enter the account.
+
+![](../.gitbook/assets/fa-disposal-04.png)
+
+  - If you enter a Revenue Account (for example 811) in this case, the software also posts Dr 811 / Cr 242, so account 242 is reduced twice.
+  - If the card is fully allocated (remaining value is 0), this question does not appear.
+  - For a fixed asset (the **Liquidation** box set to an asset type) that still has a remaining value, if the Revenue Account is blank the software asks you to enter the account and does not save.
+
+- **Unposting a disposal voucher:** the asset returns to its status before disposal and is depreciated / allocated and reported as normal.
+
 - **Operational Notes:**
   - Disposed assets will be removed from the depreciation schedule starting from the accounting period of the disposal voucher.
   - The difference between disposal income and residual value is recorded in Account 711 (gain) or Account 811 (loss).

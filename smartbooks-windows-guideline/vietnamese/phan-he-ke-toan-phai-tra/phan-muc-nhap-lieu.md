@@ -62,6 +62,92 @@
 
 ---
 
+### Thuế nhập khẩu trên hóa đơn nhà cung cấp
+
+**Nghiệp vụ áp dụng:** Hóa đơn mua hàng nhập khẩu — tính thuế nhập khẩu, chống bán phá giá, tiêu thụ đặc biệt, bảo vệ môi trường và thuế GTGT hàng nhập khẩu theo tờ khai hải quan ngay trên chứng từ.
+
+> **Ví dụ:** Tờ khai số 107000000001 ngày 05/12/2026, nhập từ nhà cung cấp nước ngoài, thanh toán USD. Tỷ giá ghi sổ 25.900, tỷ giá tính thuế trên tờ khai 25.950.
+>
+> | Dòng | Hàng | Trị giá | Thuế trên tờ khai |
+> |---|---|---|---|
+> | 1 | Nguyên liệu, 1.000 m2 × 3,55 USD (TK 1521) | 3.550 USD | NK 5%, GTGT 10% |
+> | 2 | Nguyên liệu, 500 m2 × 3,60 USD (TK 1521) | 1.800 USD | NK 2.400.000đ (theo tờ khai), TTĐB 10%, GTGT 10% |
+> | 3 | Máy móc (TK 2112) | 12.000 USD | GTGT 10% |
+
+![](../.gitbook/assets/ap-input-importtax-01.png)
+
+Để nhập, người dùng thực hiện như sau:
+
+1. Tại tab **Chi tiết**, nhập dòng hàng như hóa đơn thường. Dòng có thuế GTGT hàng nhập khẩu **để trống Thuế suất** (kể cả mã 0%). Số hóa đơn ghi **số tờ khai**, ngày hóa đơn ghi **ngày tờ khai**.
+
+![](../.gitbook/assets/ap-input-importtax-03.png)
+2. Mở tab **Thuế nhập khẩu**, nhập **Tỷ giá tính thuế** (tỷ giá hải quan) nếu khác tỷ giá chứng từ.
+3. Kiểm tra **Trị giá tính thuế**. Mặc định bằng thành tiền × tỷ giá tính thuế, có thể sửa khi phải cộng cước, bảo hiểm.
+4. Nhập **% NK**, **% TTĐB**, chọn **Mã VAT**. Có thuế chống bán phá giá hoặc bảo vệ môi trường thì tích **CBPG** / **BVMT** để hiện cột nhập.
+5. Nếu số thuế trên tờ khai khác số phần mềm tính, gõ đè vào ô tiền thuế. Ô gõ tay có **nền vàng** và được giữ nguyên; nhấn **Tính lại thuế** để bỏ số gõ tay.
+6. Tích **Tài khoản** nếu cần xem hoặc đổi tài khoản thuế.
+7. Nhấn **Lưu**, sau đó **Ghi sổ**.
+
+![](../.gitbook/assets/ap-input-importtax-02.png)
+
+Bút toán khi ghi sổ:
+
+| Loại thuế | Nợ | Có |
+|---|---|---|
+| Thuế nhập khẩu | Tài khoản của dòng hàng (152, 156, 211…) | 3333 |
+| Thuế chống bán phá giá | Tài khoản của dòng hàng | 3339 hoặc 3333 |
+| Thuế tiêu thụ đặc biệt | Tài khoản của dòng hàng | 3332 |
+| Thuế bảo vệ môi trường | Tài khoản của dòng hàng | 33381 |
+| Thuế GTGT hàng nhập khẩu | 1331 | 33312 |
+
+- **Cách phần mềm tính:**
+  - Trị giá tính thuế = thành tiền nguyên tệ × tỷ giá tính thuế (sửa được khi phải cộng cước, bảo hiểm).
+  - Thuế nhập khẩu, chống bán phá giá = trị giá tính thuế × %.
+  - Thuế tiêu thụ đặc biệt = (trị giá tính thuế + thuế nhập khẩu + chống bán phá giá) × %.
+  - Thuế bảo vệ môi trường = mức thuế trên một đơn vị × số lượng.
+  - Thuế GTGT = (trị giá tính thuế + các thuế trên) × % của **Mã VAT**.
+
+- **Kết quả của ví dụ:**
+
+| Dòng | Trị giá tính thuế | Thuế NK | Thuế TTĐB | Thuế GTGT |
+|---|---|---|---|---|
+| 1 | 92.122.500 | 4.606.125 | 0 | 9.672.863 |
+| 2 | 46.710.000 | 2.400.000 (gõ tay, nền vàng) | 4.911.000 | 5.402.100 |
+| 3 | 311.400.000 | 0 | 0 | 31.140.000 |
+| **Cộng** | **450.232.500** | **7.006.125** | **4.911.000** | **46.214.963** |
+
+  Khi ghi sổ, ngoài bút toán hóa đơn (Nợ 1521: 138.565.000, Nợ 2112: 310.800.000 / Có 331: 449.365.000), phần mềm ghi thêm:
+  - Nợ 1521 / Có 3333: 7.006.125
+  - Nợ 1521 / Có 3332: 4.911.000
+  - Nợ 1331 / Có 33312: 46.214.963
+
+- **Nhập từ Excel:** file mẫu hóa đơn nhà cung cấp (tích ô **Nhập liệu** ở cuối phiếu, hoặc dùng màn nhập liệu từ Excel của phân hệ Phải trả) có thêm 19 cột thuế ở cuối, nền xanh, không bắt buộc. File mẫu cũ không có các cột này vẫn nhập bình thường.
+
+| Cột | Nội dung |
+|---|---|
+| Customs Rate / Customs Value | Tỷ giá tính thuế / trị giá tính thuế. Để trống thì lấy tỷ giá phiếu và thành tiền × tỷ giá |
+| Import Tax Rate / Amount | % và tiền thuế nhập khẩu |
+| Anti-dumping Tax Rate / Amount | % và tiền thuế chống bán phá giá |
+| Excise Tax Rate / Amount | % và tiền thuế tiêu thụ đặc biệt |
+| Env Tax Per Unit / Amount | Mức thuế bảo vệ môi trường trên một đơn vị và tiền thuế |
+| Import VAT ID / Rate / Amount | Mã thuế GTGT hàng nhập khẩu (phải có trong danh mục thuế), %, tiền thuế |
+| Import Tax / Anti-dumping Tax / Excise Tax / Env Tax / Import VAT Account, VAT Deduction Account | Tài khoản thuế. Để trống thì lấy tài khoản mặc định (3333, 3339, 3332, 33381, 33312, 1331); phải là tài khoản chi tiết |
+
+  - Ô tiền thuế có số thì giữ đúng số trong file (mở phiếu thấy nền vàng như gõ tay); ô trống thì tính theo %.
+  - Sau khi nhập, phiếu tự chuyển sang tab **Thuế nhập khẩu** để kiểm tra.
+  - File có chữ trong ô số, mã VAT không có trong danh mục, tài khoản không chi tiết… thì phần mềm báo lỗi từng dòng và không tạo phiếu.
+
+- **Lưu ý khi thao tác:**
+  - Một dòng không được vừa chọn Thuế suất ở tab Chi tiết vừa có thuế GTGT ở tab Thuế nhập khẩu — phần mềm báo thuế GTGT bị nhập hai lần và không cho lưu. Xóa Thuế suất ở tab Chi tiết rồi lưu lại.
+
+![](../.gitbook/assets/ap-input-importtax-04.png)
+
+  - Thuế GTGT hàng nhập khẩu lên **Bảng kê thuế GTGT mua vào** sau khi chứng từ đã ghi sổ: mỗi dòng hàng một dòng, số hóa đơn là số tờ khai.
+  - Bỏ ghi sổ chứng từ thì các bút toán thuế nhập khẩu được xóa theo.
+  - Hàng nhập kho qua **Phiếu nhập kho nguyên vật liệu** thì nhập thuế ở tab **Thuế nhập khẩu** của phiếu nhập kho (thuế được cộng vào giá nhập kho), không nhập lại ở hóa đơn.
+
+---
+
 ### Thanh toán nhà cung cấp
 
 **Nghiệp vụ áp dụng:** Khi cần ghi nhận việc thanh toán công nợ cho nhà cung cấp — phân bổ số tiền thanh toán vào từng hóa đơn AP còn nợ, giảm trừ số dư phải trả.

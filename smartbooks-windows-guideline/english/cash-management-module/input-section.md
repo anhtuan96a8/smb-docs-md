@@ -50,6 +50,21 @@ To enter a payment voucher, the user proceeds as follows:
   - For payable/receivable accounts, enter the corresponding customer/vendor code; for management accounts, enter the complete cost center/project/profit code as required by the system.
   - Released vouchers are posted vouchers; to modify, unpost or create an adjustment voucher following the control process.
 
+- **Warning for cash purchases from 5 million:**
+
+  Purchases of goods and services from **5,000,000 VND** (including VAT) paid in cash are not eligible for input VAT deduction. When a cash payment voucher is saved, the software adds up the amounts of the **same vendor on the same purchase date** (including other cash payment vouchers already saved); if the total is 5,000,000 VND or more, it asks before saving.
+
+  > **Example:** On 08/12/2026, payment voucher PC26/120004 paid 2,500,000 VND to CÔNG TY TNHH THƯƠNG MẠI MẪU (Dr 331). On the same day, another payment of 3,000,000 VND is made to the same vendor. The day's total is 5,500,000 VND, so when you press **Save** the software shows a warning listing the vendor, purchase date, total amount and the vouchers included.
+
+![](../.gitbook/assets/ca-input-cash5m-02.png)
+
+![](../.gitbook/assets/ca-input-cash5m-01.png)
+
+  - Choose **Yes**: the voucher is saved.
+  - Choose **No**: return to the voucher to edit; nothing is saved. Consider paying by bank transfer instead.
+  - Only lines paying payables (331), input VAT lines (133) or lines with a tax amount are counted. Enter the vendor code and invoice date on the line so the software adds up correctly: a line with an invoice date is counted by invoice date, otherwise by payment date; a line without a vendor code is counted by **Receiver**.
+  - This is only a warning, not a block. Saved vouchers over 5 million are still listed in **Other Functions > Period-end Check**, check **Cash payments from 5 million**, so you can review them before filing the tax return.
+
 > **System Validations on Save:**
 > - Voucher number is required, the last 4 characters must be numeric and must not duplicate within the same period.
 > - Voucher date must fall within the correct accounting period and the period must not be closed.
@@ -123,3 +138,58 @@ To enter a receipt voucher, the user proceeds as follows:
 > - If the account requires an entity code or allocation code, the system will require entry before saving.
 
 > **Note:** After saving, the receipt voucher is in Hold status. Switch to Released to post to the General Ledger (GL).
+
+---
+
+### Importing Receipt / Payment Detail Lines from Excel
+
+**Applicable operation:** Quickly fill the detail lines of a receipt or payment voucher (cash and bank) from an Excel file instead of typing each line on the grid.
+
+To import, the user proceeds as follows:
+
+1. Select the **Currency** in the voucher header before importing.
+2. Tick **Import**, click **Template File** to get the latest template, and fill in the detail lines.
+3. Select the completed Excel file and click **Import**. The lines in the file replace all lines currently on the grid.
+4. Check the grid and the total, then click **Save**.
+
+- **New columns in the template:**
+
+| Excel column | Meaning | Note |
+|---|---|---|
+| UOM | Unit of measure | |
+| Quantity | Quantity | |
+| Cury Unit Price | Unit price in original currency | If blank: Cury Amount divided by Quantity |
+| Unit Price | Converted unit price | If blank: original-currency unit price × Cury Rate |
+| Cost Center | Cost center code | |
+| Job Center | Job code | |
+| Profit Center | Profit center code | |
+
+- **Operational Notes:**
+  - The **Currency** comes from the voucher header, not from the Excel file. The exchange rate comes from the **Cury Rate** column in the file.
+  - If **Description VN / EN / KR** is blank, the **Payment / Receipt Reason VN / EN / KR** of the voucher is used.
+  - If **Amount** is blank, it is Cury Amount × Cury Rate.
+  - If the tax amount columns are blank, the software calculates tax from the rate of the **Tax ID**.
+
+---
+
+### Checks When Importing Multiple Vouchers from Excel
+
+**Applicable operation:** When importing receipt and payment vouchers in bulk on the **Excel Import** screen (module **CAR - Cash Receipt** / **CAP - Cash Payment**). The system checks every voucher number in the file before writing any line. For the import steps, see **Import Data from Excel** in System Settings.
+
+- **Blocking errors (red):**
+  - Posted voucher: a voucher number in the file matches a voucher that is already **Released**. Unpost that voucher before importing again.
+  - Account, cash account, customer / vendor code, employee code or tax ID not found in the list; account is not a detail account; cash account is not 111 or 112. Correct the Excel file or the grid.
+
+- **Warnings (yellow):**
+  - The voucher is in **Hold** status: it can still be imported, and its existing data will be overwritten.
+  - The month/year in the voucher number does not match the **Voucher Date**: check the number and date in the file.
+
+- **Check order:**
+  1. The system checks all voucher numbers in the file at once before importing.
+  2. If any red line remains, no line is imported. If a voucher already has GL entries, clicking **Import Data** shows an error and stops; handle those entries first.
+  3. If there are only yellow warnings, the import can continue.
+
+- **Operational Notes:**
+  - Read the **Error/Warning information** column for the reason on each line.
+  - You can edit data directly on the grid (date, amount, account…) instead of correcting the Excel file and reading it again. After an edit, the system checks again and updates the colors and the warning column. The **Error/Warning information** column itself cannot be edited.
+  - Imported vouchers are in **Hold** status and must be posted separately on the voucher screen or with **Release Multiple Vouchers**.

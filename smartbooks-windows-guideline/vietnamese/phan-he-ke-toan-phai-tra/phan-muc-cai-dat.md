@@ -26,3 +26,12 @@
   - Lưu / Sao chép / Thêm mới / Xóa / Đóng: Các thao tác tiêu chuẩn.
 
 > **Lưu ý:** Danh mục NCC/KH dùng chung cho cả phân hệ Phải trả (AP) và Phải thu (AR). Khi tích chọn đồng thời "Là NCC" và "Là KH", đối tượng sẽ xuất hiện ở cả hai phân hệ.
+
+- **Tra MST (lấy tên, địa chỉ theo mã số thuế):**
+  1. Nhấn **Thêm mới**, nhập mã nhà cung cấp.
+  2. Nhập **Mã số thuế** (10 số, 10 số-3 số với chi nhánh, hoặc 12 số với cá nhân), nhấn **Tra MST** cạnh ô này.
+  3. Phần mềm điền tên và địa chỉ đăng ký với cơ quan thuế. Kiểm tra lại rồi nhấn **Lưu** (Tra MST không tự lưu).
+  - Nhà cung cấp không còn hoạt động thì phần mềm báo trạng thái: nên kiểm tra trước khi nhận hóa đơn, vì hóa đơn của doanh nghiệp đã ngừng hoạt động có thể không được khấu trừ thuế.
+  - Máy cần có internet. Các thông báo và cách xử lý xem ở [Danh mục khách hàng](../phan-he-ke-toan-phai-thu/phan-muc-cai-dat.md).
+
+![](../.gitbook/assets/ar-setup-taxlookup-01.png)

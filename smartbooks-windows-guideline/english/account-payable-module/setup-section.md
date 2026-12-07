@@ -26,3 +26,12 @@ To register vendor / customer information, the user proceeds as follows:
   - Save / Copy / Add New / Delete / Close: Standard operations.
 
 > **Note:** The Vendor/Customer master data is shared between the Account Payable (AP) and Account Receivable (AR) modules. When both "Is Vendor" and "Is Customer" are checked, the entity will appear in both modules.
+
+- **Look up (get name and address by tax code):**
+  1. Press **New** and enter the vendor code.
+  2. Enter the **Registration No.** (10 digits, 10 digits-3 digits for a branch, or 12 digits for an individual), then press **Look up** next to this box.
+  3. The software fills in the name and address registered with the tax authority. Check them, then press **Save** (Look up does not save by itself).
+  - If the vendor is no longer active, the software shows its status. Check before accepting invoices, because invoices from a business that has stopped operating may not qualify for VAT deduction.
+  - The computer needs an internet connection. For the messages and what to do, see [Customer Maintenance](../account-receivable-module/set-up-section.md).
+
+![](../.gitbook/assets/ar-setup-taxlookup-01.png)

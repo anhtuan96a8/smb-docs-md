@@ -50,6 +50,21 @@
   - Với tài khoản công nợ, cần nhập mã khách hàng/nhà cung cấp tương ứng; với tài khoản quản trị, nhập đủ mã chi phí/vụ việc/lợi nhuận nếu hệ thống yêu cầu.
   - Chứng từ ở trạng thái Đã ghi sổ muốn sửa cần bỏ ghi sổ hoặc lập chứng từ điều chỉnh theo quy trình kiểm soát.
 
+- **Cảnh báo mua hàng từ 5 triệu trả tiền mặt:**
+
+  Hàng hóa, dịch vụ mua vào từ **5.000.000đ** (gồm thuế GTGT) mà trả bằng tiền mặt thì không được khấu trừ thuế GTGT. Khi lưu phiếu chi tiền mặt, phần mềm cộng các khoản của **cùng nhà cung cấp, cùng ngày mua** (gồm cả những phiếu chi tiền mặt khác đã lưu); nếu từ 5.000.000đ trở lên sẽ hỏi trước khi lưu.
+
+  > **Ví dụ:** Ngày 08/12/2026 đã lập phiếu chi PC26/120004 trả 2.500.000đ cho Công ty TNHH Thương mại Mẫu (Nợ 331). Cùng ngày lập tiếp phiếu chi 3.000.000đ cho chính nhà cung cấp này. Tổng trong ngày là 5.500.000đ nên khi nhấn **Lưu**, phần mềm hiện cảnh báo, liệt kê nhà cung cấp, ngày mua, tổng tiền và các phiếu đã cộng.
+
+![](../.gitbook/assets/ca-input-cash5m-02.png)
+
+![](../.gitbook/assets/ca-input-cash5m-01.png)
+
+  - Chọn **Có**: vẫn lưu phiếu.
+  - Chọn **Không**: quay lại phiếu để sửa, chưa lưu gì. Nên chuyển sang thanh toán qua ngân hàng.
+  - Chỉ xét dòng trả công nợ (331), thuế đầu vào (133) hoặc dòng có tiền thuế. Nên chọn mã nhà cung cấp và ngày hóa đơn trên dòng để phần mềm cộng đúng: dòng có ngày hóa đơn thì cộng theo ngày hóa đơn, không có thì theo ngày phiếu chi; dòng không chọn mã nhà cung cấp thì cộng theo **Người nhận tiền**.
+  - Chỉ cảnh báo, không chặn. Các phiếu đã lưu dù vượt 5 triệu vẫn được liệt kê ở **Tiện ích > Kiểm tra cuối kỳ**, mục **Chi tiền mặt từ 5 triệu**, để rà lại trước khi kê khai thuế.
+
 > **Hệ thống tự kiểm tra khi Lưu:**
 > - Số chứng từ bắt buộc nhập, 4 ký tự cuối phải là số và không được trùng trong cùng kỳ.
 > - Ngày chứng từ phải thuộc đúng tháng kế toán và kỳ kế toán chưa đóng.
@@ -123,3 +138,58 @@
 > - Nếu tài khoản yêu cầu mã đối tượng hoặc mã phân bổ, hệ thống sẽ yêu cầu nhập trước khi lưu.
 
 > **Lưu ý:** Sau khi Lưu, phiếu thu ở trạng thái Chưa ghi sổ. Chuyển sang Ghi sổ để phản ánh sang Sổ Cái GL.
+
+---
+
+### Nhập chi tiết phiếu thu / phiếu chi từ Excel
+
+**Nghiệp vụ áp dụng:** Nhập nhanh các dòng chi tiết của phiếu thu, phiếu chi (tiền mặt và ngân hàng) từ file Excel thay vì gõ từng dòng trên lưới.
+
+Để nhập, người dùng thực hiện như sau:
+
+1. Chọn **Loại tiền** ở phần thông tin chung của phiếu trước khi nhập.
+2. Tích ô **Nhập liệu**, nhấn **Tệp mẫu** để lấy file mẫu mới nhất và điền các dòng chi tiết.
+3. Chọn file Excel đã điền, nhấn **Nhập liệu**. Các dòng trong file thay toàn bộ dòng đang có trên lưới.
+4. Kiểm tra lại lưới, tổng tiền rồi nhấn **Lưu**.
+
+- **Các cột mới trong file mẫu:**
+
+| Cột Excel | Ý nghĩa | Ghi chú |
+|---|---|---|
+| UOM | Đơn vị tính | |
+| Quantity | Số lượng | |
+| Cury Unit Price | Đơn giá nguyên tệ | Để trống thì lấy Cury Amount chia Quantity |
+| Unit Price | Đơn giá quy đổi | Để trống thì lấy đơn giá nguyên tệ nhân Cury Rate |
+| Cost Center | Mã chi phí | |
+| Job Center | Mã vụ việc | |
+| Profit Center | Mã lợi nhuận | |
+
+- **Lưu ý khi thao tác:**
+  - **Loại tiền** lấy theo phần thông tin chung trên phiếu, không đọc từ file Excel. Tỷ giá lấy theo cột **Cury Rate** trong file.
+  - Cột **Description VN / EN / KR** để trống thì lấy theo **Lý do chi / Lý do thu VN / EN / KR** trên phiếu.
+  - Cột **Amount** để trống thì lấy Cury Amount nhân Cury Rate.
+  - Cột tiền thuế để trống thì phần mềm tự tính theo thuế suất của mã thuế (**Tax ID**).
+
+---
+
+### Kiểm tra dữ liệu khi nhập nhiều chứng từ từ Excel
+
+**Nghiệp vụ áp dụng:** Khi nhập hàng loạt phiếu thu, phiếu chi từ file Excel qua menu **Nhập liệu → Nhập liệu từ Excel** (phân hệ **Thu tiền** / **Chi tiền**). Hệ thống kiểm tra toàn bộ số chứng từ trong file trước khi ghi bất kỳ dòng nào. Các bước nhập xem mục **Nhập liệu từ Excel** trong phần Cài đặt hệ thống.
+
+- **Lỗi chặn (nền đỏ):**
+  - Chứng từ đã ghi sổ: số chứng từ trong file trùng chứng từ đang **Đã ghi sổ**. Bỏ ghi sổ chứng từ đó trước khi nhập lại.
+  - Tài khoản, tài khoản tiền, mã khách hàng / nhà cung cấp, mã nhân viên, mã thuế không có trong danh mục; tài khoản không phải tài khoản chi tiết; tài khoản tiền không phải 111 hoặc 112. Sửa trong file Excel hoặc sửa trên lưới.
+
+- **Cảnh báo (nền vàng):**
+  - Chứng từ đang **Chưa ghi sổ**: vẫn được nhập, dữ liệu cũ của chứng từ này bị ghi đè.
+  - Tháng/năm trong số chứng từ không khớp **Ngày chứng từ**: kiểm tra lại số và ngày trong file.
+
+- **Thứ tự kiểm tra:**
+  1. Hệ thống kiểm tra tất cả số chứng từ trong file một lần trước khi nhập.
+  2. Còn dòng đỏ thì không nhập dòng nào. Nếu chứng từ đã có bút toán trên Sổ Cái, khi nhấn **Nhập liệu** hệ thống báo lỗi và dừng; cần xử lý bút toán đó trước.
+  3. Chỉ có cảnh báo vàng thì vẫn được nhập tiếp.
+
+- **Lưu ý khi thao tác:**
+  - Đọc cột **Thông tin lỗi/cảnh báo** để biết lý do cụ thể của từng dòng.
+  - Có thể sửa trực tiếp trên lưới (ngày, số tiền, tài khoản…) thay vì sửa file Excel rồi đọc lại. Sau khi sửa, hệ thống tự kiểm tra lại và cập nhật màu, cột cảnh báo. Riêng cột **Thông tin lỗi/cảnh báo** không sửa được.
+  - Chứng từ nhập từ Excel ở trạng thái **Chưa ghi sổ**; cần ghi sổ riêng tại màn chứng từ hoặc **Ghi sổ nhiều chứng từ**.

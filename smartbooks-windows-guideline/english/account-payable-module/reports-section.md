@@ -84,6 +84,8 @@ To view the report, the user proceeds as follows:
 
 ![](../.gitbook/assets/ap-report-05.png)
 
+- **Import invoices:** import VAT (entered on the Import tax tab of a vendor invoice or a stock receipt) appears on the schedule after the voucher is posted; the amount before tax is the VAT taxable value and the invoice number is the customs declaration number.
+
 ---
 
 ### Vendor List

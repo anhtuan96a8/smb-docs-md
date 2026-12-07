@@ -10,6 +10,30 @@
 * _Other expenses:_ Key in other expenses related to purchasing items. User needs to take in the purchasing expenses which already recorded in the AP module.
 * _Expense allocation:_ Allocate purchasing expense into an item’s input unit price.
 
+**Import tax (Import tax tab):**
+
+![](../.gitbook/assets/in-input-importtax-01.png)
+
+1. On the detail grid, **leave the tax code blank** on lines with import VAT (including the 0% code). Enter the **customs declaration number** as the line's invoice no. and the **declaration date** as its invoice date.
+2. Open the **Import tax** tab (available even before the voucher is saved), enter the **Customs exchange rate**, **Import duty %**, **Special consumption %** and **VAT code**; tick **Anti-dumping** / **Env. tax** if these taxes apply.
+3. If a declared tax amount differs from the calculated amount, type over it (the cell turns yellow); click **Recalculate taxes** to discard typed amounts.
+4. Click **Save**, then post the voucher.
+
+* Import duty, anti-dumping duty, special consumption tax and environmental protection tax are **added to the receipt cost**; import VAT is posted Dr 1331 / Cr 33312 and appears on the input VAT schedule after posting.
+* Do not use it together with the old method (the **Import tax** box, or a line with the import tax code) — the voucher cannot be saved. If the **Allocation of Expenses** tab already allocates the import tax of the same declaration, do not enter it again on this tab, so it is not counted twice.
+
+> **Example:** Raw material receipt voucher for customs declaration 107000000101, booking exchange rate 25,845, customs exchange rate 25,900.
+>
+> | Line | Goods | Amount (VND) | Taxable value | Import duty | Import VAT | Receipt cost |
+> |---|---|---|---|---|---|---|
+> | 1 | 500 m2 × 7.33 USD | 94,721,925 | 94,923,500 | 3% = 2,847,705 | 10% = 9,777,121 | 97,569,630 |
+> | 2 | 1,000 m2 × 3.80 USD | 98,211,000 | 98,420,000 | 5% = 4,921,000 | 8% = 8,267,280 | 103,132,000 |
+>
+> Receipt cost = amount + import duty (plus anti-dumping duty, special consumption tax and environmental protection tax, if any). Import VAT is not included in the receipt cost. On posting: Dr 1521 / Cr 3333: 7,768,705; Dr 1331 / Cr 33312: 18,044,401.
+
+* The receipt cost after taxes is shown on the **Receipt/Issue/Balance** report or the **Stock Card**, not on the voucher's detail grid.
+* Import from Excel: the receipt voucher template has 19 extra tax columns at the end (same as the vendor invoice, see **Import tax on vendor invoices** in the Account Payable module). On the Excel import screen, the tax columns are accepted only for raw material receipt vouchers.
+
 #### b) Stock in finished products
 
 ![](<../.gitbook/assets/in-put-04.png>)
@@ -67,3 +91,13 @@
 ![](<../.gitbook/assets/in-put-05.png>)
 
 * This form is used to input the closing balance of work-in-progress inventory and equivalent completion rate.
+
+#### k) Checks when importing vouchers from Excel
+
+* On the **Excel Import** screen (modules **INIn - Inventory Input**, **INOut - Inventory Output**, **INTransfer - Inventory Transfer**), the system checks every voucher number in the file once before importing any line.
+* _Blocking errors (red):_ the voucher is already posted (unpost it first), or it already has GL entries (remove them first). If any red line remains, nothing is imported.
+* When **Import Data** is clicked, a voucher that already has related AR data (sales issues, returns) or AP data (stock receipts) shows an error and the import stops; remove the related data first.
+* _Warnings (yellow):_ the voucher is in Hold status (its existing data will be overwritten), or the month/year in the voucher number does not match the voucher date. The import can continue.
+* Read the **Error/Warning information** column for the reason on each line.
+* You can edit data directly on the grid (date, quantity, amount, account…) instead of correcting the Excel file and reading it again; the system checks again and updates the colors and the warning column. The **Error/Warning information** column itself cannot be edited.
+* Imported vouchers are in Hold status and must be posted separately.

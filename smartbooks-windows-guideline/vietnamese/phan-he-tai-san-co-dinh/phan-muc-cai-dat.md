@@ -120,3 +120,76 @@
   - Khi phân bổ cho nhiều bộ phận, tổng tỷ lệ % tại TK chi phí 1 và 2 phải bằng 100%.
 
 > **Lưu ý:** Sau khi khai báo, chi phí phân bổ sẽ được đưa vào bảng tính phân bổ hàng tháng tại màn hình **Xử lý → Phân bổ chi phí trả trước**.
+
+---
+
+### Nguồn gốc thẻ TSCĐ / CCDC và Đưa vào sử dụng
+
+**Nghiệp vụ áp dụng:** Gắn thẻ tài sản cố định hoặc CCDC với chứng từ đã ghi sổ (hóa đơn mua, phiếu chi, phiếu kế toán…) để nguyên giá khớp sổ cái. Tài sản mua về còn nằm ở TK 241 được **Đưa vào sử dụng** ngay trên thẻ, phần mềm tự ghi bút toán kết chuyển. Áp dụng cho cả danh mục TSCĐ và danh mục chi phí phân bổ.
+
+> **Ví dụ:** Mua máy 150.000.000đ ghi Nợ 2411 / Có 331. Khi lắp đặt xong, chọn chứng từ này trên thẻ rồi Đưa vào sử dụng: phần mềm ghi Nợ 2112 / Có 2411: 150.000.000đ.
+
+Các bước thực hiện:
+
+1. Khai báo thẻ tài sản và nhấn **Lưu**.
+2. Mở tab **4. Nguồn gốc**, nhấn **Chọn chứng từ**.
+3. Tích chứng từ cần lấy. Chỉ lấy một phần thì sửa cột **Lấy cho thẻ**. Nhấn **Đồng ý**.
+
+![](../.gitbook/assets/fa-source-01.png)
+
+4. Nếu chứng từ còn ở TK 241, thẻ ở trạng thái **Chưa sử dụng** (chưa tính khấu hao, nguyên giá bằng 0).
+
+![](../.gitbook/assets/fa-source-02.png)
+
+5. Nhấn **Đưa vào sử dụng**, nhập **Ngày sử dụng**, **Ngày bắt đầu khấu hao** và diễn giải, nhấn **Đưa vào sử dụng**.
+
+![](../.gitbook/assets/fa-source-03.png)
+
+6. Phần mềm tạo phiếu kết chuyển (số GT…), thẻ chuyển sang đang sử dụng với nguyên giá bằng tổng nguồn.
+
+![](../.gitbook/assets/fa-source-04.png)
+
+- **Một chứng từ chia cho nhiều thẻ:** lưu các thẻ trước, chọn chứng từ rồi nhấn **Chia nhiều thẻ**; tích thẻ nhận, gõ số tiền hoặc nhấn **Chia đều**.
+
+![](../.gitbook/assets/fa-source-05.png)
+
+- **Đối chiếu nguồn:** nhấn **Đối chiếu nguồn** để xem mỗi chứng từ đã gắn bao nhiêu, còn lại bao nhiêu, gắn vào thẻ nào. Bấm đúp dòng để mở chứng từ.
+
+![](../.gitbook/assets/fa-source-06.png)
+
+- **Lưu ý khi thao tác:**
+  - Thẻ đã gắn chứng từ thì nguyên giá lấy theo nguồn, không gõ tay.
+  - Không gắn vượt số tiền trên chứng từ.
+  - Muốn làm lại thì nhấn **Huỷ sử dụng** (chỉ khi thẻ chưa tính khấu hao và kỳ chưa khóa). Thẻ đã đưa vào sử dụng không xóa được.
+  - Thẻ khai báo từ trước khi có tính năng này giữ cách nhập nguyên giá như cũ.
+
+- **Các trường hợp khác:**
+  - **Mua về dùng ngay (ghi thẳng Nợ 211x / 213x):** chọn chứng từ là xong, thẻ chuyển sang đang sử dụng với nguyên giá bằng tổng nguồn. Không cần **Đưa vào sử dụng**, không có phiếu GT.
+  - **Vừa có chi phí trên 241 vừa có chứng từ Nợ 211x:** **Đưa vào sử dụng** chỉ kết chuyển phần trên 241; nguyên giá thẻ vẫn bằng tổng tất cả nguồn.
+  - **CCDC:** chứng từ Nợ 153 (mua chưa dùng) hoặc Nợ 242. Nguồn trên 153 thì thẻ ở trạng thái Chưa sử dụng, **Đưa vào sử dụng** ghi Nợ 242 / Có 153 và bắt đầu phân bổ. Nguồn trên 242 thì thẻ dùng ngay. Phiếu nhập kho Nợ 153 không hiện trong danh sách; CCDC đi qua kho thì chọn phiếu xuất kho Nợ 242.
+  - **Chứng từ trước ngày bắt đầu dùng tính năng** không hiện trong danh sách chọn. Tài sản mua trước đó vẫn nhập nguyên giá trên thẻ như cũ.
+  - Danh sách chỉ hiện chứng từ của **chi nhánh đang đăng nhập**.
+  - **Hóa đơn mua hàng, phiếu chi không còn tự cập nhật nguyên giá thẻ** theo mã tài sản trên dòng chứng từ. Nguyên giá lấy từ tab **Nguồn gốc** (hoặc nhập tay với thẻ chưa gắn chứng từ).
+  - **Bỏ ghi sổ chứng từ nguồn** không tự gỡ chứng từ khỏi thẻ. Mở **Đối chiếu nguồn**, dòng có trạng thái **Không còn trên sổ cái** là chứng từ cần xử lý: ghi sổ lại, hoặc bỏ chứng từ khỏi thẻ rồi chọn chứng từ mới.
+  - Màn **Tiện ích → Kiểm tra cuối kỳ**, mục **Ghi tăng TSCĐ chưa có thẻ**, liệt kê chứng từ Nợ 211x / 213x chưa gắn đủ vào thẻ.
+
+- **Thông báo thường gặp:**
+
+| Thông báo | Nguyên nhân | Cách xử lý |
+|---|---|---|
+| Không tìm thấy thẻ … Hãy lưu thẻ trước. | Chọn chứng từ hoặc chia thẻ khi thẻ chưa lưu | Nhấn **Lưu** rồi làm lại |
+| Thẻ … có từ trước khi dùng nguồn gốc, không gắn chứng từ được. | Thẻ khai báo trước khi có tính năng | Nhập nguyên giá trên thẻ như cũ |
+| Thẻ … đã đưa vào sử dụng. Huỷ sử dụng trước khi sửa nguồn. | Thêm, bỏ hoặc sửa chứng từ của thẻ đang sử dụng | Nhấn **Huỷ sử dụng**, sửa nguồn, rồi **Đưa vào sử dụng** lại |
+| Thẻ … đã khấu hao / phân bổ, không sửa được. | Thẻ đã tính khấu hao / phân bổ, hoặc có số đã khấu hao / phân bổ đầu kỳ | Nguồn của thẻ bị khóa. Chênh lệch nguyên giá ghi bằng nghiệp vụ điều chỉnh riêng |
+| TK … không dùng làm nguồn cho loại thẻ này. | Chứng từ không ghi Nợ đúng tài khoản (TSCĐ: 241x, 211x, 213x; CCDC: 153x, 242x) | Chọn đúng chứng từ, hoặc sửa tài khoản trên chứng từ |
+| Vượt số tiền còn lại của chứng từ. Còn lại: … | Tổng số gán cho các thẻ lớn hơn số tiền chứng từ | Giảm cột **Lấy cho thẻ** / số chia, xem **Đối chiếu nguồn** để biết thẻ nào đang lấy |
+| Chứng từ … đã bị sửa giảm, tổng gán cho thẻ vượt số trên sổ cái. | Chứng từ nguồn bị sửa giảm số tiền sau khi đã gắn vào thẻ | Sửa lại số **Lấy cho thẻ** cho bằng số mới rồi **Đưa vào sử dụng** |
+| Chứng từ không còn trên sổ cái (đã bỏ ghi sổ hoặc xoá). | Chứng từ nguồn đã bị bỏ ghi sổ hoặc xóa | Ghi sổ lại chứng từ, hoặc bỏ chứng từ khỏi thẻ |
+| Kỳ … đã khoá sổ. | Ngày sử dụng hoặc phiếu GT cần huỷ nằm trong kỳ đã khóa | Chọn ngày ở kỳ chưa khóa, hoặc mở khóa kỳ |
+| Chưa nhập ngày sử dụng. | Để trống **Ngày sử dụng** | Nhập ngày sử dụng |
+| Thẻ … chưa có TK nguyên giá. | Thẻ chưa khai báo tài khoản nguyên giá | Khai báo tài khoản trên thẻ, **Lưu** |
+| Thẻ … chưa có số tháng khấu hao / phân bổ. | Thẻ chưa có số tháng sử dụng | Nhập số tháng trên thẻ, **Lưu** |
+| Thẻ … không có chi phí chờ kết chuyển. | Nhấn **Đưa vào sử dụng** khi thẻ không còn nguồn trên 241 (CCDC: 153) | Không cần đưa vào sử dụng nếu nguồn đã ở 211x / 213x (CCDC: 242) |
+| Thẻ … chưa đưa vào sử dụng. | Nhấn **Huỷ sử dụng** khi thẻ chưa có phiếu GT | Không cần thao tác |
+| Thẻ đã đưa vào sử dụng. Huỷ sử dụng trước khi xoá. | Xóa thẻ đang sử dụng | Nhấn **Huỷ sử dụng** rồi xóa |
+| Tab Nguồn gốc chỉ hiện dòng báo chưa cài đặt | Dữ liệu chưa được cập nhật cho tính năng | Liên hệ bộ phận hỗ trợ |

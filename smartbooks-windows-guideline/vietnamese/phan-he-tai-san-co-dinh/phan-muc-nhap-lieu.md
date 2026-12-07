@@ -122,6 +122,26 @@
   - Xem mẫu in / Xuất Excel: Xem trước hoặc xuất dữ liệu ra file Excel.
   - Thêm mới / Lưu / Xóa / Đóng: Các thao tác tiêu chuẩn.
 
+- **Để trống TK DT-CP:**
+  - Với CCDC / chi phí phân bổ có thể để trống khi không cần ghi giá trị còn lại (ví dụ khoản còn lại đã thu hồi bằng phiếu thu, phiếu chi). Phần mềm hỏi xác nhận và không ghi bút toán giá trị còn lại.
+  - Với tài sản cố định còn giá trị còn lại thì bắt buộc nhập.
+
+![](../.gitbook/assets/fa-disposal-02.png)
+
+  > **Ví dụ:** Thanh lý hợp đồng thuê, khoản trả trước còn lại 2.722.193đ đã được bên cho thuê hoàn lại và đã hạch toán ở phiếu thu Nợ 112 / Có 242. Khi lập phiếu thanh lý, ô **Thanh lý** chọn loại chi phí phân bổ (**Allocation Expense**), để trống **TK DT-CP**.
+
+![](../.gitbook/assets/fa-disposal-03.png)
+
+  - Nhấn **Lưu**, phần mềm hỏi: TK DT-CP đang để trống, khi ghi sổ sẽ không hạch toán giá trị còn lại. Chọn **Có** để lưu; chọn **Không** để quay lại nhập tài khoản.
+
+![](../.gitbook/assets/fa-disposal-04.png)
+
+  - Nếu nhập TK DT-CP (ví dụ 811) trong trường hợp này, phần mềm ghi thêm Nợ 811 / Có 242 nên TK 242 bị giảm hai lần.
+  - Thẻ đã phân bổ hết (giá trị còn lại bằng 0) thì không có câu hỏi này.
+  - Tài sản cố định (ô **Thanh lý** chọn loại tài sản) còn giá trị còn lại mà để trống TK DT-CP thì phần mềm báo phải nhập tài khoản và không lưu.
+
+- **Bỏ ghi sổ phiếu thanh lý:** tài sản trở lại trạng thái trước thanh lý, được tính khấu hao / phân bổ và lên báo cáo như bình thường.
+
 - **Lưu ý khi thao tác:**
   - Tài sản đã thanh lý sẽ bị loại khỏi bảng tính khấu hao kể từ tháng kế toán của phiếu thanh lý.
   - Chênh lệch giữa thu nhập thanh lý và giá trị còn lại được ghi nhận vào TK 711 (lãi) hoặc TK 811 (lỗ).

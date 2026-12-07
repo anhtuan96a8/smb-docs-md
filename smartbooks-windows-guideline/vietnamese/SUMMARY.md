@@ -97,6 +97,7 @@
 * [12.6 Khai báo khoản mục phí , Nhóm và Lợi nhuận](phan-he-tien-ich/12.6-khai-bao-khoan-muc-phi-nhom-va-loi-nhuan.md)
 * [12.7	 Thiết lập khoản mục phí , nhóm và lợi nhuận](phan-he-tien-ich/12.7-thiet-lap-khoan-muc-phi-nhom-va-loi-nhuan.md)
 * [12.8	 Báo cáo chi phi lợi nhuận theo nhóm](phan-he-tien-ich/12.8-bao-cao-chi-phi-loi-nhuan-theo-nhom.md)
+* [12.9 Kiểm tra cuối kỳ](phan-he-tien-ich/12.9-kiem-tra-cuoi-ky.md)
 
 ## 13. HỆ THỐNG PHÊ DUYỆT <a href="#phan-he-tien-ich" id="phan-he-tien-ich"></a>
 

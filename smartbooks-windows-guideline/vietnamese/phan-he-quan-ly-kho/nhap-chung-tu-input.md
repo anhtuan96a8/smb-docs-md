@@ -18,6 +18,12 @@
   2. Nếu có lỗi chặn, hệ thống dừng và hiển thị thông báo — không nhập dòng nào.
   3. Nếu chỉ có cảnh báo, hệ thống hiển thị cảnh báo trên lưới và cho phép tiếp tục nhập dữ liệu.
 
+- **Lưu ý khi thao tác:**
+  - Phiếu nhập kho đã phát sinh dữ liệu **phải trả** liên quan: khi nhấn **Nhập liệu** hệ thống báo lỗi và dừng. Cần xóa dữ liệu AP liên quan trước khi nhập lại.
+  - Đọc cột **Thông tin lỗi/cảnh báo** để biết lý do cụ thể của từng dòng.
+  - Có thể sửa trực tiếp trên lưới (ngày, số lượng, số tiền, tài khoản…) thay vì sửa file Excel rồi đọc lại. Sau khi sửa, hệ thống tự kiểm tra lại và cập nhật màu, cột cảnh báo. Riêng cột **Thông tin lỗi/cảnh báo** không sửa được.
+  - Phiếu nhập từ Excel ở trạng thái **Chưa ghi sổ**; cần ghi sổ riêng.
+
 ---
 
 ### Nhập kho nguyên vật liệu
@@ -61,6 +67,30 @@
   - Phiếu Chưa ghi sổ (Hold), nhấn **Lưu**: nếu tab Phân bổ chi phí đã có dữ liệu, hệ thống tự động **Tính** lại và lưu phần phân bổ theo số liệu mới nhất — không cần vào lại tab để tính thủ công.
   - Lưu tại tab Mã chi phí khác khi tổng tiền đã thay đổi: hệ thống cảnh báo *"Số tiền phân bổ cũ và hiện tại khác nhau. Cũ … / Hiện tại …"* và hỏi có tiếp tục không. Chọn **Có** để lưu và chuyển sang tab Phân bổ chi phí (nhấn **Tính** để phân bổ lại); chọn **Không** để hủy lưu.
   - Lưu tại tab Phân bổ chi phí khi tổng tiền không khớp tab Mã chi phí khác: hệ thống **chặn lưu** và yêu cầu nhấn **Tính** để phân bổ lại trước khi lưu.
+
+- **Thuế nhập khẩu (tab Thuế nhập khẩu):**
+
+![](../.gitbook/assets/in-input-importtax-01.png)
+
+  1. Ở lưới chi tiết, dòng có thuế GTGT hàng nhập khẩu **để trống mã thuế** (kể cả mã 0%). Số hóa đơn của dòng ghi **số tờ khai**, ngày hóa đơn ghi **ngày tờ khai**.
+  2. Mở tab **Thuế nhập khẩu** (mở được ngay cả khi phiếu chưa lưu), nhập **Tỷ giá tính thuế** hải quan, **% NK**, **% TTĐB**, **Mã VAT**; tích **CBPG** / **BVMT** nếu có hai loại thuế này.
+  3. Số thuế theo tờ khai khác số phần mềm tính thì gõ đè (ô chuyển nền vàng); nhấn **Tính lại thuế** để bỏ số gõ tay.
+  4. Nhấn **Lưu**, sau đó **Ghi sổ**.
+
+  - Thuế nhập khẩu, chống bán phá giá, tiêu thụ đặc biệt và bảo vệ môi trường được **cộng vào giá nhập kho**; thuế GTGT hàng nhập khẩu hạch toán Nợ 1331 / Có 33312 và lên bảng kê mua vào sau khi ghi sổ.
+  - Không dùng cùng lúc với cách cũ (ô **Thuế nhập khẩu** hoặc dòng chọn mã thuế nhập khẩu) — phần mềm không cho lưu. Nếu tab **Phân bổ chi phí** đã phân bổ thuế nhập khẩu của chính tờ khai đó thì không nhập thêm ở tab này để tránh tính hai lần.
+
+  > **Ví dụ:** Phiếu nhập kho NVL theo tờ khai 107000000101, tỷ giá ghi sổ 25.845, tỷ giá tính thuế 25.900.
+  >
+  > | Dòng | Hàng | Thành tiền (VND) | Trị giá tính thuế | Thuế NK | Thuế GTGT | Giá nhập kho |
+  > |---|---|---|---|---|---|---|
+  > | 1 | 500 m2 × 7,33 USD | 94.721.925 | 94.923.500 | 3% = 2.847.705 | 10% = 9.777.121 | 97.569.630 |
+  > | 2 | 1.000 m2 × 3,80 USD | 98.211.000 | 98.420.000 | 5% = 4.921.000 | 8% = 8.267.280 | 103.132.000 |
+  >
+  > Giá nhập kho = thành tiền + thuế NK (cộng cả chống bán phá giá, tiêu thụ đặc biệt, bảo vệ môi trường nếu có). Thuế GTGT không vào giá nhập kho. Khi ghi sổ: Nợ 1521 / Có 3333: 7.768.705; Nợ 1331 / Có 33312: 18.044.401.
+
+  - Giá nhập kho sau thuế xem ở báo cáo **Nhập xuất tồn** hoặc **Thẻ kho**, không hiện trên lưới chi tiết của phiếu.
+  - Nhập từ Excel: file mẫu phiếu nhập kho có thêm 19 cột thuế ở cuối (giống hóa đơn nhà cung cấp, xem mục **Thuế nhập khẩu trên hóa đơn nhà cung cấp** ở phân hệ Phải trả). Nhập bằng màn nhập liệu từ Excel chỉ nhận cột thuế cho phiếu nhập kho nguyên vật liệu.
 
 - **Lưu ý khi thao tác:**
   - Chi phí mua hàng (vận chuyển, bốc xếp) có thể phân bổ vào giá trị nhập kho tại tab "Phân bổ chi phí".
