@@ -38,35 +38,60 @@
 
 ---
 
-### Đánh giá lại TSCĐ
+### Điều chỉnh nguyên giá TSCĐ
 
-**Nghiệp vụ áp dụng:** Khi cần điều chỉnh nguyên giá hoặc giá trị còn lại của tài sản cố định / CCDC theo quyết định đánh giá lại (do thay đổi giá thị trường, nâng cấp, hoặc theo yêu cầu của cơ quan nhà nước).
+*(Trước đây là màn "Đánh giá lại tài sản".)*
 
-> **Ví dụ:** Đánh giá lại máy móc do nâng cấp — tăng nguyên giá thêm 10.000.000đ, Nợ TK 211 / Có TK 412 (Chênh lệch đánh giá lại tài sản).
+**Nghiệp vụ áp dụng:** Tăng hoặc giảm nguyên giá TSCĐ đang dùng khi nâng cấp, sửa chữa lớn, đánh giá lại theo quyết định của cấp có thẩm quyền, hoặc góp vốn / chia tách. Phần mềm tự ghi bút toán và tính lại khấu hao các tháng sau.
 
-Để lập phiếu đánh giá lại TSCĐ, người dùng thực hiện như sau:
+> **Ví dụ:** Nâng cấp máy nén khí, chi phí tập hợp trên TK 2412 là 30.000.000đ. Lập phiếu lý do **Nâng cấp, sửa chữa lớn**, tiền điều chỉnh 30.000.000đ, chọn chứng từ nguồn là phiếu mua dịch vụ nâng cấp. Ghi sổ: Nợ 2112 / Có 2412 30.000.000đ; nguyên giá và giá trị còn lại của máy tăng 30.000.000đ, khấu hao các tháng sau tính trên giá trị còn lại mới.
 
-1. Nhấn **Thêm mới** để tạo phiếu đánh giá lại.
-2. Chọn **Loại đối tượng**: TSCĐ hoặc CCDC/chi phí trả trước.
-3. Chọn mã tài sản cần đánh giá lại từ danh mục.
-4. Nhập giá trị điều chỉnh (tăng/giảm nguyên giá hoặc giá trị còn lại).
-5. Nhấn **Lưu** — chứng từ ở trạng thái **Chưa ghi sổ**.
-6. Chuyển **Ghi sổ** để cập nhật giá trị TSCĐ và ghi bút toán chênh lệch.
+Để lập phiếu điều chỉnh nguyên giá, người dùng thực hiện như sau:
 
-- **Thông tin chung:**
-  - Loại đối tượng: Chọn **TSCĐ** hoặc **CCDC/chi phí trả trước** tùy theo đối tượng cần đánh giá lại.
+1. Nhấn **Thêm mới**, nhập **Ngày chứng từ**, **Số chứng từ**, **Diễn giải**.
+2. Chọn **Lý do**:
+
+| Lý do | TK đối ứng mặc định | Bút toán khi tăng (giảm thì ngược lại) |
+|-------|---------------------|----------------------------------------|
+| Nâng cấp, sửa chữa lớn | 2412 | Nợ TK nguyên giá / Có 2412 |
+| Đánh giá lại | 412 | Nợ TK nguyên giá / Có 412 |
+| Góp vốn, chia tách | 711 khi tăng, 811 khi giảm | Nợ TK nguyên giá / Có 711 (giảm: Nợ 811 / Có TK nguyên giá) |
+
+3. Tại lưới chi tiết, chọn **Mã tài sản**. Phần mềm hiện nguyên giá, hao mòn lũy kế, giá trị còn lại, số tháng còn lại **tại ngày phiếu**.
+4. Nhập **Tiền điều chỉnh**: số dương là tăng, số âm là giảm. Nếu muốn kéo dài hoặc rút ngắn thời gian khấu hao, nhập thêm **Tháng điều chỉnh** (ví dụ 12 là thêm 12 tháng, -6 là bớt 6 tháng).
+5. Xem cột **Nguyên giá mới**, **GTCL mới**, **Tháng còn lại mới** để kiểm tra trước khi lưu.
+6. Chọn **Cách xử lý** Ghi sổ và nhấn **Lưu** (hoặc Ctrl+S).
+
+- **TK đối ứng:** phần mềm tự điền theo lý do và theo dấu của tiền điều chỉnh. Có thể chọn TK khác; TK tự chọn được giữ nguyên khi đổi lý do.
+
+- **Chứng từ nguồn (chỉ dùng với lý do Nâng cấp, sửa chữa lớn):**
+  - Bấm nút **[...]** ở ô **Chứng từ nguồn** để chọn phiếu đã tập hợp chi phí nâng cấp (TK 241). Có thể chọn nhiều phiếu, mỗi phiếu lấy một phần.
+  - Khi ghi sổ, phần lấy từ chứng từ nguồn ghi Có đúng TK của chứng từ đó; phần còn lại ghi Có TK đối ứng.
+  - Tiền điều chỉnh tự tăng bằng tổng chứng từ nguồn nếu đang nhỏ hơn. Bấm **[x]** để bỏ hết; nhấp đúp ô để xem danh sách đã chọn.
+  - Một chứng từ đã gắn hết cho thẻ tài sản khác hoặc phiếu khác thì không chọn thêm được.
+
+- **Các nút chức năng:**
+  - **Bỏ ghi sổ:** trả thẻ tài sản về số trước phiếu và xóa bút toán, để sửa phiếu.
+  - **Xóa:** phiếu đã ghi sổ được bỏ ghi sổ rồi xóa.
+  - **Xuất lưới:** xuất lưới chi tiết ra Excel.
+  - Từ sổ cái, sổ chi tiết: nhấp đúp dòng bút toán để mở lại phiếu.
 
 - **Lưu ý khi thao tác:**
-  - Khi ghi sổ, hệ thống đồng thời cập nhật giá trị TSCĐ trong danh mục và ghi bút toán chênh lệch đánh giá lại vào sổ kế toán.
-  - Đánh giá lại TSCĐ phải có quyết định của cấp có thẩm quyền hoặc biên bản kiểm kê đánh giá lại.
+  - Chỉ điều chỉnh **nguyên giá**, không điều chỉnh hao mòn lũy kế. Tháo dỡ một phần tài sản thì dùng màn **Ghi giảm TSCĐ, CCDC**.
+  - Ngày phiếu phải sau tháng khấu hao cuối cùng đã tính. Nếu đã tính khấu hao các tháng sau ngày phiếu, phần mềm báo và không ghi sổ: xóa khấu hao các tháng đó, ghi sổ phiếu điều chỉnh rồi tính lại khấu hao.
+  - Không ghi sổ được khi: tháng đã khóa sổ, tài sản đã thanh lý, giá trị còn lại sau điều chỉnh bị âm, hoặc tài sản còn giá trị mà hết số tháng khấu hao.
+  - Chỉ đổi số tháng mà không đổi tiền thì phần mềm không cho lưu (trừ tài sản đã điều chỉnh nguyên giá trước đó).
+  - Mức khấu hao các tháng sau = giá trị còn lại mới / số tháng còn lại mới.
 
-> **Lưu ý:** Chênh lệch đánh giá lại TSCĐ được ghi nhận vào TK 412 (Chênh lệch đánh giá lại tài sản) theo TT200.
+> **Lưu ý:** Màn này chỉ dùng cho TSCĐ. Phiếu điều chỉnh đã ghi sổ được tính vào mục kiểm tra TSCĐ của màn **Kiểm tra cuối kỳ**, nên số trên thẻ và sổ cái vẫn khớp.
 
 ---
 
-### Thanh lý TSCĐ / CCDC
+### Ghi giảm TSCĐ, CCDC
 
-**Nghiệp vụ áp dụng:** Khi tài sản cố định hoặc CCDC được thanh lý, nhượng bán hoặc loại bỏ khỏi sổ sách do hết thời gian sử dụng, hư hỏng không sửa chữa được, hoặc không còn nhu cầu sử dụng. Hệ thống tự động tính giá trị còn lại và ghi nhận lãi/lỗ thanh lý.
+*(Trước đây là màn "Thanh lý tài sản".)*
+
+**Nghiệp vụ áp dụng:** Khi tài sản cố định hoặc CCDC được thanh lý, nhượng bán, tháo dỡ một phần hoặc loại bỏ khỏi sổ sách do hết thời gian sử dụng, hư hỏng không sửa chữa được, hoặc không còn nhu cầu sử dụng. Hệ thống tự động tính giá trị còn lại và ghi nhận lãi/lỗ thanh lý. Tăng hoặc giảm nguyên giá của tài sản vẫn đang dùng (nâng cấp, đánh giá lại) thì dùng màn **Điều chỉnh nguyên giá TSCĐ**.
 
 > **Ví dụ:** Thanh lý máy in cũ — nguyên giá 15.000.000đ, khấu hao lũy kế 12.000.000đ, giá trị còn lại 3.000.000đ. Bán thanh lý được 2.000.000đ → Lỗ thanh lý 1.000.000đ.
 

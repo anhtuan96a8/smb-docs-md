@@ -38,41 +38,66 @@ To create a fixed asset addition voucher, the user proceeds as follows:
 
 ---
 
-### Fixed Asset Revaluation
+### Fixed Asset Cost Adjustment
 
-**When to use:** When adjusting the historical cost or residual value of a fixed asset / prepaid expense per a revaluation decision (due to market price changes, upgrades, or government agency requirements).
+*(Formerly the "Fixed Asset Revaluation" screen.)*
 
-> **Example:** Revalue machinery due to upgrade — increase historical cost by 10,000,000 VND, Debit Account 211 / Credit Account 412 (Asset Revaluation Surplus/Deficit).
+**When to use:** To increase or decrease the cost of a fixed asset in use after an upgrade or major repair, a revaluation approved by the competent authority, or a capital contribution / split. The software posts the entry and recalculates depreciation for the following months.
 
-To create an FA revaluation voucher, the user proceeds as follows:
+> **Example:** An air compressor is upgraded; the upgrade cost collected on account 2412 is 30,000,000 VND. Create a voucher with reason **Upgrade, major repair**, adjustment amount 30,000,000 VND, and pick the upgrade service purchase as the source document. On release: Dr 2112 / Cr 2412 30,000,000 VND; the machine's cost and net book value increase by 30,000,000 VND and later depreciation is based on the new net book value.
 
-1. Click **Add New** to create a revaluation voucher.
-2. Select **Object Type**: Fixed Asset or Tools/Prepaid Expense.
-3. Select the asset code to be revalued from the master data.
-4. Enter the adjustment value (increase/decrease historical cost or residual value).
-5. Click **Save** — the voucher is in **Hold** status.
-6. Change to **Released** to update the FA value and record the revaluation difference.
+To create a cost adjustment voucher, the user proceeds as follows:
 
-- **General Information:**
-  - Object Type: Select **Fixed Asset** or **Tools/Prepaid Expense** depending on the object being revalued.
+1. Click **New**, enter **Date**, **Voucher No.** and **Description**.
+2. Select the **Reason**:
+
+| Reason | Default offset account | Entry for an increase (reversed for a decrease) |
+|--------|------------------------|-------------------------------------------------|
+| Upgrade, major repair | 2412 | Dr cost account / Cr 2412 |
+| Revaluation | 412 | Dr cost account / Cr 412 |
+| Capital contribution, split | 711 for an increase, 811 for a decrease | Dr cost account / Cr 711 (decrease: Dr 811 / Cr cost account) |
+
+3. In the detail grid, select the **Asset ID**. The software shows cost, accumulated depreciation, net book value and remaining months **as at the voucher date**.
+4. Enter the **Adjustment Amount**: positive to increase, negative to decrease. To extend or shorten the depreciation period, also enter **Adjustment Months** (e.g. 12 adds 12 months, -6 removes 6 months).
+5. Check **New Cost**, **New Net Book Value** and **New Remaining Months** before saving.
+6. Set **Handling** to Released and click **Save** (or Ctrl+S).
+
+- **Offset Account:** filled in automatically from the reason and the sign of the amount. You can pick another account; an account you choose yourself is kept when the reason changes.
+
+- **Source Documents (reason Upgrade, major repair only):**
+  - Click **[...]** in the **Source Documents** cell to pick the vouchers that collected the upgrade cost (account 241). Several vouchers can be picked, each partly.
+  - On release, the part taken from source documents is credited to each document's own account; the rest is credited to the offset account.
+  - The adjustment amount is raised to the source document total if it is lower. Click **[x]** to remove them all; double-click the cell to see the list.
+  - A document already fully used by another asset card or voucher cannot be picked again.
+
+- **Function buttons:**
+  - **Unrelease:** returns the asset card to its figures before the voucher and removes the entry, so the voucher can be edited.
+  - **Delete:** a released voucher is unreleased, then deleted.
+  - **Export Grid:** exports the detail grid to Excel.
+  - From the general ledger / ledger detail, double-click the entry line to open the voucher.
 
 - **Operational Notes:**
-  - When posting, the system simultaneously updates the FA value in the master data and records the revaluation difference journal entry.
-  - FA revaluation must have an authorized decision or an inventory and revaluation report.
+  - Only the **cost** is adjusted, not accumulated depreciation. For partial dismantling use the **Asset & Tool Write-off** screen.
+  - If depreciation has already been calculated for months after the voucher date, the voucher cannot be released: delete depreciation for those months, release the adjustment, then recalculate depreciation.
+  - Release is also blocked when the month is closed, the asset has been disposed of, the net book value would become negative, or the asset still has value but no depreciation months left.
+  - Changing only the months without an amount is not allowed (except for an asset whose cost was adjusted before).
+  - Monthly depreciation afterwards = new net book value / new remaining months.
 
-> **Note:** FA revaluation differences are recorded in Account 412 (Asset Revaluation Surplus/Deficit).
+> **Note:** This screen is for fixed assets only. Released adjustment vouchers are included in the fixed asset check of the **Period-end Check** screen, so the cards and the ledger stay in agreement.
 
 ---
 
-### Fixed Asset Disposal
+### Asset & Tool Write-off
 
-**When to use:** When a fixed asset or tools/supplies is disposed of, sold, or removed from the books due to expiration of useful life, irreparable damage, or no longer needed. The system automatically calculates the residual value and records disposal gain/loss.
+*(Formerly the "Fixed Asset Disposal" screen.)*
+
+**When to use:** When a fixed asset or tools/supplies is disposed of, sold, partly dismantled, or removed from the books due to expiration of useful life, irreparable damage, or no longer needed. The system automatically calculates the residual value and records disposal gain/loss. To increase or decrease the cost of an asset still in use (upgrade, revaluation), use the **Fixed Asset Cost Adjustment** screen.
 
 > **Example:** Dispose of old printer — historical cost 15,000,000 VND, accumulated depreciation 12,000,000 VND, residual value 3,000,000 VND. Sold for 2,000,000 VND → Disposal loss 1,000,000 VND.
 
 ![](../.gitbook/assets/fa-input-01.png)
 
-To create a fixed asset disposal voucher, the user proceeds as follows:
+To create a write-off (disposal) voucher, the user proceeds as follows:
 
 1. Click **Add New** to create a disposal voucher.
 2. Enter **Voucher No.**, **Voucher Date**, **Accounting Period**.
