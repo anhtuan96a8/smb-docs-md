@@ -8,19 +8,21 @@
 
 ![](../.gitbook/assets/gl-setup-01.png)
 
+The list is shown as a tree: detail accounts sit under their parent account. Select a line to view or edit it in the upper area.
+
 To declare the chart of accounts, the user proceeds as follows:
 
-1. Enter the account code and name (multi-language support), select the account type (Asset / Liability / Income / Expense) and **account group** (select from the account group list).
-2. Select the currency and status (AC: Active / IN: Inactive).
-3. Check Cost Code / Job / Profit if you want to require entry when posting; check AR–AP if the account is a receivable/payable account to activate the offset feature.
-4. Click **Save** to complete.
+1. Click **New**, enter the account number and names (Vietnamese, English, Korean).
+2. Select the **Class ID**, **Currency** and **Status**.
+3. Tick the options under **Voucher entry controls** if needed.
+4. Click **Save**.
 
-- **Important Checkboxes and Options:**
-  - Cost Code: When checked, vouchers posting to this account must include a cost code for cost reporting by category.
-  - Job: When checked, vouchers posting to this account must include a job/project code.
-  - Profit: When checked, vouchers posting to this account must include a profit code for management reports.
-  - AR-AP: Used for receivable/payable accounts. When checked, the system requires a customer/vendor code and enables receivable/payable tracking and offsetting.
-  - Status AC/IN: AC is an active account; IN is an inactive account that should not be selected on new vouchers.
+- **Voucher entry controls:**
+  - Cost center / Job code / Profit center required: vouchers using this account must have the code, and the code must exist in its list before the voucher can be saved. When not ticked, entry is free.
+  - Warn on unneeded codes: warns when a code is entered for an account that does not require it.
+  - AP/AR account: receivable / payable tracked by customer or vendor.
+
+- **Set by system:** **Parent account** and **Account Type** are worked out from the account number and cannot be typed.
 
 - **Function Buttons:**
   - F3 at account code: Search for a declared account to view or edit.

@@ -27,6 +27,8 @@
 
 > **System validations on View grid:** Report date/period range must be valid. Financial statements depend on line item configuration and closing entries; missing configuration may result in incomplete line items.
 
+> On a report result screen, **Change period...** at the top left changes the period or filters without closing the report.
+
 ---
 
 ### Financial statements
@@ -67,6 +69,8 @@ To view the report, proceed as follows:
 2. Click **View grid** to display the report.
 
 ![](../.gitbook/assets/gl-report-03.png)
+
+**When it does not balance:** if total assets differ from total resources, a warning line appears at the bottom of the screen. Open it to see the accounts, objects and vouchers causing the difference and how to fix them (the explanation is written in Vietnamese).
 
 ---
 

@@ -22,6 +22,8 @@
 
 > **Hệ thống tự kiểm tra khi xem báo cáo:** Khoảng ngày và điều kiện lọc phải hợp lệ. Báo cáo chỉ phản ánh đúng khi chứng từ đã ghi sổ đầy đủ.
 
+> Trên màn kết quả, nút **Chọn lại kỳ...** ở góc trái đổi kỳ hoặc điều kiện lọc mà không phải đóng báo cáo.
+
 ---
 
 ### Sổ tổng hợp 331-338

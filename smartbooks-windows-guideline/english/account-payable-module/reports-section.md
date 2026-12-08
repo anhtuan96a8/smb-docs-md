@@ -22,6 +22,8 @@
 
 > **System validations on report viewing:** Date range and filter conditions must be valid. Reports only reflect accurate data when vouchers have been fully posted.
 
+> On a report result screen, **Change period...** at the top left changes the period or filters without closing the report.
+
 ---
 
 ### Summary Account Ledger 331-338

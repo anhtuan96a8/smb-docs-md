@@ -24,3 +24,7 @@ To view a report, the user proceeds as follows:
 ![](../.gitbook/assets/in-report-15.png)
 
 > **Note:** Inventory report data is only accurate after completing the 5-step processing workflow at **Processing → Production Cost & COGS Calculation**. If the workflow has not been run, COGS and inventory balances may not be updated.
+
+#### Abnormal closing stock warning (Inventory movement)
+
+When the inventory movement report opens, SmartBooks warns if any item has negative quantity, negative value, value left with no quantity, or quantity left with no value. Choose **Yes** to open a second grid with only those items; press **F5** after fixing the vouchers to check again.

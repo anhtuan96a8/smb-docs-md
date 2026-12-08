@@ -93,7 +93,7 @@
 
 * [12.1	전표 정렬](utilities-module/overview.md)
 * [12.2	전표 대차금액 확인](utilities-module/12.2.md)
-* [12.3	전표 중복기입 확인](utilities-module/12.3.md)
+* [12.3 총계정원장 전표 대사](utilities-module/12.3.md)
 * [12.4	거래처 미수금 잔액 확인](utilities-module/12.4.md)
 * [12.5	매입처 미지급금 잔액 확인](utilities-module/12.5.md)
 * [12.6	비용 센터, 업무 센터 및 이익 센터](utilities-module/12.6.md)

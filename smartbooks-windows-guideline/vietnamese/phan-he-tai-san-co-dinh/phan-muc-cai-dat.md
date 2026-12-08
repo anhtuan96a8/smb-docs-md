@@ -66,7 +66,7 @@
 
 - **Các nút chức năng:**
   - Xuất lưới / Nhập liệu: Xuất dữ liệu ra Excel hoặc nhập dữ liệu từ file ngoài.
-  - In chứng từ: In hoặc xuất PDF theo mẫu.
+  - Thẻ Tài Sản: In hoặc xuất thẻ tài sản.
   - Lưu / Sao chép / Thêm mới / Xóa / Đóng: Các thao tác tiêu chuẩn.
 
 - **Lưu ý khi thao tác:**
@@ -111,7 +111,7 @@
 
 - **Các nút chức năng:**
   - Xuất lưới / Nhập liệu: Xuất dữ liệu ra Excel hoặc nhập dữ liệu từ file ngoài.
-  - In chứng từ: In hoặc xuất PDF theo mẫu.
+  - Thẻ Phân Bổ: In hoặc xuất thẻ phân bổ.
   - Lưu / Sao chép / Thêm mới / Xóa / Đóng: Các thao tác tiêu chuẩn.
 
 - **Lưu ý khi thao tác:**

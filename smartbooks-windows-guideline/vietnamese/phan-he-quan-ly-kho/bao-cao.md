@@ -24,3 +24,9 @@ Các loại báo cáo kho:
 ![](../.gitbook/assets/in-report-15.png)
 
 > **Lưu ý:** Số liệu báo cáo kho chỉ chính xác sau khi đã hoàn thành quy trình xử lý 5 bước tại **Xử lý → Tính giá thành & Giá vốn**. Nếu chưa chạy quy trình, giá vốn và tồn kho có thể chưa được cập nhật.
+
+#### Cảnh báo tồn cuối bất thường (Nhập xuất tồn)
+
+Khi mở báo cáo **Nhập xuất tồn**, nếu có mã âm số lượng, âm giá trị, hết số lượng còn giá trị hoặc còn số lượng mà hết giá trị, phần mềm báo ngay. Chọn **Có** để mở thêm bảng chỉ gồm các mã có vấn đề; sửa chứng từ xong nhấn **F5** để kiểm lại.
+
+![](../.gitbook/assets/in-report-warning-01.png)

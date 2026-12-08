@@ -91,7 +91,7 @@
 
 * [12.1 Sắp xếp số chứng từ](phan-he-tien-ich/tong-quan.md)
 * [12.2	Kiểm tra chứng từ](phan-he-tien-ich/12.2-kiem-tra-chung-tu.md)
-* [12.3 Kiểm tra chứng từ trùng](phan-he-tien-ich/12.3-kiem-tra-double-chung-tu.md)
+* [12.3 Đối chiếu chứng từ sổ cái](phan-he-tien-ich/12.3-kiem-tra-double-chung-tu.md)
 * [12.4 Kiểm tra công nợ khách hàng](phan-he-tien-ich/12.4-kiem-tra-cong-no-khach-hang.md)
 * [12.5 Kiểm tra công nợ nhà cung cấp](phan-he-tien-ich/12.5-kiem-tra-cong-no-nha-cung-cap.md)
 * [12.6 Khai báo khoản mục phí , Nhóm và Lợi nhuận](phan-he-tien-ich/12.6-khai-bao-khoan-muc-phi-nhom-va-loi-nhuan.md)

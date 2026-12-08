@@ -22,6 +22,8 @@
 
 > **Hệ thống tự kiểm tra khi xem báo cáo:** Khoảng ngày và điều kiện lọc phải hợp lệ. Báo cáo chỉ phản ánh đúng khi hóa đơn và phiếu thu đã ghi sổ đầy đủ.
 
+> Trên màn kết quả, nút **Chọn lại kỳ...** ở góc trái đổi kỳ hoặc điều kiện lọc mà không phải đóng báo cáo.
+
 ---
 
 ### Sổ tổng hợp 131-138
@@ -83,6 +85,8 @@
 2. Nhấn **Xem lưới** để hiển thị báo cáo.
 
 ![](../.gitbook/assets/ar-report-05.png)
+
+Tích **Chi tiết mặt hàng (ĐVT, SL, ĐG)** trước khi xem nếu cần bảng kê đến từng mặt hàng, có đơn vị tính, số lượng và đơn giá.
 
 ---
 

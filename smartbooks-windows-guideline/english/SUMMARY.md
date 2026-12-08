@@ -93,7 +93,7 @@
 
 * [12.1 Sort Voucher](utilities-module/12.1-sort-voucher.md)
 * [12.2 Check Voucher](utilities-module/12.2-check-voucher.md)
-* [12.3 Check voucher appear twice](utilities-module/overview.md)
+* [12.3 GL Voucher Reconciliation](utilities-module/overview.md)
 * [12.4 Check Customer receivable balance](utilities-module/12.4-check-customer-receivable-balance.md)
 * [12.5 Check Supplier payable balance](utilities-module/12.5-check-supplier-payable-balance.md)
 * [12.6 Cost Center, Jobs Center and Profit Center](utilities-module/12.6-cost-center-jobs-center-and-profit-center.md)

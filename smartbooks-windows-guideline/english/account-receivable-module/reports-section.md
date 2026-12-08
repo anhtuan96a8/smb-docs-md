@@ -22,6 +22,8 @@
 
 > **System validations on report viewing:** Date range and filter conditions must be valid. Reports only reflect accurate data when invoices and receipts have been fully posted.
 
+> On a report result screen, **Change period...** at the top left changes the period or filters without closing the report.
+
 ---
 
 ### Summary Ledger 131-138
@@ -83,6 +85,8 @@ To view the report, the user proceeds as follows:
 2. Click **View Grid** to display the report.
 
 ![](../.gitbook/assets/ar-report-05.png)
+
+Tick **Item detail (UOM, Qty, Price)** before viewing to list each item with unit, quantity and price.
 
 ---
 

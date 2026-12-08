@@ -8,7 +8,9 @@
 
 **CTRL + N:** Create new Voucher
 
-**CTRL + S:** Save voucher
+**CTRL + S:** Save voucher (voucher screens then open a new voucher)
+
+**Enter:** Move to the next field while entering data (same as Tab)
 
 **CTRL + D:** Delete Voucher
 
@@ -29,6 +31,13 @@
 **CTRL + <-:** Previous screen (tab)
 
 **CTRL + H:** Back to Main Menu
+
+**Common actions**
+
+* **Copy and total on grids:** right-click a grid to **Copy cell**, **Copy row**, **Copy column** or **Copy all** (paste straight into Excel). Select 2 or more number cells to see their sum.
+* **Change period on reports:** on a report result screen, click **Change period...** at the top left to change the period, dates or filters without closing the report. The print preview has the same button.
+* **Reload lists:** brings newly created customer, vendor and item codes (also from other computers) into the lookup boxes of the open screen.
+* **Update SmartBooks:** checks for and installs a new version.
 
 **icons**
 

@@ -18,6 +18,7 @@
   - In: In báo cáo theo mẫu.
   - Xuất Excel: Xuất dữ liệu ra Excel để gửi kiểm toán hoặc xử lý thêm.
   - Làm mới: Tải lại dữ liệu sau khi thay đổi điều kiện lọc.
+  - Chọn lại kỳ...: Đổi kỳ, ngày hoặc điều kiện ngay trên màn kết quả, không phải đóng báo cáo.
   - Đóng: Thoát khỏi màn hình báo cáo.
 
 - **Lưu ý khi thao tác:**
@@ -67,6 +68,10 @@
 2. Nhấn **Xem lưới** để hiển thị báo cáo.
 
 ![](../.gitbook/assets/gl-report-03.png)
+
+**Khi bảng bị lệch:** nếu Tổng tài sản khác Tổng nguồn vốn, cuối màn hình hiện dòng cảnh báo. Nhấn **Xem phiếu** để thấy tài khoản, đối tượng, chứng từ làm lệch và cách sửa; nhấn đúp để mở chứng từ.
+
+![](../.gitbook/assets/gl-report-bsdiff-01.png)
 
 ---
 

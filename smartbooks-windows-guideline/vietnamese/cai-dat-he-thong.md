@@ -10,10 +10,13 @@
 
 Để thiết lập thông tin công ty, người dùng thực hiện như sau:
 
-1. Nhập **Tên công ty**, **Địa chỉ**, **Mã số thuế** và các thông tin cơ bản.
+Màn hình gồm 3 tab: **Thông tin chung**, **Ngân hàng & TK tỷ giá** và **Chức danh & người ký**.
+
+1. Ở tab **Thông tin chung**, nhập **Tên công ty**, **Tên tiếng Anh**, **Địa chỉ**, **Mã số thuế** và các thông tin cơ bản.
 2. Chọn **Năm tài chính** đang làm việc.
-3. Chọn **Phương thức tính giá thành phẩm nhập kho** phù hợp với đặc thù doanh nghiệp.
-4. Nhấn **Lưu** để hoàn tất.
+3. Chọn cách **Tính giá tồn kho** phù hợp với đặc thù doanh nghiệp.
+4. Ở tab **Ngân hàng & TK tỷ giá**, nhập tài khoản ngân hàng của công ty và chọn tài khoản chênh lệch tỷ giá (515, 635, 413).
+5. Nhấn **Lưu** để hoàn tất.
 
 - **Các nút chức năng và tùy chọn:**
   - Lưu: Ghi nhận thông tin công ty và thiết lập năm tài chính/phương pháp tính giá.
@@ -43,6 +46,17 @@
 | **BOM** | Định mức nguyên vật liệu (Bill of Materials) | Tính giá thành dựa trên định mức nguyên vật liệu, nhân công và chi phí cấu thành sản phẩm. Áp dụng cho doanh nghiệp sản xuất. |
 
 > **Lưu ý:** Đây là thiết lập **năm tài chính** đang làm việc trên thông tin công ty (để lấy số dư đầu kỳ / tìm chứng từ theo năm), **không phải** chức năng *Kết chuyển cuối kỳ*. Việc kết chuyển/đóng kỳ thực hiện ở **GL → Xử lý → Kết chuyển cuối kỳ**.
+
+#### Chức danh & người ký trên chứng từ, báo cáo
+
+Tab **Chức danh & người ký** quyết định phần chân ký khi in chứng từ, báo cáo.
+
+![](.gitbook/assets/company-signers-01.png)
+
+1. Chọn **Ngôn ngữ in** cần sửa (Việt, Anh, Hàn, Trung, Nhật, Khmer).
+2. Sửa **Chức danh in ra**, **Dòng phụ** và **Họ tên người ký** theo từng vị trí. Để trống họ tên thì khi in chừa chỗ ký tay.
+3. Xem thử ở khung **Chân ký trên chứng từ (xem trước)**.
+4. Nhấn **Lưu**. Nút **Khôi phục mặc định** đưa chức danh về mẫu ban đầu.
 
 ---
 
@@ -309,6 +323,23 @@ Phân quyền chi tiết theo chức năng trong từng phân hệ đã được
 > **Hệ thống tự kiểm tra khi xóa:** Chứng từ đã ghi sổ, chứng từ thuộc kỳ khóa sổ hoặc chứng từ có dữ liệu liên quan có thể bị chặn xóa. Cần mở khóa/bỏ ghi sổ và xử lý chứng từ liên quan trước khi xóa.
 
 > **Lưu ý:** Chứng từ đã xóa không thể khôi phục. Nên backup dữ liệu trước khi thực hiện xóa hàng loạt. Danh sách chứng từ đã xóa có thể xem lại tại **Danh sách các bút toán đã xóa**.
+
+### Đổi / Gộp mã danh mục
+
+**Nghiệp vụ áp dụng:** Khi mã khách hàng, nhà cung cấp hoặc hàng hóa bị đặt sai, hoặc một đối tượng đang mang hai mã. Mở từ menu **Bỏ ghi sổ, Xóa CT → Đổi / Gộp mã danh mục**.
+
+![](.gitbook/assets/util-mastercode-01.png)
+
+1. Chọn loại mã (**Khách hàng**, **Nhà cung cấp**, **Hàng hóa**) và **Năm áp dụng**; ghi **Lý do**.
+2. Nhập **Mã cũ** và **Mã mới** trên lưới. Mã mới chưa có là **đổi mã**; mã mới đã có là **gộp mã**.
+3. Nhấn **Kiểm tra** để xem số dòng chứng từ sẽ sửa.
+4. Nhấn **Thực hiện**.
+
+- Chỉ sửa số đầu kỳ và phát sinh của năm đã chọn; các năm trước giữ mã cũ.
+- Năm đã có tháng khóa sổ thì không thực hiện được.
+- Gộp hàng hóa yêu cầu hai mã cùng đơn vị tính.
+- Mã cũ không còn dùng ở năm nào thì được xóa khỏi danh mục.
+- Tab **Lịch sử** xem lại các lần đổi / gộp.
 
 ---
 

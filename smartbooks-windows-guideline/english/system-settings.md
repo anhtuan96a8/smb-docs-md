@@ -10,10 +10,13 @@
 
 To set up company information, proceed as follows:
 
-1. Enter **Company Name**, **Address**, **Tax Identification Number (TIN)**, and other basic information.
+The screen has 3 tabs: **General Info**, **Bank and FX accounts** and **Signers and titles**.
+
+1. On **General Info**, enter **Company Name**, **English name**, **Address**, **Tax Code** and other basic information.
 2. Select the working **Fiscal Year**.
-3. Select the **Finished Goods Costing Method** that matches the company's business model.
-4. Click **Save** to complete.
+3. Select the **Inventory costing** method that matches the company's business model.
+4. On **Bank and FX accounts**, enter the company bank account and select the exchange difference accounts (515, 635, 413).
+5. Click **Save** to complete.
 
 - **Function buttons and options:**
   - Save: Record company information, fiscal year, and costing method.
@@ -39,6 +42,17 @@ To set up company information, proceed as follows:
 | **BOM** | Bill of Materials (BOM) | Calculates cost based on material, labor, and overhead norms in the BOM. |
 
 > **Note:** This is the working **fiscal year** setup in company information. Period-end closing is performed in **GL -> Processing -> Period-End Closing**.
+
+#### Titles and signers on vouchers and reports
+
+The **Signers and titles** tab controls the signature block printed on vouchers and reports.
+
+![](.gitbook/assets/company-signers-01.png)
+
+1. Choose the print language (Vietnamese, English, Korean, Chinese, Japanese, Khmer).
+2. Edit the printed title, the second line and the signer's name for each position. Leave the name empty to sign by hand.
+3. Check the preview at the bottom.
+4. Click **Save**. The restore-default button brings back the original titles.
 
 ---
 
@@ -179,6 +193,23 @@ To change the password:
 ![](.gitbook/assets/general-setup-13.png)
 
 > **Warning:** Deleted vouchers cannot be restored. Back up data before bulk deletion.
+
+### Change / Merge Master Codes
+
+**Applicable operation:** A customer, vendor or item code was created wrongly, or one object has two codes. Open it from the **Un-release, Delete voucher** menu → **Change / Merge Master Codes**.
+
+![](.gitbook/assets/util-mastercode-01.png)
+
+1. Select the **Code type** (Customer, Vendor, Item / Material) and the **Fiscal year**; enter the **Reason**.
+2. Enter the **Old code** and **New code** in the grid. A new code that does not exist yet means **rename**; an existing one means **merge**.
+3. Click **Check** to see how many voucher lines will change.
+4. Click **Execute**.
+
+- Only the opening balances and transactions of the selected year change; earlier years keep the old code.
+- It is blocked if the year has a locked month.
+- Merging items requires the same unit of measure.
+- An old code that is no longer used in any year is removed from the list.
+- The **History** tab shows past changes.
 
 ---
 

@@ -66,7 +66,7 @@ To register a fixed asset, the user proceeds as follows:
 
 - **Function Buttons:**
   - Export Grid / Import Data: Export data to Excel or import data from external file.
-  - Print: Print or export PDF using template.
+  - FA Card: Print or export the asset card.
   - Save / Copy / Add New / Delete / Close: Standard operations.
 
 - **Operational Notes:**
@@ -111,7 +111,7 @@ To register prepaid expenses, the user proceeds as follows:
 
 - **Function Buttons:**
   - Export Grid / Import Data: Export data to Excel or import data from external file.
-  - Print: Print or export PDF using template.
+  - Allocation Card: Print or export the allocation card.
   - Save / Copy / Add New / Delete / Close: Standard operations.
 
 - **Operational Notes:**

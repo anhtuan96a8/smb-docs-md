@@ -8,19 +8,21 @@
 
 ![](../.gitbook/assets/gl-setup-01.png)
 
+Danh mục hiển thị dạng cây: tài khoản chi tiết nằm dưới tài khoản mẹ. Chọn một dòng để xem hoặc sửa ở phần trên.
+
 Để khai báo danh mục tài khoản, người dùng thực hiện:
 
-1. Nhập mã và tên tài khoản (hỗ trợ đa ngôn ngữ), chọn loại tài khoản (Asset / Liability / Income / Expense) và **nhóm tài khoản** (chọn từ danh mục nhóm tài khoản).
-2. Chọn loại tiền và tình trạng (AC: đang dùng / IN: ngừng dùng).
-3. Tích chọn Mã chi phí / Vụ việc / Lợi nhuận nếu muốn bắt buộc nhập khi hạch toán; tích AR–AP nếu là tài khoản công nợ để kích hoạt tính năng bù trừ.
-4. Nhấn **Lưu** để hoàn tất.
+1. Nhấn **Tạo mới**, nhập mã và tên tài khoản (Việt, Anh, Hàn).
+2. Chọn **Nhóm TK**, **Loại tiền** và **Trạng thái** (Đang dùng / ngừng dùng).
+3. Tích các ô ở khung **Kiểm soát khi nhập phiếu** nếu cần.
+4. Nhấn **Lưu**.
 
-- **Ô chọn và tùy chọn quan trọng:**
-  - Mã chi phí: Khi tích chọn, chứng từ phát sinh tài khoản này phải nhập mã chi phí để báo cáo chi phí theo khoản mục.
-  - Vụ việc: Khi tích chọn, chứng từ phát sinh tài khoản này phải nhập mã vụ việc/công trình/dự án.
-  - Lợi nhuận: Khi tích chọn, chứng từ phát sinh tài khoản này phải nhập mã lợi nhuận để phục vụ báo cáo quản trị.
-  - AR-AP: Dùng cho tài khoản công nợ phải thu/phải trả. Khi tích chọn, hệ thống yêu cầu mã khách hàng/nhà cung cấp và cho phép theo dõi/bù trừ công nợ.
-  - Tình trạng AC/IN: AC là tài khoản đang sử dụng; IN là tài khoản ngừng sử dụng, không nên chọn trên chứng từ mới.
+- **Kiểm soát khi nhập phiếu:**
+  - Bắt buộc mã chi phí / mã vụ việc / mã lợi nhuận: phiếu có tài khoản này phải nhập mã tương ứng, và mã phải có trong danh mục thì mới lưu được. Không tích thì nhập tự do.
+  - Cảnh báo nhập thừa mã: nhắc khi nhập mã cho tài khoản không bắt buộc mã đó.
+  - TK công nợ (AP-AR): tài khoản theo dõi công nợ theo khách hàng / nhà cung cấp.
+
+- **Hệ thống tự xác định:** **TK mẹ** (tài khoản có tài khoản con) và **Loại tài khoản** do phần mềm tính theo số tài khoản, không nhập tay.
 
 - **Các nút chức năng:**
   - F3 tại mã tài khoản: Tìm tài khoản đã khai báo để xem hoặc chỉnh sửa.
