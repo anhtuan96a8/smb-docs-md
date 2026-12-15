@@ -71,6 +71,8 @@ Sau khi xử lý chênh lệch, giá trị NVL đưa vào tính giá thành là 
 
 Phân bổ chi phí nhân công (TK 622) và sản xuất chung (TK 627) cho từng SP theo tỷ lệ chi phí NVL. Giá thành đơn vị được tính bình quân bao gồm cả dở dang đầu kỳ.
 
+> **Tùy chọn "BTP đi SX tiếp: không phân bổ 622/627":** trên màn tính giá thành theo BOM có ô tích này (mặc định không tích, lựa chọn được ghi nhớ cho công ty). Khi tích, bán thành phẩm (BTP) dùng tiếp cho công đoạn sau không nhận chi phí nhân công 622 và sản xuất chung 627 ở công đoạn của nó. Giá BTP được tính lại và đưa vào chi phí NVL (621) của mã dùng BTP đó, chi phí 622/627 chỉ phân bổ cho thành phẩm cuối. Chỉ tích khi quy trình sản xuất của doanh nghiệp có BTP đi tiếp công đoạn sau; sau khi đổi lựa chọn cần tính lại giá thành.
+
 **Bước 10 — Tính giá trị SP dở dang cuối kỳ**
 
 > Giá trị dở dang cuối kỳ = SP hoàn thành tương đương (bước 3) × Giá thành đơn vị (bước 9)

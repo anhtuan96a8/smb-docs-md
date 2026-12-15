@@ -29,4 +29,19 @@ Các loại báo cáo kho:
 
 Khi mở báo cáo **Nhập xuất tồn**, nếu có mã âm số lượng, âm giá trị, hết số lượng còn giá trị hoặc còn số lượng mà hết giá trị, phần mềm báo ngay. Chọn **Có** để mở thêm bảng chỉ gồm các mã có vấn đề; sửa chứng từ xong nhấn **F5** để kiểm lại.
 
+### Hóa đơn chi phí chưa phân bổ hết
+
+**Nghiệp vụ áp dụng:** Chi phí mua hàng nhập khẩu (vận chuyển, hải quan, bốc xếp…) thường ghi vào tài khoản chờ phân bổ (như 1526) rồi phân bổ dần vào các phiếu nhập kho. Báo cáo này cho biết **từng hóa đơn còn bao nhiêu chưa phân bổ**, đã nhận bởi phiếu nhập nào, và số dư các tài khoản chờ phân bổ có khớp sổ cái không. Mở từ **Kho → Báo cáo → Hóa đơn chi phí chưa phân bổ hết**.
+
+![](../.gitbook/assets/in-report-allocpending-01.png)
+
+1. Nhập **Từ ngày – Đến ngày** (theo ngày chứng từ chi phí) rồi nhấn **Lấy dữ liệu**. Số đã phân bổ tính đến hết ngày "Đến ngày".
+2. Lưới trên liệt kê chứng từ chi phí còn số chưa phân bổ: **Tổng chi phí**, **Đã phân bổ**, **Còn lại**, phiếu nhập đã nhận, **Số ngày trôi qua** và cột **Nguồn** (AP: hóa đơn phải trả; GL: phiếu bút toán tổng hợp; CA: phiếu chi).
+3. Bấm vào một dòng, lưới dưới trái hiện **các phiếu nhập đã nhận** hóa đơn đó (số phân bổ, trạng thái).
+4. Lưới dưới phải **đối chiếu sổ cái** từng tài khoản chờ phân bổ: **Số dư sổ cái**, **Còn lại trên HĐ**, **Phiếu nhập chưa ghi sổ**, **Chênh lệch**. Chênh lệch khác 0 nghĩa là trên tài khoản còn dòng khác ngoài danh sách (phiếu bút toán chưa ghi sổ, phiếu thu, phân hệ khác, số dư đầu kỳ) — cần kiểm tra thêm.
+5. Nhấn đúp dòng hóa đơn / phiếu để mở chứng từ; nhấn đúp phiếu nhập để mở phiếu nhập kho. Chứng từ của chi nhánh khác: đăng nhập chi nhánh đó để mở.
+
+- Nút **Tài khoản chờ phân bổ** (cần quyền Sửa) khai danh sách tài khoản chờ phân bổ cho đơn vị; danh sách này cũng dùng cho cửa sổ chọn chứng từ (F3) ở tab **Mã chi phí khác** của phiếu nhập kho nguyên vật liệu.
+- Nhấn **Xuất Excel** để lưu danh sách hóa đơn.
+
 ![](../.gitbook/assets/in-report-warning-01.png)

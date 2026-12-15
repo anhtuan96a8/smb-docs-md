@@ -28,3 +28,18 @@ To view a report, the user proceeds as follows:
 #### Abnormal closing stock warning (Inventory movement)
 
 When the inventory movement report opens, SmartBooks warns if any item has negative quantity, negative value, value left with no quantity, or quantity left with no value. Choose **Yes** to open a second grid with only those items; press **F5** after fixing the vouchers to check again.
+
+#### Unallocated Purchase Cost Invoices
+
+**When to use:** Purchase costs of imported goods (transport, customs, handling...) are usually posted to a pending account (such as 1526) and then allocated to receipt vouchers step by step. This report shows **how much of each invoice is still unallocated**, which receipt vouchers have taken it, and whether the balances of the pending accounts agree with the general ledger. Open it from **Inventory → Reports → Unallocated Purchase Cost Invoices**.
+
+![](../.gitbook/assets/in-report-allocpending-01.png)
+
+1. Enter **From date – To date** (by the date of the cost voucher) and click **Load**. The allocated amount is counted up to the end of the "To date".
+2. The top grid lists cost vouchers that still have an unallocated amount: **Total cost**, **Allocated**, **Remaining**, the receipts that took it, **Days pending**, and the **Source** column (AP: payable invoice; GL: General Journal voucher; CA: payment voucher).
+3. Click a row: the bottom-left grid shows **the receipt vouchers** that took that invoice (allocated amount, status).
+4. The bottom-right grid **reconciles the ledger** for each pending account: **Ledger balance**, **Remaining on invoices**, **Unposted receipts**, **Difference**. A difference other than 0 means the account has other lines outside this list (unposted General Journal vouchers, receipt vouchers, other modules, opening balance) — check further.
+5. Double-click an invoice / voucher row to open the voucher; double-click a receipt to open the stock receipt. For a voucher of another branch, log in to that branch to open it.
+
+* The **Pending accounts** button (requires Edit permission) sets the list of pending accounts for the company; the same list is used by the voucher picker (F3) on the **Other expenses** tab of the raw material receipt voucher.
+* Click **Export Excel** to save the invoice list.

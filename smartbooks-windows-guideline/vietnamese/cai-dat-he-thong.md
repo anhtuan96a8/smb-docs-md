@@ -258,6 +258,8 @@ Phân quyền chi tiết theo chức năng trong từng phân hệ đã được
   - Khi nhập lại cùng số chứng từ, cần xác định rõ chứng từ cũ đang Chưa ghi sổ hay Đã ghi sổ để tránh ghi đè sai dữ liệu.
   - Nếu sửa dữ liệu trực tiếp trên lưới, chờ hệ thống tự kiểm tra lại cột lỗi/cảnh báo trước khi nhấn **Nhập dữ liệu**.
   - Với các file nhiều dòng, nên xử lý lần lượt từ lỗi đỏ đến cảnh báo vàng; chỉ nhập dữ liệu khi người phụ trách kế toán đã xác nhận số liệu.
+  - Dữ liệu được ghi **theo lô 500 phiếu** (GL, bù trừ, tiền mặt/ngân hàng, phải thu, phải trả, nhập kho, xuất kho, chuyển kho) và thanh tiến độ cập nhật liên tục. Nếu một phiếu bị lỗi giữa chừng, các lô đã ghi xong được giữ lại và **bỏ khỏi lưới**, lô đang ghi bị hủy, màn hình vẫn mở để sửa lỗi rồi nhấn nhập tiếp phần còn lại. **Không đọc lại file Excel cũ**, nếu không các phiếu đã lưu sẽ bị tạo thêm lần nữa.
+  - Phải trả / Phải thu: cột **Thời hạn thanh toán** và **Ngày thanh toán** trong file được giữ nguyên. Để trống **Ngày thanh toán** thì phần mềm tự tính theo **Thời hạn thanh toán**.
 
 > **Hệ thống tự kiểm tra trước khi nhập dữ liệu:**
 > - Đúng phân hệ, đúng file mẫu và đúng cấu trúc cột bắt buộc.

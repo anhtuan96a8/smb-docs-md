@@ -157,6 +157,8 @@ To change the password:
 - **Yellow rows:** Warnings. The file may still be imported, but users should review carefully.
 - **Editing on the grid:** You can correct data directly on the grid (date, amount, account…) instead of fixing the Excel file and reading it again. After an edit, the system checks again and updates the colors and the **Error/Warning Information** column; that column itself cannot be edited.
 - Imported vouchers are saved in **Hold** status and must be posted separately.
+- Data is written **in batches of 500 vouchers** (GL, offset, cash/bank, receivable, payable, inventory in, inventory out, transfer) and the progress bar updates continuously. If a voucher fails part-way, the batches already written are kept and **removed from the grid**, the batch being written is cancelled, and the screen stays open so you can fix the error and click import again for the remaining lines. **Do not read the old Excel file again**, otherwise the vouchers already saved would be created a second time.
+- Payable / Receivable: the **Payment Terms** and **Payment Date** columns in the file are kept as they are. If **Payment Date** is left blank, the software calculates it from **Payment Terms**.
 
 > **System validation:** The system checks module, template structure, accounts, customers, vendors, employees, items, warehouses, units of measure, tax codes, voucher number, voucher date, accounting period, and posting status before importing.
 

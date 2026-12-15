@@ -71,6 +71,8 @@ After processing variances, the material value for cost calculation is either ac
 
 Allocate labor costs (Account 622) and manufacturing overhead (Account 627) to each product based on the material cost ratio. Unit cost is calculated as a weighted average including beginning WIP.
 
+> **Option "Semi-finished goods continue in production: do not allocate 622/627":** the BOM costing screen has this check box (unticked by default; the choice is remembered for the company). When ticked, semi-finished goods that are used again in a later stage do not receive direct labor 622 and manufacturing overhead 627 at their own stage. The cost of the semi-finished goods is recalculated and included in the material cost (621) of the item that uses them, and 622/627 are allocated only to the final finished goods. Tick it only if your production process has semi-finished goods passing on to a later stage; after changing the option, recalculate the cost.
+
 **Step 10 — Calculate ending WIP value**
 
 > Ending WIP value = Equivalent completed products (Step 3) × Unit cost (Step 9)

@@ -54,3 +54,7 @@ To register customer / vendor information, the user proceeds as follows:
 | The tax authority records this taxpayer as: … | The partner is no longer operating normally; check before issuing / receiving invoices |
 
 ![](../.gitbook/assets/ar-setup-taxlookup-02.png)
+
+- **Buyer's bank account on the e-invoice (Viettel V-Invoice):**
+
+  The **3. Bank on invoice** tab of the customer list has the **Bank Account No.** and **Bank Name** boxes. The e-invoice prints the buyer's bank information only when the customer has the **Show bank account on e-invoice** box ticked (not ticked by default). For a customer that is not ticked, the invoice has no buyer bank section even if the account number has been entered.

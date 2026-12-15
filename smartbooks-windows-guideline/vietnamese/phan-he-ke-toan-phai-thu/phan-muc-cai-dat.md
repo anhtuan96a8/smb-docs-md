@@ -54,3 +54,7 @@
 | Cơ quan thuế ghi nhận trạng thái: … | Đối tác không còn hoạt động bình thường; kiểm tra trước khi xuất / nhận hóa đơn |
 
 ![](../.gitbook/assets/ar-setup-taxlookup-02.png)
+
+- **Tài khoản ngân hàng của người mua trên hóa đơn điện tử (V-Invoice Viettel):**
+
+  Tab **3. Ngân hàng trên hóa đơn** của danh mục khách hàng có ô **Số tài khoản** và **Tên ngân hàng**. Hóa đơn điện tử chỉ in thông tin ngân hàng của người mua khi khách hàng đó được tích ô **Hiện tài khoản ngân hàng trên hóa đơn điện tử** (mặc định không tích). Khách hàng nào không tích thì hóa đơn không có phần ngân hàng của người mua, dù đã nhập số tài khoản.

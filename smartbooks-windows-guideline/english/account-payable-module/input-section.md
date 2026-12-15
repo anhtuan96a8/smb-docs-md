@@ -83,9 +83,9 @@ To enter import taxes, proceed as follows:
 ![](../.gitbook/assets/ap-input-importtax-03.png)
 2. Open the **Import tax** tab and enter the **Customs exchange rate** if it differs from the voucher exchange rate.
 3. Check the **Taxable value**. It defaults to amount × customs exchange rate and can be edited when freight or insurance must be added.
-4. Enter **Import duty %** and **Special consumption %**, then select the **VAT code**. If there is anti-dumping duty or environmental protection tax, tick **Anti-dumping** / **Env. tax** to show their columns.
+4. Enter **Import duty %** and **Special consumption %**, then select the **VAT code**. If there is anti-dumping duty or environmental protection tax, click the **Choose columns** icon at the top-left corner of the grid, tick the **Anti-dumping** / **Env. tax** group and click **OK** to show their columns.
 5. If a tax amount on the declaration differs from the calculated amount, type over the tax cell. Typed cells turn **yellow** and are kept; click **Recalculate taxes** to discard typed amounts.
-6. Tick **Accounts** to view or change the tax accounts.
+6. To view or change the tax accounts, or to see the foreign currency amounts, open **Choose columns** and tick the **Accounts** / **Foreign currency** group. The column layout is saved separately for each user.
 7. Click **Save**, then post the voucher.
 
 ![](../.gitbook/assets/ap-input-importtax-02.png)

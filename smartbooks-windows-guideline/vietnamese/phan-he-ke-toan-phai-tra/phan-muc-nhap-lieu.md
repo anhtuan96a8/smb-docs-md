@@ -83,9 +83,9 @@
 ![](../.gitbook/assets/ap-input-importtax-03.png)
 2. Mở tab **Thuế nhập khẩu**, nhập **Tỷ giá tính thuế** (tỷ giá hải quan) nếu khác tỷ giá chứng từ.
 3. Kiểm tra **Trị giá tính thuế**. Mặc định bằng thành tiền × tỷ giá tính thuế, có thể sửa khi phải cộng cước, bảo hiểm.
-4. Nhập **% NK**, **% TTĐB**, chọn **Mã VAT**. Có thuế chống bán phá giá hoặc bảo vệ môi trường thì tích **CBPG** / **BVMT** để hiện cột nhập.
+4. Nhập **% NK**, **% TTĐB**, chọn **Mã VAT**. Có thuế chống bán phá giá hoặc bảo vệ môi trường thì bấm biểu tượng **Chọn cột** ở góc trên-trái lưới, tích nhóm **CBPG** / **BVMT** rồi nhấn **Đồng ý** để hiện cột nhập.
 5. Nếu số thuế trên tờ khai khác số phần mềm tính, gõ đè vào ô tiền thuế. Ô gõ tay có **nền vàng** và được giữ nguyên; nhấn **Tính lại thuế** để bỏ số gõ tay.
-6. Tích **Tài khoản** nếu cần xem hoặc đổi tài khoản thuế.
+6. Cần xem hoặc đổi tài khoản thuế, hoặc xem số tiền nguyên tệ: mở **Chọn cột**, tích nhóm **Tài khoản** / **Nguyên tệ**. Bố cục cột được lưu riêng cho từng người dùng.
 7. Nhấn **Lưu**, sau đó **Ghi sổ**.
 
 ![](../.gitbook/assets/ap-input-importtax-02.png)

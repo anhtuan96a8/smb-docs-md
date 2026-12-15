@@ -26,6 +26,23 @@
 
 ---
 
+### Cảnh báo xuất quá tồn khi lưu
+
+**Nghiệp vụ áp dụng:** Khi lưu phiếu làm giảm kho mà số lượng xuất lớn hơn số lượng đang tồn, phần mềm báo trước để người dùng kiểm tra lại, tránh để tồn kho âm rồi mới phát hiện khi chạy báo cáo.
+
+Áp dụng cho: **Xuất kho cho sản xuất**, **Bán hàng**, **Xuất kho khác**, **Chuyển kho**, **Trả hàng nhà cung cấp** và **Điều chỉnh kho** (dòng giảm).
+
+![](../.gitbook/assets/in-input-stockwarn-01.png)
+
+1. Nhấn **Lưu** phiếu.
+2. Nếu có mã vượt tồn, hộp **Cảnh báo** liệt kê từng mã: kho, **tồn** đến ngày phiếu, số lượng **xuất** và số lượng **thiếu**. Hiện tối đa 15 mã, còn lại ghi "... và N mã khác".
+3. Chọn **Không** để quay lại sửa số lượng; chọn **Có** nếu vẫn muốn lưu phiếu.
+
+- **Cách tính tồn:** theo từng cặp **Mã vật tư + Kho**, đến hết ngày của phiếu, cùng cách tính với báo cáo **Nhập xuất tồn**. Nhiều dòng cùng mã, cùng kho trong một phiếu được cộng lại; phiếu đang sửa không bị tính hai lần.
+- Cảnh báo chỉ để nhắc, không chặn lưu. Sau khi **nhập từ Excel**, phần mềm chỉ thông báo các mã thiếu tồn, không hỏi lại.
+
+---
+
 ### Nhập kho nguyên vật liệu
 
 **Nghiệp vụ áp dụng:** Khi mua nguyên vật liệu, hàng hóa từ nhà cung cấp và nhập vào kho. Phiếu nhập kho ghi nhận số lượng, đơn giá mua và phân bổ chi phí mua hàng (nếu có). Hệ thống tự động hạch toán Nợ TK 152/156 (Kho NVL/Hàng hóa) / Có TK 331 (Phải trả NCC).
@@ -50,7 +67,11 @@
   - Số hóa đơn / Số Serial / Mẫu số HĐ / Ngày hóa đơn: Thông tin hóa đơn GTGT phục vụ bảng kê thuế.
   - Tài khoản công nợ: Tài khoản phải trả NCC (mặc định TK 331).
   - Diễn giải (VN/EN): Mô tả nội dung nhập kho.
-  - Tab Mã chi phí khác: Chọn chứng từ ghi nhận chi phí (thuế nhập khẩu, chi phí mua hàng khác) và nhập **Số tiền phân bổ** (mặc định bằng giá trị chứng từ trừ phần đã phân bổ). Các dòng chi phí phải dùng cùng một tài khoản phân bổ.
+  - Tab Mã chi phí khác: Nhấn **F3** để chọn chứng từ ghi nhận chi phí (thuế nhập khẩu, chi phí mua hàng khác) và nhập **Số tiền phân bổ** (mặc định bằng giá trị chứng từ trừ phần đã phân bổ). Các dòng chi phí phải dùng cùng một tài khoản phân bổ. Danh sách F3 gồm:
+    - Hóa đơn phải trả (AP) đã ghi sổ có dòng Nợ **tài khoản chờ phân bổ**.
+    - **Phiếu bút toán tổng hợp (GL)** và **phiếu chi** đã ghi sổ ghi Nợ các tài khoản đó (số tiền = Nợ − Có của phiếu trên tài khoản đó). Cột **Nguồn** cho biết AP, GL hay CA.
+    - Chứng từ đã phân bổ hết không hiện lại, kể cả khi hóa đơn đã đổi số lô. Muốn xem còn hóa đơn nào chưa phân bổ hết, mở báo cáo **Hóa đơn chi phí chưa phân bổ hết** (mục 6.4).
+  - Tài khoản chờ phân bổ do từng đơn vị tự khai (mặc định 1526, 1536, 1562, 1566 và các tài khoản con), sửa ở nút **Tài khoản chờ phân bổ** của báo cáo trên.
   - Tab Phân bổ chi phí: Nhấn **Tính** để phân bổ chi phí vào giá vốn từng vật tư theo giá trị (mặc định) hoặc theo số lượng. Tổng chi phí đã phân bổ phải bằng tổng số tiền khai báo ở tab Mã chi phí khác.
 
 - **Lưới chi tiết:**
@@ -68,12 +89,16 @@
   - Lưu tại tab Mã chi phí khác khi tổng tiền đã thay đổi: hệ thống cảnh báo *"Số tiền phân bổ cũ và hiện tại khác nhau. Cũ … / Hiện tại …"* và hỏi có tiếp tục không. Chọn **Có** để lưu và chuyển sang tab Phân bổ chi phí (nhấn **Tính** để phân bổ lại); chọn **Không** để hủy lưu.
   - Lưu tại tab Phân bổ chi phí khi tổng tiền không khớp tab Mã chi phí khác: hệ thống **chặn lưu** và yêu cầu nhấn **Tính** để phân bổ lại trước khi lưu.
 
+- **Chứng từ chi phí đã được phân bổ:** để số liệu phân bổ không bị lệch, phần mềm chặn các thao tác sau trên chứng từ đã phân bổ vào phiếu nhập kho:
+  - Hóa đơn phải trả (AP): không cho sửa hoặc xóa.
+  - Phiếu bút toán tổng hợp (GL) và phiếu chi: không cho xóa; **Bỏ ghi sổ** phải xác nhận; không cho lưu nếu Nợ − Có của tài khoản phân bổ thấp hơn số đã phân bổ.
+
 - **Thuế nhập khẩu (tab Thuế nhập khẩu):**
 
 ![](../.gitbook/assets/in-input-importtax-01.png)
 
   1. Ở lưới chi tiết, dòng có thuế GTGT hàng nhập khẩu **để trống mã thuế** (kể cả mã 0%). Số hóa đơn của dòng ghi **số tờ khai**, ngày hóa đơn ghi **ngày tờ khai**.
-  2. Mở tab **Thuế nhập khẩu** (mở được ngay cả khi phiếu chưa lưu), nhập **Tỷ giá tính thuế** hải quan, **% NK**, **% TTĐB**, **Mã VAT**; tích **CBPG** / **BVMT** nếu có hai loại thuế này.
+  2. Mở tab **Thuế nhập khẩu** (mở được ngay cả khi phiếu chưa lưu), nhập **Tỷ giá tính thuế** hải quan, **% NK**, **% TTĐB**, **Mã VAT**. Có thuế chống bán phá giá, bảo vệ môi trường hoặc cần xem tài khoản thuế, nguyên tệ thì bấm biểu tượng **Chọn cột** ở góc trên-trái lưới (xem mục *Chọn cột trên lưới* ở trang Phím tắt và thao tác chung) để hiện thêm cột.
   3. Số thuế theo tờ khai khác số phần mềm tính thì gõ đè (ô chuyển nền vàng); nhấn **Tính lại thuế** để bỏ số gõ tay.
   4. Nhấn **Lưu**, sau đó **Ghi sổ**.
 

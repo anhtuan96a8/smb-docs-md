@@ -17,7 +17,9 @@
 3. Chọn **Cách xử lý**. Nên giữ Chưa ghi sổ khi phiếu còn chờ kiểm tra, chuyển sang Ghi sổ khi đã duyệt chi và cần ghi sổ.
 4. Chọn **Tài khoản tiền** phù hợp với màn hình: 111 cho chi tiền mặt, 112 cho chi ngân hàng.
 5. Nhập **Người nhận tiền**, **Địa chỉ** và **Lý do chi VN / EN / KR**.
-6. Nếu chi để thanh toán công nợ AP, nhấn **F3** tại **Phải trả** để liên kết chứng từ gốc.
+6. Nếu chi để thanh toán công nợ AP, nhấn **F3** tại **Phải trả** để liên kết chứng từ gốc. Cửa sổ chọn chứng từ có ô **Lấy diễn giải theo chứng từ** (mặc định tích): tích thì **Lý do chi** lấy theo diễn giải của hóa đơn được chọn; bỏ tích thì giữ nguyên lý do chi đã nhập trên phiếu. Người nhận tiền vẫn lấy theo nhà cung cấp của hóa đơn. Lựa chọn được nhớ trong lúc màn hình còn mở.
+
+![](../.gitbook/assets/ca-input-f3-desc-01.png)
 7. Nhập các dòng chi tiết: tài khoản đối ứng, số tiền, thông tin hóa đơn/thuế, mã nhân viên hoặc mã KH/NCC nếu cần theo dõi.
 8. Kiểm tra **Tổng tiền** và nhấn **Lưu**; sau đó in phiếu chi hoặc ghi sổ theo quy trình.
 
@@ -95,7 +97,7 @@
 3. Chọn **Cách xử lý**. Nên giữ Chưa ghi sổ khi phiếu còn chờ đối chiếu, chuyển sang Ghi sổ khi đã xác nhận thu tiền.
 4. Chọn **Tài khoản tiền** phù hợp với màn hình: 111 cho thu tiền mặt, 112 cho thu ngân hàng.
 5. Nhập **Người trả tiền**, **Địa chỉ** và **Lý do thu VN / EN / KR**.
-6. Nếu thu tiền cho hóa đơn AR, nhấn **F3** tại **Phải thu** để liên kết chứng từ gốc.
+6. Nếu thu tiền cho hóa đơn AR, nhấn **F3** tại **Phải thu** để liên kết chứng từ gốc. Cửa sổ chọn chứng từ có ô **Lấy diễn giải theo chứng từ** (mặc định tích): bỏ tích thì giữ nguyên lý do thu đã nhập trên phiếu.
 7. Nhập các dòng chi tiết: tài khoản đối ứng, số tiền, thông tin hóa đơn/thuế, mã nhân viên hoặc mã KH/NCC nếu cần theo dõi.
 8. Kiểm tra **Tổng tiền** và nhấn **Lưu**; sau đó in phiếu thu hoặc ghi sổ theo quy trình.
 

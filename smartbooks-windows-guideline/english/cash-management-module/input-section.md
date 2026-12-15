@@ -17,7 +17,10 @@ To enter a payment voucher, the user proceeds as follows:
 3. Select the **Processing Method**. It is recommended to keep Hold while the voucher is pending review, and switch to Released once approved for posting.
 4. Select the appropriate **Cash Account**: 111 for cash payment, 112 for bank payment.
 5. Enter the **Recipient**, **Address**, and **Payment Reason VN / EN / KR**.
-6. If paying to settle AP payables, press **F3** at **Payable** to link the original voucher.
+6. If paying to settle AP payables, press **F3** at **Payable** to link the original voucher. The voucher picker has a **Take description from voucher** check box (ticked by default): when ticked, the **Payment Reason** is taken from the description of the selected invoice; when unticked, the payment reason already entered on the voucher is kept. The recipient is still taken from the vendor of the invoice. The choice is remembered while the screen stays open.
+
+![](../.gitbook/assets/ca-input-f3-desc-01.png)
+
 7. Enter detail lines: offset account, amount, invoice/tax information, employee code or customer/vendor code as needed for tracking.
 8. Verify the **Total Amount** and click **Save**; then print the payment voucher or post to ledger as per the process.
 
@@ -95,7 +98,7 @@ To enter a receipt voucher, the user proceeds as follows:
 3. Select the **Processing Method**. It is recommended to keep Hold while the voucher is pending reconciliation, and switch to Released once the cash receipt is confirmed.
 4. Select the appropriate **Cash Account**: 111 for cash receipt, 112 for bank receipt.
 5. Enter the **Payer**, **Address**, and **Receipt Reason VN / EN / KR**.
-6. If receiving payment for an AR invoice, press **F3** at **Receivable** to link the original voucher.
+6. If receiving payment for an AR invoice, press **F3** at **Receivable** to link the original voucher. The voucher picker has a **Take description from voucher** check box (ticked by default): when unticked, the receipt reason already entered on the voucher is kept.
 7. Enter detail lines: offset account, amount, invoice/tax information, employee code or customer/vendor code as needed for tracking.
 8. Verify the **Total Amount** and click **Save**; then print the receipt voucher or post to ledger as per the process.
 
