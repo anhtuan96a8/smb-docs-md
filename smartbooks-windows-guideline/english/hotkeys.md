@@ -26,11 +26,9 @@
 
 **ALT + U:** Unrelease
 
-**CTRL + ->:** Next screen (tab)
+**ALT + ->:** Next screen (tab)
 
-**CTRL + <-:** Previous screen (tab)
-
-**CTRL + H:** Back to Main Menu
+**ALT + <-:** Previous screen (tab)
 
 **CTRL + K:** Put the cursor in the screen search box of the left-hand menu
 
@@ -43,7 +41,7 @@
 
 **Left-hand menu**
 
-The module menu stays fixed on the left of the window and does not cover the work area.
+The module menu is on the left of the window. While you work in a screen, clicking or typing in the work area collapses it to the icon strip. When you open it again it sits on top of the work area, and it collapses once you pick a screen.
 
 ![](.gitbook/assets/general-menu-01.png)
 
@@ -53,6 +51,7 @@ The module menu stays fixed on the left of the window and does not cover the wor
 
 * **Favorites:** hover over a screen in the menu tree and click the star to **Add to Favorites**; click again to remove it. The **Favorites** tab at the top of the menu lists your frequently used screens.
 * **Recent:** the **Recent** tab remembers the screens you opened lately; you can **Remove from Recent**.
+* Right-click a screen in the menu to **Add to Favorites**, **Remove from Favorites** or **Remove from Recent**; the screen is not opened. The star at the end of a row (fly-out panel, Favorites and Recent lists) also adds or removes a favorite.
 * **Collapse / expand:** the **☰** button at the top of the menu collapses the menu into a strip of module icons. Click an icon and the list of functions of that module flies out; choose the screen to open and it closes again. Click **☰** again to expand. The display mode is remembered for next time.
 
 ![](.gitbook/assets/general-menu-03.png)
@@ -60,6 +59,40 @@ The module menu stays fixed on the left of the window and does not cover the wor
 ![](.gitbook/assets/general-menu-04.png)
 
 > Favorites and Recent are saved separately for each user and each company on the computer you use.
+
+**Start page**
+
+When no screen is open, the work area shows the start page: the company name, the fiscal year and two lists, **Favorites** and **Recent**. Click a line to open the screen. Right-click a line to remove it from Favorites or from Recent. The page hides when you open the first screen and comes back when you close all tabs.
+
+![](.gitbook/assets/general-tabs-01.png)
+
+**Working with several tabs**
+
+Every screen opens as a tab. A voucher opened from a grid, or by double-clicking a voucher number in a report or inquiry, also gets its own tab. The tab name is the screen name plus the voucher number being shown, so you can tell at a glance which voucher each tab holds.
+
+![](.gitbook/assets/general-tabs-02.png)
+
+Opening several vouchers at once:
+
+* A voucher that is already in a tab is not opened twice; SmartBooks switches to that tab.
+* A blank voucher tab (a new voucher with nothing entered) is reused before a new tab is opened.
+* Up to 10 voucher tabs. Beyond 10, the new voucher is loaded into the tab of the same type you are looking at; if that tab holds unsaved entries, SmartBooks asks first.
+
+Right-click menu on a tab. Right-click a tab name to open it.
+
+![](.gitbook/assets/general-tabs-03.png)
+
+* **Close**, **Close All But This**.
+* **Float**: the tab becomes an independent window that you can place beside the main window. To bring it back, right-click it and choose **Dock**.
+* **New Vertical Tab Group** or **New Horizontal Tab Group**: view two tabs at the same time (see below).
+* **Open Another Copy**: see below.
+* Once the tabs are split into groups you also get **Move to Next Tab Group**, **Move to Previous Tab Group** and **Merge Tab Groups**.
+
+Viewing two screens side by side. Choose **New Vertical Tab Group** and the current tab moves to a new group on the right (or below, with the horizontal option). Each group has its own tab strip and both screens stay visible. Use it to compare a voucher with a report, or two vouchers, without switching back and forth. Choose **Merge Tab Groups** to return to a single row of tabs.
+
+![](.gitbook/assets/general-tabs-04.png)
+
+Open Another Copy. To see the same screen twice, for example a report for two different periods, right-click the tab and choose **Open Another Copy**, or hold **Ctrl** while clicking the menu item of a screen that is already open. It works for reports, inquiries, lists and voucher screens (the extra copy is a blank voucher). Master-data screens cannot be opened twice.
 
 **Choose columns on grids**
 
@@ -86,6 +119,16 @@ When you click **Save** (or press **Ctrl+S**), entry vouchers validate the data 
 * Stock transfer: the **destination site** must differ from the **source site**.
 * General Journal (GL, offset): total debit and total credit in VND must be equal; each line has either a debit or a credit, not both.
 * Inventory adjustment: if the offset account is the same as the inventory account, SmartBooks asks whether to save anyway, because the ledger will not change.
+* General Journal: a tax line (accounts 133, 333) may have an amount of 0 and only the amount before tax, so that it reaches the tax list.
+* Filtered grid: when you save, the grid filter is cleared so that every line is checked and saved. The **Total** box at the top of the voucher is always the total of the whole voucher; the grid column footers still follow the lines currently shown.
+
+**Voucher changed elsewhere**
+
+With several tabs or several computers, two people may edit the same voucher. The one who saves last no longer overwrites the other: if the voucher was changed or deleted in another tab or on another computer after you opened it, clicking **Save** shows the message below and the voucher is not saved.
+
+![](.gitbook/assets/general-save-conflict-01.png)
+
+Reopen the voucher to see the latest version, then enter your changes again. This applies to payable, receivable, cash and bank receipts and payments, general journal, asset write-off, and inventory vouchers (receipts, issues, transfers, adjustments).
 
 **icons**
 

@@ -9,7 +9,9 @@
 | Ctrl+S       | Lưu (màn nhập chứng từ: lưu xong mở sẵn phiếu mới) |
 | Enter        | Sang ô tiếp theo khi nhập liệu (như Tab)   |
 | Ctrl+D       | Xóa                                        |
-| Ctrl+Q       | Đóng                                       |
+| Ctrl+Q       | Đóng (tab đang xem)                        |
+| Alt+←        | Sang tab bên trái                          |
+| Alt+→        | Sang tab bên phải                          |
 | Ctrl+Shift+C | Sao chép chứng từ                          |
 | Alt+D        | Sao chép dòng                              |
 | F5           | Làm mới                                    |
@@ -23,7 +25,7 @@
 
 ### Menu bên trái
 
-Menu các phân hệ nằm cố định bên trái cửa sổ, không che phần làm việc.
+Menu các phân hệ nằm bên trái cửa sổ. Đang làm việc ở một màn, bấm hoặc gõ vào vùng làm việc thì menu tự thu về dải biểu tượng. Mở menu ra, nó nằm đè lên vùng làm việc; chọn màn xong menu thu lại.
 
 ![](.gitbook/assets/general-menu-01.png)
 
@@ -33,6 +35,7 @@ Menu các phân hệ nằm cố định bên trái cửa sổ, không che phần
 
 - **Yêu thích:** rê chuột vào một màn hình trong cây menu, bấm ngôi sao để **Thêm vào Yêu thích**; bấm lại để bỏ. Tab **Yêu thích** ở đầu menu liệt kê các màn hay dùng.
 - **Gần đây:** tab **Gần đây** nhớ các màn hình vừa mở; có thể **Xoá khỏi Gần đây**.
+- Bấm chuột phải vào một màn trong menu để **Thêm vào Yêu thích**, **Bỏ khỏi Yêu thích** hoặc **Xoá khỏi Gần đây**, màn không bị mở. Ngôi sao ở cuối dòng (bảng bay ra, hai danh sách Yêu thích và Gần đây) bấm cũng thêm hoặc bỏ Yêu thích.
 - **Thu gọn / mở rộng:** nút **☰** ở đầu menu thu menu thành dải biểu tượng phân hệ. Bấm một biểu tượng, danh sách chức năng của phân hệ bay ra, chọn màn hình cần mở rồi tự đóng lại. Bấm **☰** lần nữa để mở rộng. Cách hiển thị được ghi nhớ cho lần mở sau.
 
 ![](.gitbook/assets/general-menu-03.png)
@@ -40,6 +43,46 @@ Menu các phân hệ nằm cố định bên trái cửa sổ, không che phần
 ![](.gitbook/assets/general-menu-04.png)
 
 > Danh sách Yêu thích và Gần đây lưu riêng cho từng người dùng, từng công ty trên máy đang dùng.
+
+### Trang bắt đầu
+
+Chưa mở màn nào thì vùng làm việc hiện trang bắt đầu: tên công ty, năm tài chính và hai danh sách **Yêu thích**, **Gần đây**. Bấm một dòng để mở màn. Bấm chuột phải vào dòng để bỏ khỏi Yêu thích hoặc xoá khỏi Gần đây. Mở màn đầu tiên thì trang tự ẩn, đóng hết tab thì trang hiện lại.
+
+![](.gitbook/assets/general-tabs-01.png)
+
+### Làm việc với nhiều tab
+
+Mỗi màn mở ra là một tab. Phiếu mở từ lưới, hoặc bấm đúp vào số chứng từ ở báo cáo và tra cứu, cũng ra một tab riêng. Tên tab gồm tên màn và số chứng từ đang hiện, nhìn tab là biết đang giữ phiếu nào.
+
+![](.gitbook/assets/general-tabs-02.png)
+
+**Mở nhiều phiếu cùng lúc**
+
+- Phiếu đã nằm ở một tab thì SmartBooks chuyển sang tab đó, không mở trùng.
+- Tab phiếu trống (phiếu mới chưa nhập gì) được dùng lại trước khi mở tab mới.
+- Tối đa 10 tab phiếu. Quá 10, phiếu mới được nạp vào tab cùng loại đang xem; tab đó còn nhập dở chưa lưu thì SmartBooks hỏi trước.
+
+**Menu chuột phải trên tab**
+
+Bấm chuột phải vào tên tab để mở menu.
+
+![](.gitbook/assets/general-tabs-03.png)
+
+- **Đóng**, **Đóng các tab khác**.
+- **Tách ra cửa sổ riêng**: tab thành một cửa sổ độc lập, đặt cạnh cửa sổ chính. Muốn đưa về thì chuột phải vào tab đó, chọn **Gắn lại thành tab**.
+- **Xem song song (trái – phải)** hoặc **Xem song song (trên – dưới)**: xem 2 tab cùng lúc (xem phần dưới).
+- **Mở thêm một bản**: xem phần dưới.
+- Khi đã chia nhóm còn có **Chuyển sang nhóm tab kế tiếp**, **Chuyển về nhóm tab trước** và **Gộp các nhóm tab**.
+
+**Xem hai màn cạnh nhau**
+
+Chọn **Xem song song** thì tab đang xem chuyển sang một nhóm mới ở bên phải (hoặc bên dưới). Mỗi nhóm có thanh tab riêng, hai màn hiện cùng lúc. Dùng để đối chiếu phiếu với báo cáo hoặc hai phiếu với nhau mà không phải bấm qua lại. Chọn **Gộp các nhóm tab** để về một dãy tab như cũ.
+
+![](.gitbook/assets/general-tabs-04.png)
+
+**Mở thêm một bản**
+
+Cần xem cùng một màn hai lần, ví dụ báo cáo của hai kỳ khác nhau: bấm chuột phải vào tab chọn **Mở thêm một bản**, hoặc giữ **Ctrl** khi bấm mục menu của màn đang mở. Làm được với báo cáo, tra cứu, danh sách và màn phiếu (bản thêm là một phiếu trống). Màn danh mục không mở được hai bản.
 
 ### Chọn cột trên lưới
 
@@ -66,6 +109,16 @@ Khi nhấn **Lưu** (hoặc **Ctrl+S**), các phiếu nhập liệu kiểm tra d
 - Chuyển kho: **kho chuyển đến** phải khác **kho chuyển đi**.
 - Bút toán tổng hợp (GL, bù trừ): tổng Nợ và tổng Có quy đổi VND phải bằng nhau; mỗi dòng chỉ có Nợ hoặc Có.
 - Điều chỉnh kho: nếu tài khoản đối ứng trùng tài khoản kho, phần mềm hỏi lại có vẫn lưu không vì sổ cái sẽ không đổi.
+- Bút toán tổng hợp: dòng thuế (TK 133, 333) được để Số tiền bằng 0 và chỉ nhập tiền trước thuế để lên bảng kê.
+- Lưới đang lọc: khi Lưu, bộ lọc tự bỏ để kiểm tra và lưu đủ mọi dòng. Ô **Tổng cộng** ở đầu phiếu luôn là tổng cả phiếu; chân cột của lưới vẫn tính theo các dòng đang hiện.
+
+**Phiếu đã bị sửa ở nơi khác**
+
+Mở nhiều tab hoặc nhiều máy thì có lúc hai người cùng sửa một phiếu. Người lưu sau không còn ghi đè lên bản của người lưu trước: nếu phiếu đã bị sửa hoặc xoá ở tab khác, máy khác kể từ lúc bạn mở, bấm **Lưu** sẽ hiện thông báo dưới đây và phiếu chưa được lưu.
+
+![](.gitbook/assets/general-save-conflict-01.png)
+
+Mở lại phiếu để xem bản mới nhất, rồi nhập lại phần cần sửa. Áp dụng cho phiếu phải trả, phải thu, thu chi tiền mặt và ngân hàng, bút toán tổng hợp, ghi giảm TSCĐ, CCDC và các phiếu kho (nhập, xuất, chuyển kho, điều chỉnh kho).
 
 ### Sao chép và tính tổng trên lưới
 
