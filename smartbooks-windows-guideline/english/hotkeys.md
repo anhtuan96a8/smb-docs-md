@@ -94,6 +94,39 @@ Viewing two screens side by side. Choose **New Vertical Tab Group** and the curr
 
 Open Another Copy. To see the same screen twice, for example a report for two different periods, right-click the tab and choose **Open Another Copy**, or hold **Ctrl** while clicking the menu item of a screen that is already open. It works for reports, inquiries, lists and voucher screens (the extra copy is a blank voucher). Master-data screens cannot be opened twice.
 
+**Voucher list**
+
+Clicking one of the frequently used voucher entry screens in the menu now opens a **voucher list** first instead of a blank voucher. This applies to: vendor invoices, sales invoices, cash receipts, cash payments, bank receipts, bank payments, general journal entries, other journal entries, fixed asset disposal and cost adjustment, and inventory receipts, issues, adjustments and transfers.
+
+![](.gitbook/assets/voucher-list-01.png)
+
+- **Filter:** choose the **Period** (This month, Last month, This quarter, This year, or Custom to enter From date and To date) and the **Status** (All, Not released, Released), then click **Load** (F5). The filter is remembered for each screen until you exit the program.
+- **Not released** vouchers show their status in red. The grid footer shows the number of vouchers and the total converted amount.
+- General journal entries have an extra **Type** column that separates manual entries, exchange-rate revaluation entries and automatic exchange-rate difference entries.
+- **Open a voucher:** double-click the row, press **Enter** or click **Edit**. The voucher opens in its own tab. After you save it and return to the list tab, the list reloads by itself.
+- **Add a voucher:** click **Add new**, press **Ctrl+N** or **Insert**.
+- **Detail lines:** the lower half shows the lines of the selected voucher (debit account, credit account, item, quantity, amount, description...) so you can check it without opening the voucher. Click **Hide details** to give the whole screen to the list and **Show details** to bring it back. This choice and the height of the lower half (drag the splitter) are remembered for each user and each list.
+
+**Working on several vouchers at once**
+
+Tick the box at the start of each row to select several vouchers (the box in the column header selects all). If no row is ticked, the buttons work on the current row.
+
+- **Release:** releases the selected vouchers that are not released yet. Inventory receipts, issues and transfers are released on the inventory release screen, so their lists have no Release button.
+- **Unrelease:** unreleases the selected released vouchers.
+- **Delete:** deletes the selected vouchers that are not released (or press **Delete** in the grid). Released vouchers must be unreleased first.
+- **Print:** opens the print preview of the selected vouchers, up to 10 at a time.
+- **Duplicate:** opens the current voucher and creates an identical new, unsaved voucher for you to edit and save.
+
+SmartBooks asks for confirmation once, showing how many vouchers will be processed and how many will be skipped.
+
+![](.gitbook/assets/voucher-list-02.png)
+
+Each voucher is processed exactly as if you opened it and clicked the button yourself: the checks on saving, the closed-period check and user rights all still apply. If a voucher raises its own question (for example a duplicate invoice number, or a cash purchase of 5 million or more), the program waits for your answer. At the end SmartBooks reports how many vouchers were processed and why each remaining voucher was not.
+
+![](.gitbook/assets/voucher-list-03.png)
+
+> A voucher that is being edited and not yet saved in another tab is skipped so that your unsaved changes are not lost.
+
 **Choose columns on grids**
 
 Every entry, report and list grid has a **Choose columns** icon at the top-left corner (above the row indicator column). Click it to hide or show columns as needed without reopening the screen.

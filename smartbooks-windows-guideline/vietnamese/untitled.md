@@ -84,6 +84,39 @@ Chọn **Xem song song** thì tab đang xem chuyển sang một nhóm mới ở 
 
 Cần xem cùng một màn hai lần, ví dụ báo cáo của hai kỳ khác nhau: bấm chuột phải vào tab chọn **Mở thêm một bản**, hoặc giữ **Ctrl** khi bấm mục menu của màn đang mở. Làm được với báo cáo, tra cứu, danh sách và màn phiếu (bản thêm là một phiếu trống). Màn danh mục không mở được hai bản.
 
+### Danh sách phiếu
+
+Bấm vào các màn nhập chứng từ hay dùng trên menu, SmartBooks mở **danh sách phiếu** trước thay vì một phiếu trống. Áp dụng cho: hóa đơn nhà cung cấp, hóa đơn bán hàng, phiếu thu, phiếu chi, báo có, báo nợ, bút toán tổng hợp, bút toán khác, ghi giảm và điều chỉnh nguyên giá tài sản, các phiếu nhập kho, xuất kho, điều chỉnh kho và chuyển kho.
+
+![](.gitbook/assets/voucher-list-01.png)
+
+- **Lọc:** chọn **Kỳ** (Tháng này, Tháng trước, Quý này, Năm nay, hoặc Tùy chọn để tự nhập Từ ngày, Đến ngày) và **Trạng thái** (Tất cả, Chưa ghi sổ, Đã ghi sổ), rồi bấm **Nạp** (F5). Bộ lọc được nhớ riêng cho từng màn đến khi thoát chương trình.
+- Phiếu **Chưa ghi sổ** có chữ trạng thái màu đỏ. Chân lưới là số phiếu và tổng tiền quy đổi.
+- Bút toán tổng hợp có thêm cột **Loại** để phân biệt bút toán nhập tay, bút toán đánh giá chênh lệch tỷ giá và bút toán chênh lệch tỷ giá tự động.
+- **Mở phiếu:** bấm đúp vào dòng, nhấn **Enter** hoặc bấm **Sửa**. Phiếu mở ra ở một tab riêng. Lưu phiếu xong quay lại tab danh sách thì danh sách tự nạp lại.
+- **Thêm phiếu:** bấm **Thêm**, **Ctrl+N** hoặc **Insert**.
+- **Dòng chi tiết:** nửa dưới màn hiện các dòng của phiếu đang chọn (TK Nợ, TK Có, mặt hàng, số lượng, thành tiền, diễn giải...), xem nhanh mà không cần mở phiếu. Bấm **Ẩn chi tiết** để dành cả màn cho danh sách, **Hiện chi tiết** để mở lại. Lựa chọn này và chiều cao nửa dưới (kéo thanh chia) được nhớ riêng cho từng người dùng, từng danh sách.
+
+**Làm trên nhiều phiếu cùng lúc**
+
+Tích ô đầu dòng để chọn nhiều phiếu (ô trên tiêu đề cột chọn tất cả). Không tích dòng nào thì các nút làm trên dòng đang đứng.
+
+- **Ghi sổ:** ghi sổ các phiếu chưa ghi sổ đã chọn. Phiếu nhập kho, xuất kho, chuyển kho được ghi sổ ở màn ghi sổ của phân hệ kho nên danh sách của các màn này không có nút Ghi sổ.
+- **Bỏ ghi sổ:** bỏ ghi sổ các phiếu đã ghi sổ đã chọn.
+- **Xóa:** xóa các phiếu chưa ghi sổ đã chọn (hoặc nhấn **Delete** trên lưới). Phiếu đã ghi sổ phải bỏ ghi sổ trước.
+- **In:** mở bản in của các phiếu đã chọn, tối đa 10 phiếu một lần.
+- **Sao chép:** mở phiếu đang đứng và tạo một phiếu mới giống hệt, chưa lưu, để sửa rồi lưu.
+
+SmartBooks hỏi xác nhận một lần, nêu số phiếu sẽ làm và số phiếu được bỏ qua.
+
+![](.gitbook/assets/voucher-list-02.png)
+
+Mỗi phiếu được làm đúng như khi bạn tự mở phiếu và bấm nút: vẫn kiểm tra dữ liệu khi lưu, kiểm tra kỳ đã khóa sổ và phân quyền. Phiếu nào có câu hỏi riêng (ví dụ số hóa đơn bị trùng, mua hàng từ 5 triệu trả tiền mặt) thì phần mềm dừng chờ bạn trả lời. Làm xong, SmartBooks báo số phiếu đã làm và lý do của từng phiếu chưa làm được.
+
+![](.gitbook/assets/voucher-list-03.png)
+
+> Phiếu đang sửa dở chưa lưu ở một tab khác sẽ được bỏ qua để không mất phần đang nhập.
+
 ### Chọn cột trên lưới
 
 Mọi lưới nhập liệu, báo cáo và danh sách có ô **Chọn cột** ở góc trên-trái (trên cột chỉ báo dòng). Bấm vào để ẩn hoặc hiện cột theo nhu cầu mà không cần mở lại màn hình.
