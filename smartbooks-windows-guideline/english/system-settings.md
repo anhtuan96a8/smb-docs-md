@@ -43,6 +43,25 @@ The screen has 3 tabs: **General Info**, **Bank and FX accounts** and **Signers 
 
 > **Note:** This is the working **fiscal year** setup in company information. Period-end closing is performed in **GL -> Processing -> Period-End Closing**.
 
+#### Accounting regime (Circular 99 / Circular 133)
+
+The **Accounting regime** box on the **General Info** tab selects the regime the company follows:
+
+- **Circular 99/2025** (default).
+- **Circular 133/2016 (SMEs)**. With this regime, also choose the **FS form** of the statement of financial position: **B01a-DNN** or **B01b-DNN (current / non-current)**.
+
+Click **Save**. SmartBooks asks for confirmation, then switches to the new regime:
+
+- The chart of accounts (summary and detail accounts) and account use by module. Accounts that exist in both regimes keep the permissions already set.
+- Financial statement setup and print templates: financial position (B01a/B01b-DNN), income statement (B02-DNN), cash flow statement (B03-DNN), form numbers and titles on printouts.
+- Default accounts in the master lists (tax codes, item classes, asset groups, reason codes...) are changed to the matching account of the new regime, for example 33331 to 3333 and 1562 to 156. Accounts with no match are listed in the message after saving so you can fix them by hand.
+
+![](.gitbook/assets/company-regime-01.png)
+
+After the switch, log in again so every screen uses the new regime.
+
+> **Note:** The accounting regime can only be changed while the data has no vouchers and no opening balances; after that the **Accounting regime** box is read-only. Switching between B01a-DNN and B01b-DNN works at any time, and the line mapping you edited for each form is kept.
+
 #### Titles and signers on vouchers and reports
 
 The **Signers and titles** tab controls the signature block printed on vouchers and reports.

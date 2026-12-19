@@ -47,6 +47,25 @@ Màn hình gồm 3 tab: **Thông tin chung**, **Ngân hàng & TK tỷ giá** và
 
 > **Lưu ý:** Đây là thiết lập **năm tài chính** đang làm việc trên thông tin công ty (để lấy số dư đầu kỳ / tìm chứng từ theo năm), **không phải** chức năng *Kết chuyển cuối kỳ*. Việc kết chuyển/đóng kỳ thực hiện ở **GL → Xử lý → Kết chuyển cuối kỳ**.
 
+#### Chế độ kế toán (Thông tư 99 / Thông tư 133)
+
+Ô **Chế độ kế toán** trên tab **Thông tin chung** chọn chế độ doanh nghiệp áp dụng:
+
+- **Thông tư 99/2025** (mặc định).
+- **Thông tư 133/2016 (DN nhỏ và vừa)**. Chọn chế độ này thì chọn thêm **Mẫu BCTC** cho báo cáo tình hình tài chính: **B01a-DNN** hoặc **B01b-DNN (tách ngắn hạn, dài hạn)**.
+
+Nhấn **Lưu**, SmartBooks hỏi xác nhận rồi thay theo chế độ mới:
+
+- Hệ thống tài khoản (TK tổng hợp, TK chi tiết) và quyền dùng tài khoản theo phân hệ. Tài khoản có ở cả hai chế độ giữ nguyên quyền đã thiết lập.
+- Cấu hình và mẫu in báo cáo tài chính: tình hình tài chính (B01a/B01b-DNN), kết quả kinh doanh (B02-DNN), lưu chuyển tiền tệ (B03-DNN), mẫu số và tiêu đề trên bản in.
+- Tài khoản mặc định ở các danh mục (mã thuế, nhóm hàng, nhóm tài sản, lý do nhập xuất...) đổi sang tài khoản tương ứng của chế độ mới, ví dụ 33331 thành 3333, 1562 thành 156. Tài khoản không có tương ứng được liệt kê trong thông báo sau khi lưu để sửa tay.
+
+![](.gitbook/assets/company-regime-01.png)
+
+Đổi xong, đăng nhập lại để mọi màn hình chạy theo chế độ mới.
+
+> **Lưu ý:** Chỉ đổi được chế độ kế toán khi dữ liệu chưa có chứng từ và số dư đầu kỳ; khi đã có thì ô **Chế độ kế toán** chỉ xem. Đổi mẫu B01a-DNN và B01b-DNN thì làm được bất cứ lúc nào, phần ánh xạ chỉ tiêu đã sửa của từng mẫu được giữ lại.
+
 #### Chức danh & người ký trên chứng từ, báo cáo
 
 Tab **Chức danh & người ký** quyết định phần chân ký khi in chứng từ, báo cáo.
